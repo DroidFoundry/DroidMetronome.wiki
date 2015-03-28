@@ -1,0 +1,64 @@
+<!-- O formato da estrutura de "Portais" do Wiki deve seguir o especificado no item 3.1.3 do Plano de Gerência de Configuração -->
+<!-- Se um novo documento for colocado no Wiki, este deve ser linkado neste sumário! -->
+[Home](Home)
+------------
+
+### Gerência de Projeto
+ * **Planejamento**
+    * [Plano de Projeto (Scrum)](Plano de Projeto (Scrum))
+ * **Procedimentos**
+    * []()
+
+### Gerência de Configuração
+ * **Planejamento**
+    * [Plano de Gerência de Configuração](Plano de Gerência de Configuração)
+ * **Procedimentos**
+    * []()
+
+### Engenharia de Requisitos e Arquitetura
+ * **Planejamento**
+    * [Documento de Especificação de Objetivos e Requisitos (EOR)](Documento de Especificação de Objetivos e Requisitos (EOR))
+ * **Procedimentos**
+    * []()
+
+### Verificação e Validação (V&V)
+ * **Planejamento**
+    * [Plano de Verificação e Validação](Plano de Verificação e Validação)
+ * **Procedimentos**
+    * []()
+
+### Manutenção
+ * **Planejamento**
+    * [Plano de Manutenção](Plano de Manutenção)
+ * **Procedimentos**
+    * []()
+
+### Garantia da Qualidade
+ * **Planejamento**
+    * [Plano de Garantia da Qualidade](Plano de Garantia da Qualidade)
+ * **Procedimentos**
+    * []()
+
+***
+
+### *Templates*
+* ***Gerência de Projeto***
+    * [TEMPLATE Plano de Projeto (SCRUM)](TEMPLATE Plano de Projeto (SCRUM))
+    * [TEMPLATE Relatório de Monitoramento](TEMPLATE Relatório de Monitoramento)
+    * [TEMPLATE Agenda de Reunião](TEMPLATE Agenda de Reunião)
+    * [TEMPLATE Ata de Reunião](TEMPLATE Ata de Reunião)
+* ***Gerência de Configuração***
+    * [TEMPLATE Plano de Gerenciamento de Configuração](TEMPLATE Plano de Gerenciamento de Configuração)
+    * [TEMPLATE Auditoria de Configuração](TEMPLATE Auditoria de Configuração)
+* ***Engenharia de Requisitos e Arquitetura***
+    * [TEMPLATE Documento de Arquitetura de Software](TEMPLATE Documento de Arquitetura de Software)
+* ***Verificação e Validação (V&V)***
+    * [TEMPLATE Plano de Verificação e Validação](TEMPLATE Plano de Verificação e Validação)
+    * [TEMPLATE Documento de Procedimentos](TEMPLATE Documento de Procedimentos)
+    * [TEMPLATE Relatório de Resultados](TEMPLATE Relatório de Resultados)
+* ***Manutenção***
+    * [TEMPLATE Plano de Manutenção](TEMPLATE Plano de Manutenção)
+    * [TEMPLATE Documento de Solicitação de Mudança](TEMPLATE Documento de Solicitação de Mudança)
+    * [TEMPLATE Documento de Análise de Viabilidade e Riscos](TEMPLATE Documento de Análise de Viabilidade e Riscos)
+    * [TEMPLATE Documento de Controle e Correção](TEMPLATE Documento de Controle e Correção)
+    * [TEMPLATE Documento de Migração](TEMPLATE Documento de Migração)
