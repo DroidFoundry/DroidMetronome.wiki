@@ -62,3 +62,7 @@
     * [TEMPLATE Documento de Análise de Viabilidade e Riscos](TEMPLATE Documento de Análise de Viabilidade e Riscos)
     * [TEMPLATE Documento de Controle e Correção](TEMPLATE Documento de Controle e Correção)
     * [TEMPLATE Documento de Migração](TEMPLATE Documento de Migração)
+* ***Garantia da Qualidade***
+    * [TEMPLATE Plano de Garantia da Qualidade](TEMPLATE Plano de Garantia da Qualidade)
+    * [TEMPLATE Relatório de avaliação](TEMPLATE Relatório de avaliação)
+    * [TEMPLATE Relação de não conformidades](TEMPLATE Relação de não conformidades)
