@@ -4,12 +4,12 @@ DroidMetronome
 Índice Analítico
 ----------------
 
-* 1. [Introdução]
-    * 1.1 [Objetivos]	
-    * 1.2 [Público Alvo]	
-    * 1.3 [Organização do documento]	
-    * 1.4 [Definição de Siglas e Nomenclaturas]	
-* 2. [Descrição do problema e do sistema]	
+* 1. Introdução
+    * 1.1 Objetivos
+    * 1.2 Público Alvo	
+    * 1.3 Organização do documento	
+    * 1.4 Definição de Siglas e Nomenclaturas
+* 2. Descrição do problema e do sistema
 2.1.	Identificação e missão do Sistema	
 2.2.	Domínio do problema e contexto de sua aplicação	
 2.3.	Descrição dos interessados do sistema	
