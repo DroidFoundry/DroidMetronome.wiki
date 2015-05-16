@@ -52,6 +52,7 @@
     * [TEMPLATE Auditoria de Configuração](TEMPLATE Auditoria de Configuração)
 * ***Engenharia de Requisitos e Arquitetura***
     * [TEMPLATE Documento de Arquitetura de Software](TEMPLATE Documento de Arquitetura de Software)
+    * [TEMPLATE Documento de Especificação de Objetivos e Requisitos (EOR)](TEMPLATE Documento de Especificação de Objetivos e Requisitos (EOR))
 * ***Verificação e Validação (V&V)***
     * [TEMPLATE Plano de Verificação e Validação](TEMPLATE Plano de Verificação e Validação)
     * [TEMPLATE Documento de Procedimentos](TEMPLATE Documento de Procedimentos)
