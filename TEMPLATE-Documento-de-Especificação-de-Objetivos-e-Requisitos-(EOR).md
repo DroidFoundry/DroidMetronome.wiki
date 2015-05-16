@@ -53,7 +53,11 @@ Este documento tem os seguintes objetivos:
 
 ### 1.2 Público Alvo
 
+Identificar o público alvo do documento, isto é, todos os perfis de pessoas que terão interesse na sua leitura. Os interesses de cada perfil na leitura do documento também devem ser descritos.
+
 ### 1.3 Organização do documento
+
+
 
 ### 1.4 Definição de Siglas e Nomenclaturas
 
