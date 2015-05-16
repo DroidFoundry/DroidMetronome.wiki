@@ -10,6 +10,7 @@ DroidMetronome
 
 1.Objetivos do plano de garantia da qualidade
 ---------------------------------------------
+Garantir a conformidade das entregas de acordo com a política de qualidade da empresa e os critérios de aceitação definidos.
 
 2.Processos de qualidade
 ------------------------
@@ -18,9 +19,11 @@ DroidMetronome
 3. Entregas do projeto e critérios de aceitação
 -----------------------------------------------
 
-|Entrega | Critérios de aceitaçao | Data de verificação|
+Os critérios de aceitação serão baseados no MPS-BR
+
+|Entrega | Critérios de aceitação | Data prevista de verificação|
 |--------|------------------------|--------------------|
-|Plano de projeto||[dd/mm/aaaa]    
-|Plano de Gerência de configuração||[dd/mm/aaaa]
-|Plano de Validação e Verificação||[dd/mm/aaaa]
-|Plano de Manutenção||[dd/mm/aaaa]
+|Plano de projeto|GPR1 até GPR12|16/05/2015    
+|Plano de Gerência de configuração|GCO1 |16/05/2015
+|Plano de Validação e Verificação|1. Produtos de trabalho a serem verificados são identificados|16/05/2015
+|Plano de Manutenção||16/05/2015
