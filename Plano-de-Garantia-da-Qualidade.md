@@ -24,6 +24,6 @@ Os critérios de aceitação serão baseados no MPS-BR
 |Entrega | Critérios de aceitação | Data prevista de verificação|
 |--------|------------------------|--------------------|
 |Plano de projeto|GPR1 até GPR12|16/05/2015    
-|Plano de Gerência de configuração|GCO1 |16/05/2015
-|Plano de Validação e Verificação|1. Produtos de trabalho a serem verificados são identificados|16/05/2015
-|Plano de Manutenção||16/05/2015
+|Plano de Gerência de configuração|GCO2|16/05/2015
+|Plano de Validação e Verificação||17/05/2015
+|Plano de Manutenção||17/05/2015
