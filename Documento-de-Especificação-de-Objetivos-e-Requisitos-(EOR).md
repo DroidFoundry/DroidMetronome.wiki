@@ -2,37 +2,36 @@ DroidMetronome
 ===================
 
 Índice Analítico
-----------------
+-----------------
 
-* 1. [Introdução](#1-introdução)
+* 1. [Introdução](#1-introdução)	
     * 1.1 [Objetivos](#11-objetivos)	
     * 1.2 [Público Alvo](#12-público-alvo)	
     * 1.3 [Organização do documento](#13-organização-do-documento)	
     * 1.4 [Definição de Siglas e Nomenclaturas](#14-definição-de-siglas-e-nomenclaturas)	
-* 2. [Descrição do problema e do sistema](#2-descrição-do-problema-e-do-sistema)	
-2.1.	Identificação e missão do Sistema	
-2.2.	Domínio do problema e contexto de sua aplicação	
-2.3.	Descrição dos interessados do sistema	
-3.	Requisitos e restrições não funcionais	
-3.1.	Requisitos/Restrições de Usabilidade (RUS)	
-3.2	Requisitos/Restrições de Interface Homem-Computador (RHIC)	
-3.3	Requisitos e Restrições de Interface Externa (RIEX)	
-3.4	Requisitos/Restrições de Plataforma de Hardware (RPHW)	
-3.5	Requisitos/Restrições de Plataforma de Software (RPSW)	
-3.6 	Requisitos/Restrições de Desempenho (RDES)	
-3.7	Requisitos/restrições de disponibilidade (RDIS)	
-3.8	Requisitos/Restrições de Segurança (RSEG)	
-3.9	Requisitos/Restrições de Manutenibilidade (RMAN)	
-3.10	Requisitos/Restrições de Documentação (RDOC)	
-4.	Casos de Uso e Requisitos Funcionais	
-4.1.	Diagramas de Caso de Uso e Lista de casos de uso	
-4.2.	Descrição de Casos de Uso	
-5.	Requisitos Futuros (RFUT)	
-6.	Referências cruzadas complementares	
-7.	Aprovação Formal	
-8.	Bibliografia	
-9. Anexos
-
+* 2. [Descrição do problema e do sistema](#2-descrição-do-problema-e-do-sistema)
+    * 2.1 [Identificação e missão do Sistema](#21-identificação-e-missão-do-sistema)	
+    * 2.2 [Domínio do problema e contexto de sua aplicação](#22-domínio-do-problema-e-contexto-de-sua-aplicação)	
+    * 2.3 [Descrição dos interessados do sistema](#23-descrição-dos-interessados-do-sistema)	
+* 3. [Requisitos e restrições não funcionais](#3-requisitos-e-restrições-não-funcionais)
+    * 3.1 [Requisitos e Restrições de Usabilidade (RUS)](#31-requisitos-e-restrições-de-usabilidade-rus)	
+    * 3.2 [Requisitos e Restrições de Interface Homem-Computador (RHIC)](#32-requisitos-e-restrições-de-interface-homem-computador-rhic)	
+    * 3.3 [Requisitos e Restrições de Interface Externa (RIEX)](#33-requisitos-e-restrições-de-interface-externa-riex)	
+    * 3.4 [Requisitos e Restrições de Plataforma de Hardware (RPHW)](#34-requisitos-e-restrições-de-plataforma-de-hardware-rphw)	
+    * 3.5 [Requisitos e Restrições de Plataforma de Software (RPSW)](#35-requisitos-e-restrições-de-plataforma-de-software-rpsw)	
+    * 3.6 [Requisitos e Restrições de Desempenho (RDES)](#36-requisitos-e-restrições-de-desempenho-rdes)	
+    * 3.7 [Requisitos e restrições de disponibilidade (RDIS)](#37-requisitos-e-restrições-de-disponibilidade-rdis)	
+    * 3.8 [Requisitos e Restrições de Segurança (RSEG)](#38-requisitos-e-restrições-de-segurança-rseg)	
+    * 3.9 [Requisitos e Restrições de Manutenibilidade (RMAN)](#39-requisitos-e-restrições-de-manutenibilidade-rman)	
+    * 3.10 [Requisitos e Restrições de Documentação (RDOC)](#310-requisitos-e-restrições-de-documentação-rdoc)
+* 4. [Casos de Uso e Requisitos Funcionais](#4-casos-de-uso-e-requisitos-funcionais)	
+    * 4.1 [Diagramas de Caso de Uso e Lista de casos de uso](#41-diagramas-de-caso-de-uso-e-lista-de-casos-de-uso)	
+    * 4.2 [Descrição de Casos de Uso](#42-descrição-de-casos-de-uso)	
+* 5. [Requisitos Futuros (RFUT)](#5-requisitos-futuros-rfut)	
+* 6. [Referências cruzadas complementares](#6-referências-cruzadas-complementares)	
+* 7. [Aprovação Formal](#7-aprovação-formal)	
+* 8. [Bibliografia](#8-bibliografia)	
+* 9. [Anexos](#9-anexos)	
 
 ## 1. Introdução
 --------------
@@ -116,7 +115,7 @@ Quando um musico está preocupado com a parte técnica da execução, muitas vez
 **CSU11**- Reproduzir compasso
 
 --------------------------------------------
-### 3.1 Requisitos/Restrições de Usabilidade (RUS)
+### 3.1 Requisitos e Restrições de Usabilidade (RUS)
 | Ref. 	|              Descrição                                               	| Caso de Uso     	|
 |------	|-------------------------------------------------------------------	|-----------------	|
 | RUS1 	| O usuário pode definir a velocidade do metrônomo dentro de um intervalo de 1 a 300 bpms.                                             	| CSU2            	|
@@ -125,7 +124,7 @@ Quando um musico está preocupado com a parte técnica da execução, muitas vez
 | RUS4 	| O numerador do compasso não pode ser maior que 16 e o denominador do compasso só pode ser múltiplos de 2 e não pode ser maior que 32 	| CSU1            	|
 | RUS5 	| O sistema deve inicializar com valores padrões de compasso 4/4 e velocidade 120 bpms e um som padrão. 	| Não se aplica.            	|
 
-### 3.2	Requisitos/Restrições de Interface Homem-Computador (RHIC)
+### 3.2	Requisitos e Restrições de Interface Homem-Computador (RHIC)
 | Ref.  	|                          Descrição                       	| Caso de Uso |
 |-------	|----------------------------------------------------------	|---------------|
 | RIHC1 	| Não é aceito nenhum nenhuma que contenha caracteres especiais, não possui suporte para entradas via teclado. As entradas que precisam ser fornecidas serão inseridas através de parâmetros pré-definidos. 	| CSU1,CSU2, CSU3,CSU4, CSU7,CSU8, CSU9. 	|
@@ -137,28 +136,28 @@ Quando um musico está preocupado com a parte técnica da execução, muitas vez
 |-------	|----------------------------------------------------------	|---------------|
 | RIEX1 	| O software do sistema deve ser integrado com as redes sociais e publicar (com a devida autorização do usuário) nelas a utilização do sistema pelo usuário.| CSU10	|
 
-### 3.4 Requisitos/Restrições de Plataforma de Hardware (RPHW)
+### 3.4 Requisitos e Restrições de Plataforma de Hardware (RPHW)
 | Ref.  	|                          Descrição                       	| Caso de Uso |
 |-------	|----------------------------------------------------------	|---------------|
 | RPHW1 	| O aparelho deverá ter um processador acima de 1 ghz.          | Todos	|
 
-### 3.5 Requisitos/Restrições de Plataforma de Software (RPSW)
+### 3.5 Requisitos e Restrições de Plataforma de Software (RPSW)
 | Ref.  	|                          Descrição                       	| Caso de Uso |
 |-------	|----------------------------------------------------------	|---------------|
 | RPSW1 	| O aparelho deve ter o sistema operacional 4.0 (Kit Kat) ou superior | Todos	|
 
-### 3.6 	Requisitos/Restrições de Desempenho (RDES)
+### 3.6 Requisitos e Restrições de Desempenho (RDES)
 | Ref.  	|                          Descrição                       	| Caso de Uso |
 |-------	|----------------------------------------------------------	|---------------|
 | RDES1 	| O sistema não pode travar/encerrar o processo com frequência.  | Todos	|
 | RDES2 	| O compasso deve ser preciso e tocado aproximadamente simultâneo, não podendo ficar fora do ritmo do som do compasso. | Exceção do compasso.	|
 
-### 3.7 Requisitos/restrições de disponibilidade (RDIS).
+### 3.7 Requisitos e restrições de disponibilidade (RDIS).
 | Ref.  	|                          Descrição                       	| Caso de Uso |
 |-------	|----------------------------------------------------------	|---------------|
 | RDIS1 	| O aplicativo deve inicializar por completo em até 3 segundos.  | Inicialização|
 
-### 3.8 Requisitos/Restrições de Segurança (RSEG)
+### 3.8 Requisitos e Restrições de Segurança (RSEG)
 | Ref.  	|              Descrição                      	| Caso de Uso 	|
 |-------	|------------------------------------------	|-------------	|
 | RSEG1 	| Ao se conectar com as redes sociais e for ser feita alguma publicação, sempre pedir permissão. 	| CSU10|
@@ -167,12 +166,12 @@ Quando um musico está preocupado com a parte técnica da execução, muitas vez
 | RSEG4 	| Não acessar as redes sociais sem a devida autorização.       | CSU10       	|
 | RSEG5 	| Não compartilhar dados com as redes integradas.              | CSU10       	|
 
-### 3.9 Requisitos/Restrições de Manutenibilidade (RMAN)
+### 3.9 Requisitos e Restrições de Manutenibilidade (RMAN)
 | Ref.  	|                          Descrição                       	| Caso de Uso |
 |-------	|----------------------------------------------------------	|---------------|
 | RMAN1 	|Será utilizado a ferramenta Javadoc para padronizar e facilitar o entendimento do código-fonte | Todos|
 
-### 3.10 Requisitos/Restrições de Documentação (RDOC)
+### 3.10 Requisitos e Restrições de Documentação (RDOC)
 | Ref.  	|                          Descrição                       	| Caso de Uso |
 |-------	|----------------------------------------------------------	|---------------|
 | RDOC1 	|Devem ser lançadas as notas de release a cada nova baseline. | Não se aplica|
