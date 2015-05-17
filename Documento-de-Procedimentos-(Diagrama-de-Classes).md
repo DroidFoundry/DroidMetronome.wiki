@@ -1,5 +1,5 @@
-<!-- Template do Documento de casos de testes versão em Markdown-->
-\<Nome do Projeto\>
+<!--Documento de casos de testes versão em Markdown-->
+\<Documento de Procedimentos (Diagrama de Classes)\>
 ===================
 
 Índice Analítico
