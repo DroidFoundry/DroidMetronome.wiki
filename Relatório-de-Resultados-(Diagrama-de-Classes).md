@@ -20,7 +20,9 @@ Documento de procedimentos
 | Diagrama de classe  | Hiago Augusto Koziel Rahmig |
 
 ## 2. Relátório dos Procedimentos
-Procedimentos | Resultado | Comentário |
+
+| Procedimentos | Resultado | Comentário |
+|-------------|-----------|------------|
 | * [ ] Estilo arquitetural representado no diagrama é o MVC | | |
 | * [ ] Os relacionamentos entre as classes estão coerentes | | |
 | * [ ] A distribuição das classes dos pacotes estão corretas | | |
