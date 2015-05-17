@@ -1,0 +1,152 @@
+<!-- Plano de teste: um dos documentos que compõem o processo de verificação e validação-->
+
+Plano de Verificação e Validação
+=================================
+Índice Analítico
+----------------
+
+* 1. [Objetivo](#1-objetivos)
+* 2. [Definições, acrônimos e abreviações](#2-definições-acrônimos-e-abreviações)
+* 3. [Referências](#3-referências)
+* 4. [Artefatos e Métodos](#4-artefatos-e-métodos)
+* 5. [Procedimentos dos Métodos](#5-procedimentos-dos-métodos)
+    * 5.1 [Procedimentos dos Métodos](#51-procedimentos-dos-métodos)	
+    * 5.2 [Teste Unitário](#52-teste-unitário)	
+* 6. [Ferramentas e Ambiente (falar do git e do Android Studio)](#6-ferramentas-e-Ambiente-falar-do-git-e-do-android-studio)
+* 7. [Equipe e Responsável](#7-equipe-e-responsável)
+* 8. [Cronograma](#8-cronograma)
+
+Plano de Verificação e Validação
+------------------------------------
+
+## 1. Objetivos
+
+O plano de verificação e validação visa prover um padrão mínimo de requisitos que seja escopo do processo de verificação e validação.
+
+## 2. Definições, acrônimos e abreviações
+
+**Validação**: confirmação, por exame e fornecimento de evidência objetiva, de que os requisitos específicos, para um determinado uso pretendido, são atendidos.
+
+**Verificação**: confirmação, por realização de exames, análise e fornecimento de evidências, que os requisitos estão realmente sendo atendidos.
+
+**Produto**: qualquer artefato associado à execução de um processo que se pretende entregar ao cliente ou usuário final.
+
+**Componente de produto**: parte do produto final ou algo usado no seu desenvolvimento que faz parte da entrega.
+Ambiente operacional: ambiente de funcionamento, ou de uso, do produto em questão.
+
+**Teste**: método de garantia da qualidade do produto, consiste em sua análise dinâmica, ou seja, na sua execução com o objetivo de verificar a presença de defeitos e aumentar a confiança de que o produto esteja correto.
+
+**Requisitos**: propriedades que um software deve ter para atender um problema em especial, descreve o entendimento dos objetivos dos usuários e traduzir esses objetivos em funcionalidades do sistema.
+
+**Métrica**: identifica e mede os principais parâmetros que afetam o desenvolvimento de software, indicação quantitativa de algum item específico através de uma unidade de medida padronizada.
+
+## 3. Referências
+*[Lista de documentos citadas no Plano de verificação e validação, assim como suas respectivas fontes no qual poderão ser obtida o conteúdo de tais documentos]*
+
+## 4. Artefatos e Métodos
+Todos os artefatos citados abaixo estão em ordem decrescente de prioridade.
+
+| Artefatos | Método |
+|-----------|--------|
+| Documento de Objetivos e Requisitos(EOR) | 1 |
+| Documento de Arquitetura | 1 |
+| Diagrama de Componentes | 1 |
+| Diagrama de Classes | 1 |
+| Caso de Uso | 1 |
+| Código fonte | 1 |
+| APK | 1 |
+| Relatório de Monitoramento | 1 |
+
+## 5.Procedimentos dos Métodos
+
+|  Nome do método   |            Revisão por pares          | 
+|-------------------------|------------------------------------------------------------------------|
+| ID | 1 |
+| Objetivo do método | Garantir a veracidade e qualidade dos testes. |
+| Procedimento            |         Todo tipo de verificação/validação executado em certo artefato, será também testada por outro integrante da equipe.                  | 
+| Ferramentas necessárias | Isento |
+| Critérios de Êxito:     | Todos os documentos analisados e comprovados por dois integrantes do grupo |
+| Considerações Especiais: | Isento |
+
+| Nome do método      | Teste Unitário | 
+|-------------------------|------------------------------------------------------------------------|
+| ID | 2 |
+| Objetivo do método | Realização de testes, para averiguar defeitos no software (nível de componentes) |
+| Procedimento            | Realizar teste de unidade (menor componente testável do sistema)  | 
+| Ferramentas necessárias | Junit
+| Critérios de Êxito:     | Não identificação de falha e/ou defeito no conjunto de testes unitários realizados |
+| Considerações Especiais: | Isento |
+
+| Nome do método      | Teste de integração | 
+|-------------------------|------------------------------------------------------------------------|
+| ID | 3 |
+| Objetivo do método | Realização de testes, para averiguar defeitos no software (combinação de módulos, de componentes unitários) |
+| Procedimento            | Realizar teste de integração (módulos pequenos agurpados em componentes)  | 
+| Ferramentas necessárias | Junit
+| Critérios de Êxito:     | Não identificação de falha e/ou defeito no conjunto de testes integração realizados |
+| Considerações Especiais: | Método que antecede o teste de sistema e precede o teste unitário.|
+
+| Nome do método      | Teste de sistema | 
+|-------------------------|------------------------------------------------------------------------|
+| ID | 4 |
+| Objetivo do método | Verificar qualidade dos testes e seus requisitos em um ambiente de produção, no âmbito de harware e software |
+| Procedimento            | Realizar teste de requisitos funcionais e algumas não funcionais, com maior preocupação com os aspectos gerais do sistema | 
+| Ferramentas necessárias | Junit
+| Critérios de Êxito:     | Não identificação de falha e/ou defeito no conjunto de testes de sistema realizados |
+| Considerações Especiais: | Teste de caixa preta |
+
+ Nome do método      | Verificação de coerência | 
+|-------------------------|------------------------------------------------------------------------|
+| ID | 5 |
+| Objetivo do método | Verificar coerência do texto sob processo de V&V |
+| Procedimento            | Realizar análise de coerência textual no conteúdo do artefato | 
+| Ferramentas necessárias | Isento |
+| Critérios de Êxito:     | Não-ambiguidade no texto, sem repetições desnecessárias |
+| Considerações Especiais: | Isento |
+
+Nome do método      | Verificação de conflitos | 
+|-------------------------|------------------------------------------------------------------------|
+| ID | 6 |
+| Objetivo do método | Verificar conflitos do texto sob processo de V&V |
+| Procedimento            | Analisar se há no conteúdo do artefato, argumentos contraditórios | 
+| Ferramentas necessárias | Isento |
+| Critérios de Êxito:     | Sem contradição |
+| Considerações Especiais: | Isento |
+
+## 6. Ferramentas e Ambiente(falar do git e do Android Studio)
+* O principal ambiente de desenvolvimento que será utilizado para realizar os procedimentos de verificação e validação será Android Studio,
+sendo os artefatos gerados, depositados e monitorados na ferramenta de configuração Github.
+ 
+* Junit (Android testing framework)
+   * Suíte de teste baseadas eh Junit.
+   * Disponibilização do Monkeyrunner: API para dis.
+* Mokito
+   * teste utilizando mocks.
+
+## 7. Equipe e Responsável
+
+| Equipe de verificação e validação | Responsável |
+|-----------------------------------|-------------|
+| Renan Ofugi Mikami | Gerente de verificação e validação e tester |
+| Gabriela Aimée Guimarães | tester |
+| Gustavo Moraes dos Santos | tester |
+| Hiago Augusto Koziel Rahmig | tester |
+| Paulo de Oliveira Neto | tester |
+| Pedro Henrique Silva Farias | tester |
+| Julianny Alves da Silva | tester |
+
+## 8. Cronograma
+A tabela abaixo especifica as datas de entrega dos registros da execução e dos procedimentos realizados nas atividades de V&V para a primeira sprint, baseados no Plano de Projeto.
+
+| Artefatos | Documento de Procedimentos | Relatório de Resultados | Responsável |
+|-----------|----------------------------|-------------------------|-------------|
+| Documento de Objetivos e Requisitos(EOR) | 16/05 | 17/05 | Gustavo Moraes e Pedro Henrique |
+| Documento de Arquitetura | 16/05 | 17/05 | Pedro Henrique e Gabriela Aimée |
+| Diagrama de Componentes | 16/05 | 17/05 | Paulo de Oliveira e Renan Ofugi |
+| Diagrama de Classes | 16/05 | 17/05 | Gabriela Aimée e Hiago Koziel |
+| Caso de Uso | 16/05 | 17/05 | Renan Ofugi e Julianny Alves |
+| Teste Unitário | 16/05 | 17/05 | Pedro Herique e Julianny Alves |
+| Teste de Integração | 16/05 | 17/05 | Renan Ofugi e Hiago Koziel  |
+| Teste de Sistema | 16/05 | 17/05 | Paulo de Oliveira e Gabriela Aimée |
+| APK | 16/05 | 17/05 | Renan Ofugi e Gustavo Moraes |
+| Relatório de Monitoramento | 16/05 | 17/05 | Hiago Koziel e Julianny Alves |
