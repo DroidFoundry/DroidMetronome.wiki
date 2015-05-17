@@ -298,24 +298,7 @@ Este espaço é reservado para o surgimento de futuros requisitos.
 ## 6. Referências cruzadas complementares 
 ---------------------------------------------
 
-Nesta seção são colocadas algumas referências cruzadas que podem ajudar o rastreamento futuro dos requisitos. Estes mapeamentos podem ser feitos em forma de matrizes de rastreabilidade como mostram os exemplos a seguir:
-
-|Requisitos Funcionais | Requisitos Não-Funcionais|
-|---------------------|--------------------------|
-|Colocar identificação do requisito funcional|Colocar a identificação do requisito não funcional vinculado|
-
-|Requisitos Funcionais | Origem do Requisito |
-|---------------------|--------------------------|
-| Colocar identificação dos requisitos funcionais | Colocar a origem do requisito. Pode ser uma entrevista, um questionário, ou outra técnica qualquer de elicitação de requisito aplicada. |
-
-|Requisitos Não-Funcionais | Origem do Requisito |
-|---------------------|--------------------------|
-| Colocar identificação dos requisitos não-funcionais | Colocar a origem do requisito. Pode ser uma entrevista, um questionário, ou outra técnica qualquer de elicitação de requisito aplicada. |
-
-| Casos de Uso | Origem do Caso de Uso |
-|---------------------|--------------------------|
-| Colocar a identificação do requisito funcional | 
-Colocar a origem do caso de uso. Pode ser uma entrevista, um questionário, ou outra técnica  qualquer de elicitação de requisito aplicada. |
+![](https://github.com/gabrielaimeeg/DroidMetronome/blob/master/Projeto/anexos/DroidMetronome_Matriz%20de%20rastreabilidade.png)
 
 ## 7. Aprovação Formal 
 ---------------------------------------------
