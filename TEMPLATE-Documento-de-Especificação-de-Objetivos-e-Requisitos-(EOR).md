@@ -89,67 +89,114 @@ Descrever os perfis de cada interessado envolvido com o sistema.
 ## 3. Requisitos e restrições não funcionais 
 --------------------------------------------
 
---------------------------------------------
+Elaborar uma lista de todos os requisitos não funcionais. Considerar requisitos de informação, de interface, de projeto, de arquitetura de software, de plataforma de hardware, de plataforma de software, de plataforma de comunicação, de desempenho, de disponibilidade, de segurança, de manutenibilidade, de portabilidade e de documentação. A lista poderá ser dividida por tipo de requisito, mas é importante que os requisitos tenham uma identificação única para que possam ser referenciados sem ambigüidades no futuro.
+
 ### 3.1 Requisitos e Restrições de Usabilidade (RUS)
+
+Elaborar uma lista de todas as necessidades de informação que o software não pode deixar de atender. Esta lista deverá ser classificada em informações cadastrais e informações gerenciais. Por exemplo, para um software de vendas existem, entre outras, as seguintes necessidades de informação:
+Exemplo:
+
 | Ref. 	|              Descrição                                               	| Caso de Uso     	|
 |------	|-------------------------------------------------------------------	|-----------------	|
-| RUS1 	| O usuário pode definir a velocidade do metrônomo dentro de um intervalo de 1 a 300 bpms.                                             	| CSU2            	|
-| RUS2 	| O timer de funcionamento do metrônomo pode estar dentro de 1 a 15 minutos.                                                           	| CSU4            	|
-| RUS3 	| Os sons das batidas, vibrações e luzes LED podem ocorrer individuais ou simultaneamente.                                             	| CSU3, CSU7, CS8 	|
-| RUS4 	| O numerador do compasso não pode ser maior que 16 e o denominador do compasso só pode ser múltiplos de 2 e não pode ser maior que 32 	| CSU1            	|
-| RUS5 	| O sistema deve inicializar com valores padrões de compasso 4/4 e velocidade 120 bpms e um som padrão. 	| Não se aplica.            	|
+| RINFx | Descrição do requisito RINFx  | CSUy, CSUm ...  |
+
+Estes requisitos de informação são importantes para verificar a qualidade da modelagem de dados que for feita.       
 
 ### 3.2	Requisitos e Restrições de Interface Homem-Computador (RHIC)
+
+Definir os aspectos de Interface Homem Computador (IHC) como: conteúdo de informações, fatores ergonômicos, dispositivos de interação, formato de apresentação, tipo de diálogo, e mecanismos de ajuda alocados a cada perfil/grupo/tarefa de usuário. Descrever, em particular, os requisitos de usabilidade para cada perfil/grupo/tarefa de usuário. Por exemplo, pode-se definir como requisito que as opções de menu do sistema tenham teclas de atalho associadas. 
+Exemplo:
+
 | Ref.  	|                          Descrição                       	| Caso de Uso |
 |-------	|----------------------------------------------------------	|---------------|
-| RIHC1 	| Não é aceito nenhum nenhuma que contenha caracteres especiais, não possui suporte para entradas via teclado. As entradas que precisam ser fornecidas serão inseridas através de parâmetros pré-definidos. 	| CSU1,CSU2, CSU3,CSU4, CSU7,CSU8, CSU9. 	|
-| RIHC2 	| Deve estar visível na tela principal do sistema a velocidade do compasso e qual compasso está sendo utilizado.                                                                                            	| CSU1, CSU2,CSU4                           	|
-| RIHC3 	| Deve ser utilizado “Google Material Design” para a interface.                                                                                                                                             	| Usado em toda a interface.                	|
+| RIHCx 	| Descrição do requisito RIHCx | CSUy, CSUm ... |
 
 ### 3.3 Requisitos e Restrições de Interface Externa (RIEX)
+
+Identificar e descrever as interfaces com outros softwares/sistemas que o software deverá prover. Por exemplo, um software comercial deve gerar informações para o Sistema de Arrecadação da Secretaria da Fazenda Estadual. O formato dessas informações e o protocolo de envio são definidos pela própria secretaria, e atender essas definições é um requisito do software.
+Exemplo:
+
 | Ref.  	|                          Descrição                       	| Caso de Uso |
 |-------	|----------------------------------------------------------	|---------------|
-| RIEX1 	| O software do sistema deve ser integrado com as redes sociais e publicar (com a devida autorização do usuário) nelas a utilização do sistema pelo usuário.| CSU10	|
+| RIEXx 	| Descrição do requisito RIEXx | CSUy, CSUm ...	|
 
 ### 3.4 Requisitos e Restrições de Plataforma de Hardware (RPHW)
+
+Identificar e descrever requisitos e restrições relacionadas com a plataforma de hardware que será utilizada pelo software:
+Exemplo:
+
 | Ref.  	|                          Descrição                       	| Caso de Uso |
 |-------	|----------------------------------------------------------	|---------------|
-| RPHW1 	| O aparelho deverá ter um processador acima de 1 ghz.          | Todos	|
+| RPHWx	| Descrição do requisito RPHWx | CSUy, CSUm ... |
 
 ### 3.5 Requisitos e Restrições de Plataforma de Software (RPSW)
+
+Se o software tiver que ser executado em plataformas de software específicas, essas plataformas de software deverão ser definidas:
+1. Sistema Operacional: identificar e descrever o sistema operacional em que o software deverá ser executado;
+2. Softwares Básicos: identificar SGBD, linguagem de programação, ferramentas CASE e outros.
+Se houver mais de uma plataforma de software, deve-se especificar qual a plataforma principal e em que situações as outras plataformas podem ser utilizadas.
+Exemplo:
+
 | Ref.  	|                          Descrição                       	| Caso de Uso |
 |-------	|----------------------------------------------------------	|---------------|
-| RPSW1 	| O aparelho deve ter o sistema operacional 4.0 (Kit Kat) ou superior | Todos	|
+| RPSWx | Descrição do requisito RSPWx | CSUy, CSUm ... |
 
 ### 3.6 Requisitos e Restrições de Desempenho (RDES)
+
+Identificar e descrever os requisitos e restrições de desempenho do software.
+Exemplo:
+
 | Ref.  	|                          Descrição                       	| Caso de Uso |
 |-------	|----------------------------------------------------------	|---------------|
-| RDES1 	| O sistema não pode travar/encerrar o processo com frequência.  | Todos	|
-| RDES2 	| O compasso deve ser preciso e tocado aproximadamente simultâneo, não podendo ficar fora do ritmo do som do compasso. | Exceção do compasso.	|
+| RDESx | Descrição do requisito RDESx | CSUy, CSUm ... |
 
 ### 3.7 Requisitos e restrições de disponibilidade (RDIS).
+
+Especificar os requisitos de disponibilidade necessários para o software de uma forma global:
+1. Período de disponibilidade: horário comercial, 24 horas por dia, etc.
+2. Período máximo para recuperação do software em caso de falha.
+Devem ser definidos os tipos de falha e a tolerância aceitável para cada tipo de falha. Os tipos de falha podem ser definidos em função dos requisitos funcionais e de dados, mas não se restringem a estes. Por exemplo: a função “Registrar Venda” deve ter um tempo para recuperação de falha de no máximo uma hora (o que significa que esta função não poderá ficar mais do que uma hora indisponível para o usuário em nenhuma circunstância). 
+Exemplo:
+
 | Ref.  	|                          Descrição                       	| Caso de Uso |
 |-------	|----------------------------------------------------------	|---------------|
-| RDIS1 	| O aplicativo deve inicializar por completo em até 3 segundos.  | Inicialização|
+| RDISx	| Descrição do requisito RDISx | CSUy, CSUm ... |
 
 ### 3.8 Requisitos e Restrições de Segurança (RSEG)
+
+Especificar os requisitos de segurança necessários para controle de acesso ao software. Definir a necessidade, por exemplo, de:
+1. Verificação de senha;
+2. Criptografia de dados;
+3. Registro das operações efetuadas;
+4. Habilitação de funções por perfil de usuário;
+5. Acesso seletivo aos dados e funções.
+Exemplo:
+
 | Ref.  	|              Descrição                      	| Caso de Uso 	|
 |-------	|------------------------------------------	|-------------	|
-| RSEG1 	| Ao se conectar com as redes sociais e for ser feita alguma publicação, sempre pedir permissão. 	| CSU10|
-| RSEG2 	| Pedir permissão apenas para postar no mural.        | CSU10       	|
-| RSEG3 	| Não invadir dados de aplicações que estão integradas ao metrônomo.   | CSU10       	|
-| RSEG4 	| Não acessar as redes sociais sem a devida autorização.       | CSU10       	|
-| RSEG5 	| Não compartilhar dados com as redes integradas.              | CSU10       	|
+| RSEGx | Descrição do requisito RSEGx | CSUy, CSUm ... |
 
 ### 3.9 Requisitos e Restrições de Manutenibilidade (RMAN)
+
+Especificar os requisitos que visam facilitar a manutenção posterior do software, tais como:
+1. Requisitos de reutilização (exemplo: uso de implementação orientada a objetos; bibliotecas de classes e padrões de projeto);
+2. Requisitos de modularização (exemplo: valores para métricas de acoplamento entre módulos; máximo de pontos de função por módulo);
+3. Requisitos de configuração (exemplo: regras para controle de versões);
+4. Requisitos de documentação (exemplo: documentação de programa)
+Exemplo:
+
 | Ref.  	|                          Descrição                       	| Caso de Uso |
 |-------	|----------------------------------------------------------	|---------------|
-| RMAN1 	|Será utilizado a ferramenta Javadoc para padronizar e facilitar o entendimento do código-fonte | Todos|
+| RMANx	| Descrição do requisito RMANx | CSUy, CSUm ... |
 
 ### 3.10 Requisitos e Restrições de Documentação (RDOC)
+
+Especificar os requisitos de documentação do produto de software que será desenvolvido. 
+Exemplo:
+
 | Ref.  	|                          Descrição                       	| Caso de Uso |
 |-------	|----------------------------------------------------------	|---------------|
-| RDOC1 	|Devem ser lançadas as notas de release a cada nova baseline. | Não se aplica|
+| RDOCx | Descrição do requisito RDOCx | CSUy, CSUm ... |
 
 ## 4. Casos de Uso e Requisitos Funcionais
 ---------------------------------
