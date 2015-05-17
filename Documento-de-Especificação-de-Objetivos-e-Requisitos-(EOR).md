@@ -30,8 +30,7 @@ DroidMetronome
 * 5. [Requisitos Futuros (RFUT)](#5-requisitos-futuros-rfut)	
 * 6. [Referências cruzadas complementares](#6-referências-cruzadas-complementares)	
 * 7. [Aprovação Formal](#7-aprovação-formal)	
-* 8. [Bibliografia](#8-bibliografia)	
-* 9. [Anexos](#9-anexos)	
+* 8. [Bibliografia](#8-bibliografia)		
 
 ## 1. Introdução
 --------------
@@ -311,5 +310,4 @@ Por meio deste documento, confirmo que os requisitos aqui presentes abordam toda
 [1] Ronaldo Lopes de Oliveira, EOR – Modelo de Documento de Especificação de Objetivos e Requisitos de Software, Versão 2.0, abril de 2014.
 Meta-Modelo usado como guia para definição do formato e conteúdo deste documento.
 
-## 9. Anexos 
 ---------------------------------------------
