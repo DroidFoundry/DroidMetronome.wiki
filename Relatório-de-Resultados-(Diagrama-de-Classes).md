@@ -16,8 +16,7 @@ Documento de procedimentos
 
 | Artefato Avaliado   | Nome do Responsável   |
 |---------------------|-------------------------|
-| Diagrama de classe  | Gabriela Aimée Guimarães |
-| Diagrama de classe  | Hiago Augusto Koziel Rahmig |
+| Diagrama de classe  | Gabriela Aimée Guimarães e Hiago Augusto Koziel Rahmig |
 
 ## 2. Relátório dos Procedimentos
 
