@@ -44,18 +44,19 @@ Ambiente operacional: ambiente de funcionamento, ou de uso, do produto em quest�
 *[Lista de documentos citadas no Plano de verificação e validação, assim como suas respectivas fontes no qual poderão ser obtida o conteúdo de tais documentos]*
 
 ## 4. Artefatos e Métodos
-Todos os artefatos citados abaixo estão em ordem decrescente de prioridade.
+* Todos os artefatos citados abaixo estão em ordem decrescente de prioridade.
+* A numeração de cada método é representado pelo ID de cada método descrito no 	[procedimentos dos métodos](#5-procedimentos-dos-métodos)
 
 | Artefatos | Método |
 |-----------|--------|
-| Documento de Objetivos e Requisitos(EOR) | 1 |
-| Documento de Arquitetura | 1 |
-| Diagrama de Componentes | 1 |
-| Diagrama de Classes | 1 |
-| Caso de Uso | 1 |
-| Código fonte | 1 |
-| APK | 1 |
-| Relatório de Monitoramento | 1 |
+| Documento de Objetivos e Requisitos(EOR) | 1, 5, 6 |
+| Documento de Arquitetura | 1, 5, 6 |
+| Diagrama de Componentes | 1, 6 |
+| Diagrama de Classes | 1, 6 |
+| Caso de Uso | 1, 6 |
+| Código fonte | 1, 2, 3, 4 |
+| APK | 1, 2, 3, 4 |
+| Relatório de Monitoramento | 1, 5, 6 |
 
 ## 5.Procedimentos dos Métodos
 
@@ -95,27 +96,28 @@ Todos os artefatos citados abaixo estão em ordem decrescente de prioridade.
 | Critérios de Êxito:     | Não identificação de falha e/ou defeito no conjunto de testes de sistema realizados |
 | Considerações Especiais: | Teste de caixa preta |
 
- Nome do método      | Verificação de coerência | 
+| Nome do método      | Verificação de coerência, coesão e conflitos | 
 |-------------------------|------------------------------------------------------------------------|
 | ID | 5 |
 | Objetivo do método | Verificar coerência do texto sob processo de V&V |
-| Procedimento            | Realizar análise de coerência textual no conteúdo do artefato | 
+| Procedimento            | Realizar análise de coerência, coesão das informações no conteúdo do artefato | 
 | Ferramentas necessárias | Isento |
-| Critérios de Êxito:     | Não-ambiguidade no texto, sem repetições desnecessárias |
+| Critérios de Êxito:     | Não-ambiguidade no texto, sem repetições desnecessárias, sem contradição de informações, verbos vagos |
 | Considerações Especiais: | Isento |
 
-Nome do método      | Verificação de conflitos | 
+| Nome do método      | Verificação de conformidade | 
 |-------------------------|------------------------------------------------------------------------|
 | ID | 6 |
-| Objetivo do método | Verificar conflitos do texto sob processo de V&V |
-| Procedimento            | Analisar se há no conteúdo do artefato, argumentos contraditórios | 
+| Objetivo do método | Analisar se o conteúdo do artefato está em conformidade com o planejado |
+| Procedimento            | Verificar se as informações contidas no artefato não-codigo estão corretas | 
 | Ferramentas necessárias | Isento |
-| Critérios de Êxito:     | Sem contradição |
+| Critérios de Êxito:     | Informações corretas |
 | Considerações Especiais: | Isento |
 
 ## 6. Ferramentas e Ambiente(falar do git e do Android Studio)
 * O principal ambiente de desenvolvimento que será utilizado para realizar os procedimentos de verificação e validação será Android Studio,
 sendo os artefatos gerados, depositados e monitorados na ferramenta de configuração Github.
+* Pode haver ferramentas não utilizadas.
  
 * Junit (Android testing framework)
    * Suíte de teste baseadas eh Junit.
@@ -140,13 +142,13 @@ A tabela abaixo especifica as datas de entrega dos registros da execução e dos
 
 | Artefatos | Documento de Procedimentos | Relatório de Resultados | Responsável |
 |-----------|----------------------------|-------------------------|-------------|
-| Documento de Objetivos e Requisitos(EOR) | 16/05 | 17/05 | Gustavo Moraes e Pedro Henrique |
-| Documento de Arquitetura | 16/05 | 17/05 | Pedro Henrique e Gabriela Aimée |
-| Diagrama de Componentes | 16/05 | 17/05 | Paulo de Oliveira e Renan Ofugi |
-| Diagrama de Classes | 16/05 | 17/05 | Gabriela Aimée e Hiago Koziel |
-| Caso de Uso | 16/05 | 17/05 | Renan Ofugi e Julianny Alves |
-| Teste Unitário | 16/05 | 17/05 | Pedro Herique e Julianny Alves |
-| Teste de Integração | 16/05 | 17/05 | Renan Ofugi e Hiago Koziel  |
-| Teste de Sistema | 16/05 | 17/05 | Paulo de Oliveira e Gabriela Aimée |
-| APK | 16/05 | 17/05 | Renan Ofugi e Gustavo Moraes |
-| Relatório de Monitoramento | 16/05 | 17/05 | Hiago Koziel e Julianny Alves |
+| Documento de Objetivos e Requisitos(EOR) | 16/05 | 17/05 | Gustavo Moraes dos Santos e Pedro Henrique Silva Farias |
+| Documento de Arquitetura | 16/05 | 17/05 | Pedro Henrique Silva Farias e Gabriela Aimée Guimarães |
+| Diagrama de Componentes | 16/05 | 17/05 | Paulo de Oliveira Neto e Renan Ofugi Mikami |
+| Diagrama de Classes | 16/05 | 17/05 | Gabriela Aimée Guimarães e Hiago Augusto Koziel Rahmig |
+| Caso de Uso | 16/05 | 17/05 | Renan Ofugi Mikami e Julianny Alves da Silva |
+| Teste Unitário | 16/05 | 17/05 | Pedro Herique Silva Farias e Julianny Alves da Silva |
+| Teste de Integração | 16/05 | 17/05 | Renan Ofugi Mikami e Hiago Augusto Koziel Rahmig |
+| Teste de Sistema | 16/05 | 17/05 | Paulo de Oliveira Neto e Gabriela Aimée Guimarães |
+| APK | 16/05 | 17/05 | Renan Ofugi Mikami e Gustavo Moraes dos Santos |
+| Relatório de Monitoramento | 16/05 | 17/05 | Hiago Augusto Koziel Rahmig e Julianny Alves da Silva |
