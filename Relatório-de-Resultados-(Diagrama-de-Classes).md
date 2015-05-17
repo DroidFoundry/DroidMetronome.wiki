@@ -19,12 +19,12 @@ Documento de procedimentos
 | Diagrama de classe  | Gabriela Aimée Guimarães |
 | Diagrama de classe  | Hiago Augusto Koziel Rahmig |
 
-## 2. Procedimentos
-
-* [ ] Estilo arquitetural representado no diagrama é o MVC;
-* [ ] Os relacionamentos entre as classes estão coerentes;
-* [ ] A distribuição das classes dos pacotes estão corretas;
-* [ ] As representações estão seguindo as regras da UML;
-* [ ] As classes específicas do Android estão sendo representadas;
-* [ ] As classes estão com alta coesão (cada classe possui responsabilidade única, possuindo uma única responsabilidade, executá-las de maneira satisfatória e não assumir responsabilidades que não são suas) e coerência;
-* [ ] As classes possuem um baixo acoplamento (o quanto uma classe depende de outra para funcionar);
+## 2. Relátório dos Procedimentos
+Procedimentos | Resultado | Comentário |
+| * [ ] Estilo arquitetural representado no diagrama é o MVC | | |
+| * [ ] Os relacionamentos entre as classes estão coerentes | | |
+| * [ ] A distribuição das classes dos pacotes estão corretas | | |
+| * [ ] As representações estão seguindo as regras da UML | | |
+| * [ ] As classes específicas do Android estão sendo representadas | | |
+| * [ ] As classes estão com alta coesão (cada classe possui responsabilidade única, possuindo uma única responsabilidade, executá-las de maneira satisfatória e não assumir responsabilidades que não são suas) e coerência | | |
+| * [ ] As classes possuem um baixo acoplamento (o quanto uma classe depende de outra para funcionar) | | |
