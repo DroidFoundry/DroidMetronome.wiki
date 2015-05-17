@@ -6,7 +6,8 @@ Documento de Procedimentos (Diagrama de Classes)
 ----------------
 
 * 1. [Identificação do Documento](#1-identificação-do-documento)
-* 2. [Procedimentos](#21-procedimentos)
+* 2. [Procedimentos](#2-procedimentos)
+    * 2.1 [Atividades](#21-atividades)	
 
 
 Documento de procedimentos
@@ -17,7 +18,11 @@ Documento de procedimentos
 
 | Artefato Avaliado   | Nome do Responsável   |
 |---------------------|-------------------------|
-| Nome do Artefato  | Nome do Avaliador |
+| Diagrama de classe  | Gabriela Aimée Guimarães |
+| Diagrama de classe  | Hiago Augusto Koziel Rahmig |
 
 ## 2. Procedimentos
+
+
+
 [_Os procedimentos de validação são definidos e detalhados.Este procedimento deve conter as atividades / funcionalidades a serem validadas e verificadas._]
