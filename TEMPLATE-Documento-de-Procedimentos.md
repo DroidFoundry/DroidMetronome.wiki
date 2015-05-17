@@ -7,13 +7,9 @@
 Índice Analítico
 ----------------
 
-* 1. [Introdução](#1-introdução)
-* 2. [Documento de procedimentos](#2-documento-de-procedimentos)
-    * 2.1 [Procedimentos de validação e verificação](#21-procedimentos-de-validação-e-verificação)
-        * 2.1.1 [Planejamento](#211-planejamento)
-        * 2.1.2 [Projeto de casos de teste](#212-projeto-de-casos-de-teste)
-        * 2.1.3 [Execução](#213-execução)
-        * 2.1.4 [Avaliação](#214-avaliação)
+* 1. [Identificação do Documento](#1-identificação-do-documento)
+* 2. [Procedimentos](#21-procedimentos)
+
 
 Documento de procedimentos
 --------------------------------------
@@ -23,5 +19,5 @@ Documento de procedimentos
 |Artefato Analisado|**Nome do Artefato**|
 |Responsável | **Nome do Avaliador**|
 
-## 2. Procedimentos de validação e verificação
-[_Os procedimentos de validação são definidos e detalhados.[Este procedimento deve conter as atividades / funcionalidades a serem testadas._]
+## 2. Procedimentos
+[_Os procedimentos de validação são definidos e detalhados.Este procedimento deve conter as atividades / funcionalidades a serem validadas e verificadas._]
