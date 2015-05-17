@@ -23,8 +23,8 @@ Documento de procedimentos
 
 | Procedimentos | Resultado | Comentário |
 |-------------|-----------|------------|
-|  ☑ Estilo arquitetural representado no diagrama é o MVC | | |
-|  ☑ Os relacionamentos entre as classes estão coerentes | | |
+|  ☑ Estilo arquitetural representado no diagrama é o MVC | Aprovado | - |
+|  ☑ Os relacionamentos entre as classes estão coerentes | Reprovado | Nos casos de composição (relação entre as classes MainActivity e a Executer, e entre as classes Executer e Compasso), a representação gráfica está incorreta |
 |  ☑ A distribuição das classes dos pacotes estão corretas | | |
 |  ☑ As representações estão seguindo as regras da UML | | |
 |  ☑ As classes específicas do Android estão sendo representadas | | |
