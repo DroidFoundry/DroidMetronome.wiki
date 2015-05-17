@@ -23,7 +23,7 @@ Documento de procedimentos
 
 | Procedimentos | Resultado | Comentário |
 |-------------|-----------|------------|
-| * [ ] Estilo arquitetural representado no diagrama é o MVC | | |
+|  ☑ Estilo arquitetural representado no diagrama é o MVC | | |
 | * [ ] Os relacionamentos entre as classes estão coerentes | | |
 | * [ ] A distribuição das classes dos pacotes estão corretas | | |
 | * [ ] As representações estão seguindo as regras da UML | | |
