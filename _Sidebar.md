@@ -26,6 +26,7 @@
     * [Plano de Verificação e Validação](Plano de Verificação e Validação)
  * **Procedimentos**
     * [Documento de Procedimentos (Diagrama de Classes)](Documento de Procedimentos (Diagrama de Classes))
+    * [Relatório de Resultados (Diagrama de Classes)](Relatório de Resultados (Diagrama de Classes))
 
 ### Manutenção
  * **Planejamento**
