@@ -57,27 +57,34 @@ Identificar o público alvo do documento, isto é, todos os perfis de pessoas qu
 
 ### 1.3 Organização do documento
 
-
+Descrever suscintamente a organização do documento em seções e o conteúdo de cada seção. Não há necessidade de descer ao nível de subseções.
 
 ### 1.4 Definição de Siglas e Nomenclaturas
 
+Definir e explicar sucintamente siglas e nomencalturas utilizadas neste documento.
+
 ## 2. Descrição do problema e do sistema
 -----------------------------------------
+
+Nesta seção o sistema objeto da especificação de requisitos deve ser descrito. O domínio do problema que deverá ser resolvido pelo sistema deve ser explicado e também as características específicas do problema no contexto da empresa em que o sistema deverá ser utilizado. As subseções seguintes podem ser colocadas no documento EOR para separar cada conteúdo específico, mas também pode ser usado um estilo de texto sem separação de subseções desde que todo o conteúdo seja coberto.
+
 ### 2.1 Identificação e missão do Sistema
+
+Identificar o sistema objeto da especificação de requisitos e definir em poucas palavras qual é a missão do sistema que está sendo considerado neste documento.
 
 ### 2.2 Domínio do problema e contexto de sua aplicação
 
-###2.3 Descrição dos interessados do sistema
+A descrição do domínio do problema deve complementar e detalhar a visão geral do domínio do problema identificando o contexto deste problema no ambiente alvo (ambiente do cliente alvo).
+Exemplo:
+Suponha que o domínio do problema seja a venda de produtos em um comércio varejista. Esta seção deverá explicar em que consiste o problema de vender produtos em uma empresa que atua no comércio varejista, ou seja, descrever genericamente quais são os processos de negócio envolvidos e seus objetivos. Além disso, o problema deve ser contextualizado mostrando as características específicas do problema na empresa alvo.
 
+### 2.3 Descrição dos interessados do sistema
+
+Descrever os perfis de cada interessado envolvido com o sistema.
 
 | Interessado(s) 	| Descrição 	|
 |:----------------:	|---------	|
-|Gerente de requisitos 	|O gerente de requisitos deve desenvolver este EOR buscando uma melhor coerência e detalhamento deste para o compreendimento de todos os interessados e rastreamentos dos requisitos aqui levantados.|
-|Arquiteto de Software |Com base neste EOR, será feito a compreensão dos requisitos e restrições para tomadas de decisões na fase de design e construção do sistema.|
-|Gerente de Projetos   |Para definição do plano de projeto e estimativas de recurso.|
-|Desenvolvedores       |Os desenvolvedores se utilizam do EOR para compreender, através do detalhamento dos requisitos, qual solução que deve ser tomada em forma de código para atender tais requisitos.|
-|Gestor da Qualidade   |Através deste EOR o gestor estará medindo a conformidade entre as necessidades do sistema e o processo adotada para o solucionamento das mesmas.|
-|Verificador e Validador|Tais interessados, podendo ser distintos um do outro, buscarão validar este EOR juntamente com a qualidade de processo e produto.|
+| Nome do perfil do interessado. Por exemplo: (cliente, atendente, vendedor, gerente comercial, etc.) | Descrever o perfil do interessado e como se espera que seja sua interação com o sistema direta ou indiretamente. Por exemplo, o vendedor da loja é a pessoa que atende os clientes e registra as vendas que são feitas. |
 
 ## 3. Requisitos e restrições não funcionais 
 --------------------------------------------
