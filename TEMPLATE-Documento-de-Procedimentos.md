@@ -16,8 +16,10 @@ Documento de procedimentos
 
 ## 1. Identificação do Documento
 
-|Artefato Analisado|**Nome do Artefato**|
-|Responsável | **Nome do Avaliador**|
+
+| Artefato Avaliado   | Nome do Responsável   |
+|---------------------|-------------------------|
+| Nome do Artefato  | Nome do Avaliador |
 
 ## 2. Procedimentos
 [_Os procedimentos de validação são definidos e detalhados.Este procedimento deve conter as atividades / funcionalidades a serem validadas e verificadas._]
