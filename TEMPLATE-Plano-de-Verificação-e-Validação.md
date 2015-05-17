@@ -31,13 +31,7 @@ O plano de verificação e validação visa prover um padrão mínimo de requisi
 
 | Artefatos |
 |-----------|
-| Relatório de Monitoramento |
-| Caso de Uso |
-| Diagrama de classe |
-| Documento de arquitetura |
-| Diagrama de Componentes |
-| Código fonte |
-| APK |
+| Lista de Artefatos que passarão por V&V |
 
 ## 5. Requisitos a testar 
 * Teste Funcional
