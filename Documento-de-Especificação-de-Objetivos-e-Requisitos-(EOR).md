@@ -181,7 +181,7 @@ Quando um musico está preocupado com a parte técnica da execução, muitas vez
 
 ### 4.1 Diagramas de Caso de Uso e Lista de casos de uso
 
-![](https://drive.google.com/open?id=0B6-4xu4B3bPdQXhrLU1RaGxVa28&authuser=0)
+![](https://github.com/gabrielaimeeg/DroidMetronome/blob/master/Projeto/anexos/DroidMetronome_Diagrama%20de%20caso%20de%20uso.png)
 
 ### 4.2 Descrição de Casos de Uso
 
