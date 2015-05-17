@@ -18,6 +18,7 @@
 ### Engenharia de Requisitos e Arquitetura
  * **Planejamento**
     * [Documento de Especificação de Objetivos e Requisitos (EOR)](Documento de Especificação de Objetivos e Requisitos (EOR))
+    * [Documento de Arquitetura de Software (DAS)](Documento de Arquitetura de Software (DAS))
  * **Procedimentos**
     * []()
 
