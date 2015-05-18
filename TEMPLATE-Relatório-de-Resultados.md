@@ -1,12 +1,20 @@
-1 – Stakeholders
+## 1. Stakeholders
 
-< Lista de interessados >
+*[ Aqui deve ser definido a lista de interessados ]*
 
-2 – Artefatos Analisados
+| Artefato Avaliado   | Nome do Responsável   |
+|---------------------|-------------------------|
+| *[Artefato Exemplo]* | *[Responsável exemplo]* |
 
-< Uma lista de todos os artefatos analisados >
+##2. Artefatos Analisados
 
-3 – Resultados Detalhados de Artefatos
+*[ Aqui deve ser definido a lista de todos os artefatos analisados ]*
+
+| Procedimentos | Resultado | Comentário |
+|-------------|-----------|------------|
+|   |   |   |
+
+##3. Resultados Detalhados de Artefatos
 
 |    Resultado:              |        01                                        |
 |----------------------------|--------------------------------------------------|
@@ -27,10 +35,10 @@ d) Os resultados permitem aprovação do artefato?
 
 e) O produto está pronto para o uso pretendido?
 
-4 – Resultado Final
+## 4. Resultado Final
 
-< Relatório de aprovação ou rejeição dos artefatos> 
+*[ Relatório de aprovação ou rejeição dos artefatos ]* 
 
-5 – Comentários adicionais
+## 5. Comentários adicionais
 
-< Comentários adicionais do gerente de verificação e validação >
+*[ Comentários adicionais do gerente de verificação e validação ]*
