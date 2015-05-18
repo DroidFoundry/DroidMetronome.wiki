@@ -61,25 +61,25 @@ Existem algumas restrições de requisito e de sistema principais que têm uma r
 *[Esta seção descreve os requisitos de software e os objetivos que têm um impacto significativo na arquitetura, como proteção, segurança, privacidade, uso de um produto desenvolvido internamente e adquirido pronto para ser usado, portabilidade, distribuição e reutilização. Ela também captura as restrições especiais que podem ser aplicáveis: estratégia de design e implementação, ferramentas de desenvolvimento, estrutura das equipes, cronograma, código-fonte legado e assim por diante.]*
 
 ## 4. Visão de Casos de Uso
-![](https://github.com/gabrielaimeeg/DroidMetronome/blob/master/Projeto/anexos/DroidMetronome_Diagrama%20de%20caso%20de%20uso.png)
+![Diagrama_de_Caso_de_Uso](https://raw.githubusercontent.com/gabrielaimeeg/DroidMetronome/43bea8f55fa37f880e07a527669c8c56fde50f1b/Projeto/anexos/DroidMetronome_Diagrama%20de%20caso%20de%20uso.png)
 
 ### 4.1 Realizações de Casos de Uso
 
-- Definir compasso: Este caso ocorre quando o usuário define a divisão quantitativa de pulsos e repousos em uma composição musical. 
+- Definir compasso: Este caso ocorre quando o usuário define a divisão quantitativa de pulsos e repousos em uma composição musical.
 - Definir velocidade do compasso do metrônomo: Este caso ocorre quando o usuário modifica a velocidade dos batimentos do metrônomo, sendo estes medidos em BPM (batidas por minuto).
-- Definir som do compasso: Este caso ocorre quando o usuário seleciona alguns sons pré-definidos. 
+- Definir som do compasso: Este caso ocorre quando o usuário seleciona alguns sons pré-definidos.
 - Colocar timer de funcionamento do metrônomo: Este caso ocorre quando o usuário defini um tempo de duração das batidas.
 - Escolher figura rítmica: Este caso ocorre quando a figura rítmica sendo uma parte fundamental para o funcionamento de um metrônomo, assim defini a duração do compasso.
 - Visualizar informações sobre o aplicativo: Este caso ocorre quando o usuário deseja visualizar algumas informações a respeito do sistema “DroidMetronome”.
 - Definir modo vibratório: Este caso ocorre quando o usuário deseja que o metrônomo vibre de forma a acompanhar os batimentos.
-- Definir modo LED: Este caso ocorre quando o usuário acende ou desliga a luz LED do aparelho de forma a acompanhar os batimentos. 
+- Definir modo LED: Este caso ocorre quando o usuário acende ou desliga a luz LED do aparelho de forma a acompanhar os batimentos.
 - Definir modo Auto-Lock: Este caso ocorre quando o usuário bloqueia o aplicativo para que a tela não seja bloqueada durante a execução do compasso.
 - Integrar com redes sociais: Este caso ocorre quando o usuário divulga que está usando o sistema “DroidMetronome” para as redes sociais como Twitter, Facebook, Whattsapp entre outros.
 - Reproduzir compasso: Este caso ocorre quando o usuário inicia as batidas do metrônomo com as configurações selecionadas por ele.
 
 ## 5. Visão Lógica
 
-Descreve as classes mais importantes, sua organização em pacotes e subsistemas de serviço, e a organização desses subsistemas em camadas. 
+Descreve as classes mais importantes, sua organização em pacotes e subsistemas de serviço, e a organização desses subsistemas em camadas.
 
 ### 5.1 Visão Geral
 
@@ -88,14 +88,34 @@ A visão geral do DroidMetronome é composta por 3 pacotes:
 - Controller: Este determina o fluxo de apresentação servindo como uma camada intermediária, ou seja, o intercessor entre o View e o Model.
 - Model: Este é responsável por tudo oque a aplicação ira fazer. Modelando os dados e o comportamento do sistema, bem como preocupa com o armazenamento, manipulação e geração de dados, sendo um encapsulador de dados e de comportamento independente da apresentação (view).
 
-*[Subir imagem do drive: RepresentacaoMVC.png]*
-
+![Camadas_MVC](https://raw.githubusercontent.com/gabrielaimeeg/DroidMetronome/43bea8f55fa37f880e07a527669c8c56fde50f1b/Projeto/anexos/DroidMetronome_Representa%C3%A7%C3%A3o%20da%20Arquitetura%20-%20MVC.png)
 
 ### 5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 
-*[Subir imagem do drive: Diagrama de Classe.png]*
+![Diagrama_de_Classes_DroidMetronome](https://raw.githubusercontent.com/gabrielaimeeg/DroidMetronome/43bea8f55fa37f880e07a527669c8c56fde50f1b/Projeto/anexos/DroidMetronome_DiagramaDeClasses.png)
 
-*[Para cada pacote significativo, inclua uma subseção com o respectivo nome, uma breve descrição e um diagrama com todos os pacotes e classes significativos nele contidos.
+Pacote - View
+Classes:
+- MainActivity: Esta classe será a interface para o usuário, nela é onde realiza a entrada de dados. Onde possui como atributos principais:
+     executer : E o objeto que prepara e executa o compasso.
+     inExecution: E um boolean que faz a verificação da execução.
+
+- Activity: E a classe de interface da plataforma android.
+
+Pacote - Control
+Classes:
+- Executer: Responsavel para o preparamento e execução do compasso. Onde possui como atributo principal:
+    compasso: Chama a classe Compasso para dentro da classe Executer para realizar as funções de definição e reprodução dos sons.
+
+- Interface Runnable: Uma interface de thread.
+
+- FrontConversor: Responsavel pela conversão dos dados da interface frontEnd para BackEnd.
+
+Pacote - Model
+Classes:
+- Compasso: Uma thread que assume o papel de armazenamento dos atributos e execuções dos sons.
+- AudioPlayer: Executor do som quando chamado pela classe compasso.
+
 
 Para cada classe significativa no pacote, inclua o respectivo nome, uma breve descrição e, opcionalmente, uma descrição de algumas de suas responsabilidades, operações e atributos mais importantes.]*
 
