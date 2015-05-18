@@ -1,5 +1,5 @@
 <!-- Documento de Arquitetura de Software -->
-\<DroidMetronome\>
+DroidMetronome
 ===================
 Índice Analítico
 ----------------
