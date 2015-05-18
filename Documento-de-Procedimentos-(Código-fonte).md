@@ -4,7 +4,7 @@
 * 1. [Descrição do Documento](#1-identificação-do-documento)
 * 2. [Procedimentos](#2-procedimentos)
 
-Relatório de Resultados (Código fonte)
+Documento de Procedimentos (Código fonte)
 --------------------------------------
 
 ## 1. Descrição do Documento
