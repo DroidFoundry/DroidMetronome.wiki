@@ -1,0 +1,29 @@
+<!--Documento de casos de testes versão em Markdown-->
+Documento de Procedimentos (Documento de Objetivos e Requisitos)
+===================
+
+Índice Analítico
+----------------
+
+* 1. [Identificação do Documento](#1-identificação-do-documento)
+* 2. [Procedimentos](#2-procedimentos)
+
+Documento de procedimentos
+--------------------------------------
+
+## 1. Identificação do Documento
+
+
+| Artefato Avaliado   | Nome do Responsável   |
+|---------------------|-------------------------|
+| Documento de Objetivos e Requisitos |       |
+| Documento de Objetivos e Requisitos |       |
+
+## 2. Procedimentos
+
+* [ ] Os casos de uso implementado na sprint estão de acordo com os definidos no EOR;
+* [ ] Os casos de uso definidos no EOR não estão ambíguos;
+* [ ] Os casos de uso definidos no EOR não estão contraditórios;
+* [ ] A matriz de rastreabilidade está de acordo com os casos definidos no EOR;
+* [ ] O documento de EOR está de acordo com a formatação padrão dos documentos;
+* [ ] Os atalhos no índice do documento estão apontando para os tópicos corretos;
