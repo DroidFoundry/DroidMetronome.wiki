@@ -36,8 +36,6 @@ Uma vez terminada a elicitação de requisitos de um sistema, obtém-se a necess
 
 Este documento apresenta uma visão geral abrangente da arquitetura do sistema e utiliza uma série de visões arquiteturais diferentes para ilustrar os diversos aspectos do sistema. Sua intenção é capturar e transmitir as decisões significativas do ponto de vista da arquitetura que foram tomadas em relação ao sistema.
 
-*[Esta seção define a finalidade do Documento de Arquitetura de Software, na documentação geral do projeto, e contém uma breve descrição da estrutura do documento. Os públicos específicos do documento devem ser identificados, com uma indicação de como devem usá-lo.]*
-
 ### 1.2 Escopo
 
 Este Documento de Arquitetura de Software se aplica ao aplicativo DroidMetronome.
