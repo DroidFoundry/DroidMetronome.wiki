@@ -26,8 +26,17 @@
  * **Planejamento**
     * [Plano de Verificação e Validação](Plano de Verificação e Validação)
  * **Procedimentos**
-    * [Documento de Procedimentos (Diagrama de Classes)](Documento de Procedimentos (Diagrama de Classes))
-    * [Relatório de Resultados (Diagrama de Classes)](Relatório de Resultados (Diagrama de Classes))
+    * ***EOR***
+        * [Documento de procedimentos (EOR)](Documento de procedimentos (EOR))
+    * ***Casos de uso***
+        * [Documento de procedimentos (Casos de uso)](Documento de procedimentos (Casos de uso))
+    * ***Diagrama de componentes***
+        * [Documento de procedimentos (Diagrama de componentes)](Documento de procedimentos (Diagrama de componentes))
+    * ***Diagrama de classes***
+        * [Documento de Procedimentos (Diagrama de Classes)](Documento de Procedimentos (Diagrama de Classes))
+        * [Relatório de Resultados (Diagrama de Classes)](Relatório de Resultados (Diagrama de Classes))
+    * ***Código fonte***
+        * [Documento de Procedimentos (Código fonte)](Documento de Procedimentos (Código fonte))
 
 ### Manutenção
  * **Planejamento**
