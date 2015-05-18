@@ -52,9 +52,11 @@ Documento de Especificação de Objetivos e Requisitos (EOR)
 
 ## 2. Representação da Arquitetura
 
-*[Esta seção descreve qual é a arquitetura de software do sistema atual e como ela é representada. Nas Visões de Casos de Uso, Lógica, do Processo, de Implantação e de Implementação, este documento enumera as visões necessárias e, para cada uma delas, explica os tipos de elementos do modelo que contém.]*
+Este documento apresenta a arquitetura como uma série de visões: visão de casos de uso, visão lógica, visão de processos, visão de implantação e visão de implementação. Essas visões são apresentadas como modelos e utilizam a Linguagem Unificada de Modelagem (UML).
 
 ## 3. Metas e Restrições de Arquitetura
+
+Existem algumas restrições de requisito e de sistema principais que têm uma relação significativa com a arquitetura. São elas:
 
 *[Esta seção descreve os requisitos de software e os objetivos que têm um impacto significativo na arquitetura, como proteção, segurança, privacidade, uso de um produto desenvolvido internamente e adquirido pronto para ser usado, portabilidade, distribuição e reutilização. Ela também captura as restrições especiais que podem ser aplicáveis: estratégia de design e implementação, ferramentas de desenvolvimento, estrutura das equipes, cronograma, código-fonte legado e assim por diante.]*
 
@@ -77,6 +79,7 @@ Documento de Especificação de Objetivos e Requisitos (EOR)
 
 ## 5. Visão Lógica
 
+Descreve as classes mais importantes, sua organização em pacotes e subsistemas de serviço, e a organização desses subsistemas em camadas. 
 
 ### 5.1 Visão Geral
 
@@ -85,7 +88,11 @@ A visão geral do DroidMetronome é composta por 3 pacotes:
 - Controller: Este determina o fluxo de apresentação servindo como uma camada intermediária, ou seja, o intercessor entre o View e o Model.
 - Model: Este é responsável por tudo oque a aplicação ira fazer. Modelando os dados e o comportamento do sistema, bem como preocupa com o armazenamento, manipulação e geração de dados, sendo um encapsulador de dados e de comportamento independente da apresentação (view).
 
+*[Subir imagem do drive: RepresentacaoMVC.png]*
+
+
 ### 5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
+
 
 *[Para cada pacote significativo, inclua uma subseção com o respectivo nome, uma breve descrição e um diagrama com todos os pacotes e classes significativos nele contidos.
 
