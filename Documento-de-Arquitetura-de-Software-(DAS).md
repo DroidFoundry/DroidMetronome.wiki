@@ -48,7 +48,7 @@ Documento de Especificação de Objetivos e Requisitos (EOR)
 
 ### 1.5 Visão Geral
 
-*[Esta subseção deve descrever o conteúdo restante do Documento de Arquitetura de Software e explicar como o Documento de Arquitetura de Software está organizado.]*
+Apos a definição da finalidade e escopo deste documento, abaixo vamos estar descrevendo a arquitetura escolhida que melhor soluciona os problemas e necessidade encontrados neste projeto. Assim vamos estar apresentando em 5 visões sendo elas casos de uso, lógica, processo, implantação e implementação.
 
 ## 2. Representação da Arquitetura
 
