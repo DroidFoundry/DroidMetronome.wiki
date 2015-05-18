@@ -17,7 +17,7 @@ Relatório de Resultados (Código fonte)
 
 Os casos de teste no DroidMetronome são possíveis entradas de usuário através da interface gráfica do aplicativo:
 
-**Casos de teste para andamento musical (função `Compasso.setFrequencia`)
+**Casos de teste para andamento musical (função `Compasso.setFrequencia`)**
 
 | Caso de teste | Descrição | Entrada | Saída Esperada |
 |---------------|-----------|---------|----------------|
@@ -27,7 +27,7 @@ Os casos de teste no DroidMetronome são possíveis entradas de usuário atravé
 |       CT4     | BPM = 300 |    300  | Válido         |
 |       CT5     | BPM > 300 |    301  | Inválido       |
 
-**Casos de teste para "numerador" do compasso (função `Compasso.setQuantidadeBatidas`)
+**Casos de teste para "numerador" do compasso (função `Compasso.setQuantidadeBatidas`)**
 
 | Caso de teste | Descrição | Entrada | Saída Esperada |
 |---------------|-----------|---------|----------------|
