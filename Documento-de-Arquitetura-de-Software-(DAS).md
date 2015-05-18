@@ -30,7 +30,7 @@ Documento de Arquitetura de Software
 
 ## 1. Introdução
 
-*[A introdução do Documento de Arquitetura de Software deve apresentar uma visão geral de todo o Documento de Arquitetura de Software. Ela deve incluir a finalidade, o escopo, as definições, os acrônimos, as abreviações, as referências e uma visão geral do Documento de Arquitetura de Software.]*
+Uma vez terminada a elicitação de requisitos de um sistema, obtém-se a necessidade de se ter uma solução de como deve ser estruturado o software de modo que venha atender as restrições e funcionalidades que o software necessita. E esta solução se defini em partes neste documento de arquitetura de software.
 
 ### 1.1 Finalidade
 
@@ -40,15 +40,13 @@ Este documento apresenta uma visão geral abrangente da arquitetura do sistema e
 
 ### 1.2 Escopo
 
-*[Faça uma breve descrição da aplicação do Documento de Arquitetura de Software; o que é afetado ou influenciado por este documento.]*
+Este Documento de Arquitetura de Software se aplica ao aplicativo DroidMetronome.
 
 ### 1.3 Definições, Acrônimos e Abreviações
 
-*[Esta subseção deve apresentar as definições de todos os termos, acrônimos e abreviações necessários para a correta interpretação do Documento de Arquitetura de Software. Essas informações podem ser fornecidas mediante referência ao Glossário do projeto.]*
-
 ### 1.4 Referências
 
-*[Esta subseção deve apresentar uma lista completa de todos os documentos mencionados no Documento de Arquitetura de Software. Cada documento deve ser identificado por título, número de relatório (se aplicável), data e organização responsável pela publicação. Especifique as fontes das quais é possível obter referências. Essas informações podem ser fornecidas por um anexo ou outro documento.]*
+Documento de Especificação de Objetivos e Requisitos (EOR)
 
 ### 1.5 Visão Geral
 
@@ -63,20 +61,31 @@ Este documento apresenta uma visão geral abrangente da arquitetura do sistema e
 *[Esta seção descreve os requisitos de software e os objetivos que têm um impacto significativo na arquitetura, como proteção, segurança, privacidade, uso de um produto desenvolvido internamente e adquirido pronto para ser usado, portabilidade, distribuição e reutilização. Ela também captura as restrições especiais que podem ser aplicáveis: estratégia de design e implementação, ferramentas de desenvolvimento, estrutura das equipes, cronograma, código-fonte legado e assim por diante.]*
 
 ## 4. Visão de Casos de Uso
-
-*[Esta seção lista os casos de uso ou cenários do modelo de casos de uso se eles representam uma funcionalidade central e significativa do sistema final ou se têm uma ampla cobertura de arquitetura, ou seja, se experimentam muitos elementos arquiteturais ou se enfatizam ou ilustram um determinado ponto frágil da arquitetura.]*
+![](https://github.com/gabrielaimeeg/DroidMetronome/blob/master/Projeto/anexos/DroidMetronome_Diagrama%20de%20caso%20de%20uso.png)
 
 ### 4.1 Realizações de Casos de Uso
 
-*[Esta seção ilustra o funcionamento do software, apresentando algumas realizações (ou cenários) de casos de uso selecionadas e explica como os diversos elementos do modelo de design contribuem para a respectiva funcionalidade.]*
+- Definir compasso: Este caso ocorre quando o usuário define a divisão quantitativa de pulsos e repousos em uma composição musical. 
+- Definir velocidade do compasso do metrônomo: Este caso ocorre quando o usuário modifica a velocidade dos batimentos do metrônomo, sendo estes medidos em BPM (batidas por minuto).
+- Definir som do compasso: Este caso ocorre quando o usuário seleciona alguns sons pré-definidos. 
+- Colocar timer de funcionamento do metrônomo: Este caso ocorre quando o usuário defini um tempo de duração das batidas.
+- Escolher figura rítmica: Este caso ocorre quando a figura rítmica sendo uma parte fundamental para o funcionamento de um metrônomo, assim defini a duração do compasso.
+- Visualizar informações sobre o aplicativo: Este caso ocorre quando o usuário deseja visualizar algumas informações a respeito do sistema “DroidMetronome”.
+- Definir modo vibratório: Este caso ocorre quando o usuário deseja que o metrônomo vibre de forma a acompanhar os batimentos.
+- Definir modo LED: Este caso ocorre quando o usuário acende ou desliga a luz LED do aparelho de forma a acompanhar os batimentos. 
+- Definir modo Auto-Lock: Este caso ocorre quando o usuário bloqueia o aplicativo para que a tela não seja bloqueada durante a execução do compasso.
+- Integrar com redes sociais: Este caso ocorre quando o usuário divulga que está usando o sistema “DroidMetronome” para as redes sociais como Twitter, Facebook, Whattsapp entre outros.
+- Reproduzir compasso: Este caso ocorre quando o usuário inicia as batidas do metrônomo com as configurações selecionadas por ele.
 
 ## 5. Visão Lógica
 
-*[Esta seção descreve as partes significativas do ponto de vista da arquitetura do modelo de design, como sua divisão em subsistemas e pacotes. Além disso, para cada pacote significativo, ela mostra sua divisão em classes e utilitários de classe. Apresente as classes significativas do ponto de vista da arquitetura e descreva suas responsabilidades, bem como alguns relacionamentos, operações e atributos de grande importância.]*
 
 ### 5.1 Visão Geral
 
-[Esta subseção descreve toda a decomposição do modelo de design em termos de camadas e de hierarquia de pacotes.]
+A visão geral do DroidMetronome é composta por 3 pacotes:
+- Model: Este não esta preocupado em como a informação foi obtida ou onde ela foi obtida, apenas exibe a informação ao usuário.
+- Controller: Este determina o fluxo de apresentação servindo como uma camada intermediária, ou seja, o intercessor entre o View e o Model.
+- Model: Este é responsável por tudo oque a aplicação ira fazer. Modelando os dados e o comportamento do sistema, bem como preocupa com o armazenamento, manipulação e geração de dados, sendo um encapsulador de dados e de comportamento independente da apresentação (view).
 
 ### 5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 
