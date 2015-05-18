@@ -93,6 +93,7 @@ A visão geral do DroidMetronome é composta por 3 pacotes:
 
 ### 5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 
+*[Subir imagem do drive: Diagrama de Classe.png]*
 
 *[Para cada pacote significativo, inclua uma subseção com o respectivo nome, uma breve descrição e um diagrama com todos os pacotes e classes significativos nele contidos.
 
