@@ -15,11 +15,12 @@ Relatório de Resultados ([*nome do artefato*])
 
 ##1. Stakeholders destinados
 
-*[ Aqui deve ser definido a lista de interessados ]*
+*[ Aqui deve ser definido a lista de interessados. ]*
 
-| Artefato Avaliado   | Nome do Responsável   |
-|---------------------|-------------------------|
-| *[Artefato Exemplo]* | *[Responsável exemplo]* |
+| Nome | Função |
+|------|--------|
+| *[Fulano]* | *[Gerente de X]*|
+| *[Ciclano]* | *[Gerente de Y]*|
 
 ##2. Resultados Detalhados de Artefatos
 
