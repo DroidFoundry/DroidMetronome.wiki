@@ -6,9 +6,9 @@ Relatório de Resultados ([nome do artefato])
 Índice Analítico
 ----------------
 
-* 1. [Stakeholders destinados](#2-stakeholders-destinados)
-* 2. [Resultados Detalhados de Artefatos](#3-resultados-detalhados-de-artefatos)
-* 3. [Comentários adicionais](#4-comentários-adicionais)
+* 1. [Stakeholders destinados](#1-stakeholders-destinados)
+* 2. [Resultados Detalhados de Artefatos](#2-resultados-detalhados-de-artefatos)
+* 3. [Comentários adicionais](#3-comentários-adicionais)
 
 Relatório de Resultados ([*nome do artefato*])
 ----------------
