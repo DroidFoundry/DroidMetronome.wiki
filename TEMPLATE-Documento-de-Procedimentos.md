@@ -1,4 +1,4 @@
-<!-- Template do Documento de casos de testes versão em Markdown-->
+<!-- Template do Documento de Procedimentos versão em Markdown-->
 \<Nome do Projeto\>
 ===================
 
@@ -7,19 +7,18 @@
 Índice Analítico
 ----------------
 
-* 1. [Identificação do Documento](#1-identificação-do-documento)
-* 2. [Procedimentos](#21-procedimentos)
+* 1. [Descrição do Documento](#1-identificação-do-documento)
+* 2. [Procedimentos](#2-procedimentos)
 
-
-Documento de procedimentos
+Relatório de Resultados ([*nome do artefato*])
 --------------------------------------
 
-## 1. Identificação do Documento
+## 1. Descrição do Documento
 
-
-| Artefato Avaliado   | Nome do Responsável   |
-|---------------------|-------------------------|
-| Nome do Artefato  | Nome do Avaliador |
+| Artefato Avaliado |Descrição do artefato| Nome do Responsável |
+|-------------------|---------------------|---------------------|
+| Nome do Artefato  | Descrever a função do artefato no projeto| Nome do Avaliador   |
 
 ## 2. Procedimentos
-[_Os procedimentos de validação são definidos e detalhados.Este procedimento deve conter as atividades / funcionalidades a serem validadas e verificadas._]
+[_Os procedimentos de validação são definidos e detalhados.Este procedimento deve conter as atividades / funcionalidades a serem validadas e verificadas em forma de checklist._]
+
