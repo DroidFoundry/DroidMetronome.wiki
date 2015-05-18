@@ -16,7 +16,7 @@ Documento de procedimentos
 
 | Artefato Avaliado   | Nome do Responsável   |
 |---------------------|-------------------------|
-| Documento de Objetivos e Requisitos |       |
+| Documento de Objetivos e Requisitos | Pedro Henrique Silva Farias|
 | Documento de Objetivos e Requisitos |       |
 
 ## 2. Procedimentos
