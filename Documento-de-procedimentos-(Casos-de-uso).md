@@ -1,5 +1,5 @@
 <!--Documento de casos de testes versão em Markdown-->
-Documento de Procedimentos (Documento de Objetivos e Requisitos)
+Documento de Procedimentos (Casos de uso)
 ===================
 
 Índice Analítico
@@ -22,3 +22,5 @@ Documento de procedimentos
 ## 2. Procedimentos
 
 * [ ] O diagrama de casos de uso estão de acordo com os definidos no EOR; 
+* [ ] A nomenclatura utilizada no diagrama está de acordo com o UML;
+* [ ] Os atores presentes no diagrama estão realizando as funções especificadas apenas para ele;
