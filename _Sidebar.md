@@ -64,6 +64,7 @@
     * [TEMPLATE Documento de Solicitação de Mudança](TEMPLATE Documento de Solicitação de Mudança)
     * [TEMPLATE Documento de Análise de Viabilidade e Riscos](TEMPLATE Documento de Análise de Viabilidade e Riscos)
     * [TEMPLATE Documento de Controle e Correção](TEMPLATE Documento de Controle e Correção)
+    * [TEMPLATE Notas de Release](TEMPLATE Notas de Release)
     * [TEMPLATE Documento de Migração](TEMPLATE Documento de Migração)
 * ***Garantia da Qualidade***
     * [TEMPLATE Plano de Garantia da Qualidade](TEMPLATE Plano de Garantia da Qualidade)
