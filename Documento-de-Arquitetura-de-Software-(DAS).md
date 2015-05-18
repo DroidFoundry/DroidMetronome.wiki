@@ -21,9 +21,8 @@ DroidMetronome
 * 8. [Visão de Implementação](#8-visão-de-implementação)
     * 8.1 [Visão Geral](#81-visão-geral)
     * 8.2 [Camadas](#82-camadas)
-* 9. [Visão de Dados (opcional)](#9-visão-de-dados-opcional)
-* 10. [Tamanho e Desempenho](#10-tamanho-e-desempenho)
-* 11. [Qualidade](#11-qualidade)
+* 9. [Tamanho e Desempenho](#10-tamanho-e-desempenho)
+* 10. [Qualidade](#11-qualidade)
 
 Documento de Arquitetura de Software
 ------------------------------------
@@ -139,14 +138,10 @@ Para cada classe significativa no pacote, inclua o respectivo nome, uma breve de
 
 *[Para cada camada, inclua uma subseção com o respectivo nome, uma lista dos subsistemas localizados na camada e um diagrama de componentes.]*
 
-## 9. Visão de Dados (opcional)
-
-*[Uma descrição da perspectiva de armazenamento de dados persistentes do sistema. Esta seção será opcional se os dados persistentes forem poucos ou inexistentes ou se a conversão entre o Modelo de Design e o Modelo de Dados for trivial.]*
-
-## 10. Tamanho e Desempenho
+## 9. Tamanho e Desempenho
 
 *[Uma descrição das principais características de dimensionamento do software que têm um impacto na arquitetura, bem como as restrições do desempenho desejado.]*
 
-## 11. Qualidade
+## 10. Qualidade
 
 *[Uma descrição de como a arquitetura do software contribui para todos os recursos (exceto a funcionalidade) do sistema: extensibilidade, confiabilidade, portabilidade e assim por diante. Se essas características tiverem significado especial, como, por exemplo, implicações de proteção, segurança ou privacidade, elas devem ser claramente delineadas.]*
