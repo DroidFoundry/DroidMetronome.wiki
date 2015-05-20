@@ -66,7 +66,7 @@ Ambiente operacional: ambiente de funcionamento, ou de uso, do produto em quest�
 |-------------------------|------------------------------------------------------------------------|
 | ID | 1 |
 | Objetivo do método | Garantir a veracidade e qualidade dos testes. |
-| Procedimento            |         Todo tipo de verificação/validação executado em certo artefato, será também testada por outro integrante da equipe.                  | 
+| Procedimento            | Todo tipo necessário de verificação/validação executado em certo artefato, será também testada por outro integrante da equipe. | 
 | Ferramentas necessárias | Isento |
 | Critérios de Êxito:     | Todos os documentos analisados e comprovados por dois integrantes do grupo |
 | Considerações Especiais: | Isento |

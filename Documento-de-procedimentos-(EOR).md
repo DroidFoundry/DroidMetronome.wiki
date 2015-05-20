@@ -24,6 +24,7 @@ Documento de procedimentos
 * [ ] Os casos de uso implementado na sprint estão de acordo com os definidos no EOR;
 * [ ] Os casos de uso definidos no EOR não estão ambíguos;
 * [ ] Os casos de uso definidos no EOR não estão contraditórios;
+* [ ] Não há nomeação distinta de termos com significados semelhantes;
 * [ ] A matriz de rastreabilidade está de acordo com os casos definidos no EOR;
 * [ ] O documento de EOR está de acordo com a formatação padrão dos documentos;
 * [ ] Os atalhos no índice do documento estão apontando para os tópicos corretos;
