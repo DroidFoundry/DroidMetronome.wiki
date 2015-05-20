@@ -1,6 +1,6 @@
 <!--- O título da página deve ser no seguinte formato:
 
-Relatório de Resultados ([nome do artefato])
+Relatório de Resultados (EOR)
 -->
 
 Índice Analítico
