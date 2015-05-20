@@ -41,7 +41,8 @@ Ambiente operacional: ambiente de funcionamento, ou de uso, do produto em quest�
 **Métrica**: identifica e mede os principais parâmetros que afetam o desenvolvimento de software, indicação quantitativa de algum item específico através de uma unidade de medida padronizada.
 
 ## 3. Referências
-*[Lista de documentos citadas no Plano de verificação e validação, assim como suas respectivas fontes no qual poderão ser obtida o conteúdo de tais documentos]*
+* [Documento de Objetivos e Requisitos(EOR)](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Documento%20de%20Especifica%C3%A7%C3%A3o%20de%20Objetivos%20e%20Requisitos%20(EOR))
+
 
 ## 4. Artefatos e Métodos
 * Todos os artefatos citados abaixo estão em ordem decrescente de prioridade.
