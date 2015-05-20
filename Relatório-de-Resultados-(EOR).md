@@ -15,8 +15,6 @@ Relatório de Resultados ([*nome do artefato*])
 
 ##1. Stakeholders destinados
 
-*[ Aqui deve ser definido a lista de interessados. ]*
-
 | Nome | Função |
 |------|--------|
 | *Julianny Alves* | *Arquiteta de Software*|
