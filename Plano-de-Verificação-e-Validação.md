@@ -9,10 +9,8 @@ Plano de Verificação e Validação
 * 2. [Definições, acrônimos e abreviações](#2-definições-acrônimos-e-abreviações)
 * 3. [Referências](#3-referências)
 * 4. [Artefatos e Métodos](#4-artefatos-e-métodos)
-* 5. [Procedimentos dos Métodos](#5-procedimentos-dos-métodos)
-    * 5.1 [Procedimentos dos Métodos](#51-procedimentos-dos-métodos)	
-    * 5.2 [Teste Unitário](#52-teste-unitário)	
-* 6. [Ferramentas e Ambiente (falar do git e do Android Studio)](#6-ferramentas-e-Ambiente-falar-do-git-e-do-android-studio)
+* 5. [Procedimentos dos Métodos](#5-procedimentos-dos-métodos)	
+* 6. [Ferramentas e Ambiente](#6-ferramentas-e-Ambiente)
 * 7. [Equipe e Responsável](#7-equipe-e-responsável)
 * 8. [Cronograma](#8-cronograma)
 
@@ -42,6 +40,9 @@ Ambiente operacional: ambiente de funcionamento, ou de uso, do produto em quest�
 
 ## 3. Referências
 * [Documento de Objetivos e Requisitos(EOR)](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Documento%20de%20Especifica%C3%A7%C3%A3o%20de%20Objetivos%20e%20Requisitos%20(EOR))
+* [Documento de Arquitetura de Software(DAS)](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Documento%20de%20Arquitetura%20de%20Software%20(DAS))
+* [Diagrama de classes](https://raw.githubusercontent.com/gabrielaimeeg/DroidMetronome/master/Projeto/anexos/DroidMetronome_DiagramaDeClasses.png)
+* [Diagrama de casos de uso](https://github.com/gabrielaimeeg/DroidMetronome/blob/master/Projeto/anexos/DroidMetronome_Diagrama%20de%20caso%20de%20uso.png)
 
 
 ## 4. Artefatos e Métodos
@@ -115,7 +116,7 @@ Ambiente operacional: ambiente de funcionamento, ou de uso, do produto em quest�
 | Critérios de Êxito:     | Informações corretas |
 | Considerações Especiais: | Isento |
 
-## 6. Ferramentas e Ambiente(falar do git e do Android Studio)
+## 6. Ferramentas e Ambiente
 * O principal ambiente de desenvolvimento que será utilizado para realizar os procedimentos de verificação e validação será Android Studio,
 sendo os artefatos gerados, depositados e monitorados na ferramenta de configuração Github.
 * Pode haver ferramentas não utilizadas.
