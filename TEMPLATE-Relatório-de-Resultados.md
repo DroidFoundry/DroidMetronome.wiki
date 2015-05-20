@@ -19,8 +19,8 @@ Relatório de Resultados ([*nome do artefato*])
 
 | Nome | Função |
 |------|--------|
-| *[Fulano]* | *[Gerente de X]*|
-| *[Ciclano]* | *[Gerente de Y]*|
+| *[Fulano]* | *[X]*|
+| *[Ciclano]* | *[Y]*|
 
 ##2. Resultados Detalhados de Artefatos
 
