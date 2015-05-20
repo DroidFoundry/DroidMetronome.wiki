@@ -19,7 +19,8 @@ Relatório de Resultados ([*nome do artefato*])
 
 | Nome | Função |
 |------|--------|
-| *Gabriela Aimée* | *Gerente de Projeto*|
+| *Julianny Alves* | *Arquiteta de Software*|
+| *Hiago Koziel* | *Gerente de Requisitos*|
 
 ##2. Resultados Detalhados de Artefatos
 
