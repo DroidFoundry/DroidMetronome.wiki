@@ -24,13 +24,13 @@ Relatório de Resultados ([*nome do artefato*])
 
 | Procedimentos | Resultado | Comentário |
 |-------------|-----------|------------|
-| Os casos de uso implementados na sprint estão de acordo com os definidos no EOR | Aprovado |*[Considerações referentes à aprovação/reprovação do procedimento.]*
-| Os casos de uso definidos no EOR não estão ambíguos | Aprovado |*[Considerações referentes à aprovação/reprovação do procedimento.]*
-| Os casos de uso definidos no EOR não estão contraditórios | Aprovado |*[Considerações referentes à aprovação/reprovação do procedimento.]*
+| Os casos de uso implementados na sprint estão de acordo com os definidos no EOR | Aprovado |--
+| Os casos de uso definidos no EOR não estão ambíguos | Aprovado |--
+| Os casos de uso definidos no EOR não estão contraditórios | Aprovado |--
 | Não há nomeação distinta de termos com significados semelhantes | Reprovado |*[Considerações referentes à aprovação/reprovação do procedimento.]*
 | A matriz de rastreabilidade está de acordo com os casos definidos no EOR |*[Aprovado/Reprovado]*|*[Considerações referentes à aprovação/reprovação do procedimento.]*
-| O documento de EOR está de acordo com a formatação padrão dos documentos | Aprovado|*[Considerações referentes à aprovação/reprovação do procedimento.]*
-|Os atalhos no índice do documento estão apontando para os tópicos corretos | Aprovado |*[Considerações referentes à aprovação/reprovação do procedimento.]*
+| O documento de EOR está de acordo com a formatação padrão dos documentos | Aprovado|--
+|Os atalhos no índice do documento estão apontando para os tópicos corretos | Aprovado |--
 
 ## 3. Comentários adicionais
 
