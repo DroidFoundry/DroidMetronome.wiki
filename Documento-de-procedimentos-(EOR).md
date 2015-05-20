@@ -27,3 +27,5 @@ Documento de procedimentos
 * [ ] A matriz de rastreabilidade está de acordo com os casos definidos no EOR;
 * [ ] O documento de EOR está de acordo com a formatação padrão dos documentos;
 * [ ] Os atalhos no índice do documento estão apontando para os tópicos corretos;
+* [ ] A rastreabilidade entre os requisitos funcionais X requisitos funcionais estão definidos;
+* [ ] A rastreabilidade entre os requisitos funcionais X requisitos não-funcionais estão definidos;
