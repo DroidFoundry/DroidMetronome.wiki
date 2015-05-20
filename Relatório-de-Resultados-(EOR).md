@@ -27,8 +27,8 @@ Relatório de Resultados ([*nome do artefato*])
 | Os casos de uso implementados na sprint estão de acordo com os definidos no EOR | Aprovado |--
 | Os casos de uso definidos no EOR não estão ambíguos | Aprovado |--
 | Os casos de uso definidos no EOR não estão contraditórios | Aprovado |--
-| Não há nomeação distinta de termos com significados semelhantes | Reprovado |*[Considerações referentes à aprovação/reprovação do procedimento.]*
-| A matriz de rastreabilidade está de acordo com os casos definidos no EOR |*[Aprovado/Reprovado]*|*[Considerações referentes à aprovação/reprovação do procedimento.]*
+| Não há nomeação distinta de termos com significados semelhantes | Reprovado |Eliminar múltiplas referências quando se trata do mesmo caso de uso(EOR, diagrama de casos de uso e Plano de Projeto).
+| A matriz de rastreabilidade está de acordo com os casos definidos no EOR | Reprovado | Rastreabilidade parcialmente implementada.
 | O documento de EOR está de acordo com a formatação padrão dos documentos | Aprovado|--
 |Os atalhos no índice do documento estão apontando para os tópicos corretos | Aprovado |--
 
