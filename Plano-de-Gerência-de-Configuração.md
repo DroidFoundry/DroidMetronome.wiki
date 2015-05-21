@@ -33,7 +33,7 @@ O Plano de Gerenciamento de Configuração apresenta todas as tarefas do Gerenci
 
 ### 1.1 Escopo
 
-Este plano destina-se aos membros da equipe responsáveis pelo desenvolvimento do software **DroidMetronome**, produto do projeto Integrador do 5° Período de Engenharia de Software - INF-UFG 2015/1 do grupo da empresa fictícia *DroidFoundry*. Mais informações sobre os membros da equipe no [Plano de Projeto](../[Plano de Projeto (Scrum)#88-equipe-responsabilidades-e-partes-interessadas).
+Este plano destina-se aos membros da equipe responsáveis pelo desenvolvimento do software **DroidMetronome**, produto do projeto Integrador do 5° Período de Engenharia de Software - INF-UFG 2015/1 do grupo da empresa fictícia *DroidFoundry*. Mais informações sobre os membros da equipe no [Plano de Projeto](../Plano de Projeto (Scrum)#88-equipe-responsabilidades-e-partes-interessadas).
 
 O referido plano dará subsídios a equipe para controlar as etapas de desenvolvimento do software sgai.
 Nesse documento detalha-se toda a infra-estrutura utilizada nesse projeto.
