@@ -12,5 +12,15 @@ Documento de Monitoramento
 ## 1. Data e Momento do Projeto
 [_Identificar a data e em qual período do cronograma esta sendo documentado o monitoramento._]
 
+| ID da alteração | Data da alteração | Responsável pela solicitação | Resumo da alteração |
+|------|---------------------|---------------|------|
+| < ID > | < Data > | < Requisitor > | < Alteração realizada > |
+
 ## 2. Relato do Monitoramento
+--------------
 [_Informar desvios, incoerência e problemas passados durante o período. Ou, em caso de não haver desvios, relatar que o plano está seguindo o que foi determinado no Plano de Projeto._]
+### 2.1 Relatório de problemas
+[_Para cada alteração realizada, realizar um detalhamento dos desvios, incoerências e/ou problemas encontrados, e identificar cada alteração pelo ID da alteração, caso haja._]
+
+### 2.2 Relato de soluções 
+[_Relatar todas as ._]
