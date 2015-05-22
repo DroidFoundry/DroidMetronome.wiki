@@ -29,9 +29,9 @@ Relatório de Resultados (Casos de Uso)
 
 | Procedimentos | Resultado | Comentário |
 |-------------|-----------|------------|
-| O diagrama de casos de uso estão de acordo com os definidos no EOR |*[Aprovado/Reprovado]*|*[Considerações referentes à aprovação/reprovação do procedimento.]*
-| A nomenclatura utilizada no diagrama está de acordo com o UML |*[Aprovado/Reprovado]*|*[Considerações referentes à aprovação/reprovação do procedimento.]*
-| Os atores presentes no diagrama estão realizando as funções especificadas apenas para ele |*[Aprovado/Reprovado]*|*[Considerações referentes à aprovação/reprovação do procedimento.]*
+| O diagrama de casos de uso estão de acordo com os definidos no EOR | Aprovado | -- |
+| A nomenclatura utilizada no diagrama está de acordo com o UML | Aprovado | -- |
+| Os atores presentes no diagrama estão realizando as funções especificadas apenas para ele | Aprovado | -- |
 
 ## 3. Comentários adicionais
 
