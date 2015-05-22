@@ -1,4 +1,3 @@
-<!--Documento de casos de testes versão em Markdown-->
 Documento de Procedimentos (Diagrama de Componentes)
 ===================
 
@@ -11,15 +10,19 @@ Documento de Procedimentos (Diagrama de Componentes)
 Documento de procedimentos
 --------------------------------------
 
-## 1. Identificação do Documento
-
+1. Identificação do Documento
+-----------------------------
 
 | Artefato Avaliado   | Nome do Responsável   |
 |---------------------|-------------------------|
-| Diagrama de componentes  |   |
-| Diagrama de componentes  |   |
+| Diagrama de componentes  | Pedro Henrique Silva Farias |
+| Diagrama de componentes  | Gustavo Moraes dos Santos |
 
-## 2. Procedimentos
+2. Procedimentos
+-----------------
 
-*[Aqui deve ser definido os procedimentos que serão executados durante a etapa de Validação/Verificação]*
-* [ ] Exemplo de procedimentos;
+* [ ] Padrão arquitetural representado no diagrama é o MVC;
+* [ ] Os componentes estão posicionados nos pacotes corretos;
+* [ ] As portas de interface estão feitas para componentes compatíveis (de mesma natureza lógica)
+* [ ] Relações de dependência entre componentes de interfaces estão definidas e representadas corretamente.
+* [ ] Nomes de componentes do diagrama são coerentes com os nome no Diagrama de Componentes.
