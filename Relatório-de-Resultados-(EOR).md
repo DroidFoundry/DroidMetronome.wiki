@@ -38,4 +38,4 @@ Relatório de Resultados (EOR)
 
 ## 3. Comentários adicionais
 
-*[ Comentários adicionais do gerente de verificação e validação ]*
+* Na subseção do EOR [1.4 Definição de Siglas e Nomenclaturas](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Objetivos-e-Requisitos-(EOR)#14-defini%C3%A7%C3%A3o-de-siglas-e-nomenclaturas) deverá ser estruturado em forma de tópicos para maior legibilidade.
