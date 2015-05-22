@@ -23,4 +23,4 @@ Documento de Monitoramento
 [_Para cada alteração realizada, realizar um detalhamento dos desvios, incoerências e/ou problemas encontrados, e identificar cada alteração pelo ID da alteração, caso haja._]
 
 ### 2.2 Relato de soluções 
-[_Relatar todas as ._]
+[_Relatar todas as soluções encontradas para os problemas relatados do item 2.1._]
