@@ -1,6 +1,6 @@
 <!--- O título da página deve ser no seguinte formato:
 
-Relatório de Resultados ([nome do artefato])
+Relatório de Resultados (Casos de Uso)
 -->
 
 Índice Analítico
@@ -10,12 +10,10 @@ Relatório de Resultados ([nome do artefato])
 * 2. [Resultados Detalhados de Artefatos](#2-resultados-detalhados-de-artefatos)
 * 3. [Comentários adicionais](#3-comentários-adicionais)
 
-Relatório de Resultados ([*nome do artefato*])
+Relatório de Resultados (Casos de Uso)
 ----------------
 
 ##1. Stakeholders destinados
-
-*[ Aqui deve ser definido a lista de interessados. ]*
 
 | Nome | Função |
 |------|--------|
