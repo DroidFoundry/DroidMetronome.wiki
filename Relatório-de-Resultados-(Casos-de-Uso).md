@@ -35,4 +35,4 @@ Relatório de Resultados (Casos de Uso)
 
 ## 3. Comentários adicionais
 
-*[ Comentários adicionais do gerente de verificação e validação ]*
+Nenhum comentário a realizar
