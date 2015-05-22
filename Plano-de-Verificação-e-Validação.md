@@ -98,10 +98,10 @@ Ambiente operacional: ambiente de funcionamento, ou de uso, do produto em quest�
 | Critérios de Êxito:     | Não identificação de falha e/ou defeito no conjunto de testes de sistema realizados |
 | Considerações Especiais: | Teste de caixa preta |
 
-| Nome do método      | Verificação de coerência, coesão e conflitos | 
+| Nome do método      | Verificação de coerência, coesão, legibilidade e conflitos | 
 |-------------------------|------------------------------------------------------------------------|
 | ID | 5 |
-| Objetivo do método | Verificar coerência do texto sob processo de V&V |
+| Objetivo do método | Verificar se o conteúdo do artefato possui coesão textual, coerência, facilidade de leitura e se não possui qualquer tipo de conflito de informações |
 | Procedimento            | Realizar análise de coerência, coesão das informações no conteúdo do artefato | 
 | Ferramentas necessárias | Isento |
 | Critérios de Êxito:     | Não-ambiguidade no texto, sem repetições desnecessárias, sem contradição de informações, verbos vagos |
