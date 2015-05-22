@@ -183,9 +183,13 @@ Quando um musico está preocupado com a parte técnica da execução, muitas vez
 ![](https://github.com/gabrielaimeeg/DroidMetronome/blob/master/Projeto/anexos/DroidMetronome_Diagrama%20de%20caso%20de%20uso.png)
 
 Cor amarela: função primária do sistema de inicialização
+
 Cor cinza: primeira iteração do SCRUM 
+
 Cor azul: segunda iteração do SCRUM 
+
 Cor vermelha: primeira iteração do PMBOK 
+
 Cor verde: segunda iteração do PMBOK 
 
 
