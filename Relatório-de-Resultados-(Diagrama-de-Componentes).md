@@ -19,8 +19,9 @@ Relatório de Resultados ([*nome do artefato*])
 
 | Nome | Função |
 |------|--------|
-| *[Fulano]* | *[X]*|
-| *[Ciclano]* | *[Y]*|
+| Julianny Alves | Arquiteta de Software |
+| Pedro Henrique Silva Farias | Desenvolvedor |
+| Paulo de Oliveira Neto | Desenvolvedor |
 
 ##2. Resultados Detalhados de Artefatos
 
