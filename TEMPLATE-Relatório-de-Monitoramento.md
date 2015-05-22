@@ -5,6 +5,8 @@
 ----------------
 * 1. [Data e Momento do Projeto](#1-data-e-momento-do-projeto)
 * 2. [Relato do Monitoramento](#2-relato-do-monitoramento)
+    * 2.1 [Relato do Monitoramento](#21-relato-do-monitoramento)	
+    * 2.2 [Relato de soluções](#22-relato-de-soluções )	
 
 Documento de Monitoramento
 ------------------------------------
