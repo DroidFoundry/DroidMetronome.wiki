@@ -39,3 +39,5 @@ Relatório de Resultados (EOR)
 ## 3. Comentários adicionais
 
 * Na subseção do EOR [1.4 Definição de Siglas e Nomenclaturas](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Objetivos-e-Requisitos-(EOR)#14-defini%C3%A7%C3%A3o-de-siglas-e-nomenclaturas) deverá ser estruturado em forma de tópicos para maior legibilidade.
+
+* Na subseção [Requisitos e restrições de interface externa](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Documento-de-Especifica%C3%A7%C3%A3o-de-Objetivos-e-Requisitos-(EOR)#33-requisitos-e-restri%C3%A7%C3%B5es-de-interface-externa-riex), em RIEX1, há inconsistência na descrição deste requisito pelo fato de não haver uma autorização prévia do usuário na aplicação, pois segundo o fornecedor de requisitos e também gerente de configuração *Gustavo Moraes*, o envio de informações a uma rede social será por meio de pipes, logo a rede social deverá ser logada no aparelho previamente. Caso o requisito esteja certo, deverá ter verificação de autenticidade na aplicação.
