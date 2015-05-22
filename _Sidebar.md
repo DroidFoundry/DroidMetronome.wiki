@@ -31,6 +31,7 @@
         * [Relatório de Resultados (EOR)](Relatório de Resultados (EOR))
     * ***Casos de uso***
         * [Documento de procedimentos (Casos de uso)](Documento de procedimentos (Casos de uso))
+        * [Relatório de Resultados (Casos de Uso)](Relatório de Resultados (Casos de Uso))
     * ***Diagrama de componentes***
         * [Documento de procedimentos (Diagrama de componentes)](Documento de procedimentos (Diagrama de componentes))
     * ***Diagrama de classes***
