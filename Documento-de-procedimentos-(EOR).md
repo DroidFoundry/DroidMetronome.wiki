@@ -30,3 +30,4 @@ Documento de procedimentos
 * [ ] A rastreabilidade entre os requisitos funcionais X requisitos funcionais estão definidos;
 * [ ] A rastreabilidade entre os requisitos funcionais X requisitos não-funcionais estão definidos;
 * [ ] Abreviações no EOR estão coerentes com seus respectivos significados completos;
+* [ ] A estruturação do documento permite uma boa legibilidade;
