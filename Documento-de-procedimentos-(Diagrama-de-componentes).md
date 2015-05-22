@@ -25,4 +25,5 @@ Documento de procedimentos
 * [ ] Os componentes estão posicionados nos pacotes corretos;
 * [ ] As portas de interface estão feitas para componentes compatíveis (de mesma natureza lógica)
 * [ ] Relações de dependência entre componentes de interfaces estão definidas e representadas corretamente.
-* [ ] Nomes de componentes do diagrama são coerentes com os nome no Diagrama de Componentes.
+* [ ] Nomes de componentes do diagrama são coerentes com os nomes no Diagrama de Componentes.
+* [ ] Componentes no diagrama são coerente com os pacotes e classes no código fonte.
