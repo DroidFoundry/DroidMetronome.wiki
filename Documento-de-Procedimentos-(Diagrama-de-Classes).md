@@ -1,4 +1,3 @@
-<!--Documento de casos de testes versão em Markdown-->
 Documento de Procedimentos (Diagrama de Classes)
 ===================
 
