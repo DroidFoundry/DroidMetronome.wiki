@@ -34,6 +34,7 @@
         * [Relatório de Resultados (Casos de Uso)](Relatório de Resultados (Casos de Uso))
     * ***Diagrama de componentes***
         * [Documento de procedimentos (Diagrama de componentes)](Documento de procedimentos (Diagrama de componentes))
+        * [Relatório de Resultados (Diagrama de Componentes)](Relatório de Resultados (Diagrama de Componentes))
     * ***Diagrama de classes***
         * [Documento de Procedimentos (Diagrama de Classes)](Documento de Procedimentos (Diagrama de Classes))
         * [Relatório de Resultados (Diagrama de Classes)](Relatório de Resultados (Diagrama de Classes))
