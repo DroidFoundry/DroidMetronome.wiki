@@ -1,6 +1,8 @@
 <!-- Template do Documento de Procedimentos versão em Markdown-->
-\<Nome do Projeto\>
-===================
+<!--- O título da página deve ser no seguinte formato:
+
+Documento de Procedimentos ([nome do artefato])
+-->
 
 *[Observação: O template a seguir é fornecido para uso com o Rational Unified Process (RUP). O texto exibido entre colchetes e em itálico foi incluído para orientar o autor e deve ser excluído antes da publicação do documento. Qualquer parágrafo inserido após esse estilo deverá ser definido automaticamente como normal.]*
 
@@ -10,7 +12,7 @@
 * 1. [Descrição do Documento](#1-identificação-do-documento)
 * 2. [Procedimentos](#2-procedimentos)
 
-Relatório de Resultados ([*nome do artefato*])
+Documento de Procedimentos ([*nome do artefato*])
 --------------------------------------
 
 ## 1. Descrição do Documento
