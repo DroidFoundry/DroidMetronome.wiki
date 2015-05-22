@@ -4,26 +4,39 @@ DroidMetronome
 Índice Analítico
 ----------------
 
-* 1. [Objetivos do plano de garantia da qualidade](#1-objetivos-do-plano-de-garantia-da-qualidade)
-* 2. [Processos de qualidade](#2-processos-de-qualidade)
-* 3. [Entregas do projeto e critérios de aceitação](#3-entregas-do-projeto-e-criterios-de-aceitaçao)
+* 1. [Objetivos do Plano de Garantia da Qualidade](#1-Objetivos-do-Plano-de-Garantia-da-Qualidade)
+* 2. [Processos de Qualidade](#2-Processos-de-Qualidade)
+* 3. [Justificativa e Indicadores de Sucesso](#3-Justificativa-e-Indicadores-de-Sucesso)
+* 4. [Entregas do Projeto e Critérios de Aceitação](#3-Entregas-do-Projeto-e-Criterios-de-Aceitaçao)
+* 5. [Ferramentas de Qualidade](#3-Ferramentas-de-Qualidade)
 
-1.Objetivos do plano de garantia da qualidade
+1.Objetivos do Plano de Garantia da Qualidade
 ---------------------------------------------
-Garantir a conformidade das entregas de acordo com a política de qualidade da empresa e os critérios de aceitação definidos.
+Definir as métricas de qualidade para atender as necessidades do cliente e garantir a conformidade das entregas de acordo com a política de qualidade da empresa e os critérios de aceitação definidos.
 
-2.Processos de qualidade
+2.Processos de Qualidade
 ------------------------
- A garantia da qualidade verifica artefatos e a execução de atividades do projeto por amostragem. Há também um monitoramento contínuo, verificando se não conformidades encontradas foram corrigidas. O registro contínuo dos resultados de avaliações e revisões é realizado
+Assegurar que os produtos de trabalho e a execução dos processos estão em conformidade com os planos e recursos predefinidos.
 
-3. Entregas do projeto e critérios de aceitação
+3. Justificativa e Indicadores de Sucesso
+-----------------------------------------------
+O projeto será considerado um sucesso se atender os critérios de aceitação das entregas detalhadas neste plano, e respeitar as restrições e cumprir o cronograma de execução detalhadas no plano do Projeto. 
+
+4. Entregas do Projeto e Critérios de Aceitação
 -----------------------------------------------
 
 Os critérios de aceitação serão baseados no MPS-BR
 
-|Entrega | Critérios de aceitação | Data prevista de verificação|
-|--------|------------------------|--------------------|
-|Plano de projeto|GPR1 até GPR12|16/05/2015    
-|Plano de Gerência de configuração|GCO2|16/05/2015
-|Plano de Validação e Verificação||17/05/2015
-|Plano de Manutenção||17/05/2015
+|Código EAP | Entrega | Critérios de aceitação | Data prevista de verificação|
+|-----------|---------|------------------------|-----------------------------|
+|1.1|Plano de projeto|GPR1 até GPR12|18/05/2015
+|3.1|Plano de Gerência de configuração|GCO2|18/05/2015
+|7.1|Plano de Validação e Verificação||18/05/2015
+|8.1|Plano de Manutenção||18/05/2015
+
+5. Ferramentas de Qualidade
+---------------------------
+
+|Ferramenta |Descrição | Aplicação | Responsável|
+|-----------|----------|-----------|------------|
+|CheckList|Aplicável em todas as entregas deste projeto|No termino de cada etapa, conforme definido no cronograma do projeto|Gestor da Qualidade|
