@@ -30,6 +30,7 @@ Relatório de Resultados (Diagrama de Classes)
 |  ☑ As classes específicas do Android estão sendo representadas | Aprovado | - |
 |  ☑ As classes estão com alta coesão (cada classe possui responsabilidade única, possuindo uma única responsabilidade, executá-las de maneira satisfatória e não assumir responsabilidades que não são suas) e coerência | Aprovado | Entretanto as classes compasso e excuter podem se tornar mais coesas melhorando a funcionalidade do código |
 |  ☑ As classes possuem um baixo acoplamento (o quanto uma classe depende de outra para funcionar) | Aprovado | Entretanto a classe compasso pode se tornar menos acoplada com o uso de interface ao invés de heranças |
+|  ☑ A cardinalidade das classes estão corretas. | Aprovado | -- |
 
 ## 3. Comentários adicionais
 Sem comentários.
