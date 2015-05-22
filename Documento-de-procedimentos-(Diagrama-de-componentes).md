@@ -1,5 +1,7 @@
-Documento de Procedimentos (Diagrama de Componentes)
-===================
+<!-- O título da página deve ser no seguinte formato:
+
+Documento de Procedimentos ([nome do artefato])
+-->
 
 Índice Analítico
 ----------------
@@ -7,7 +9,7 @@ Documento de Procedimentos (Diagrama de Componentes)
 * 1. [Identificação do Documento](#1-identificação-do-documento)
 * 2. [Procedimentos](#2-procedimentos)
 
-Documento de procedimentos
+Documento de Procedimentos (Diagrama de Componentes)
 --------------------------------------
 
 1. Identificação do Documento
@@ -25,5 +27,5 @@ Documento de procedimentos
 * [ ] Os componentes estão posicionados nos pacotes corretos;
 * [ ] As portas de interface estão feitas para componentes compatíveis (de mesma natureza lógica)
 * [ ] Relações de dependência entre componentes de interfaces estão definidas e representadas corretamente.
-* [ ] Nomes de componentes do diagrama são coerentes com os nomes no Diagrama de Componentes.
-* [ ] Componentes no diagrama são coerente com os pacotes e classes no código fonte.
+* [ ] Nomes de componentes do diagrama são coerentes com os nomes no Diagrama de Classes.
+* [ ] Componentes no diagrama são coerentes com os pacotes e classes no código fonte.
