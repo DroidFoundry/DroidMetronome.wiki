@@ -28,3 +28,4 @@ Documento de procedimentos
 * [ ] As classes específicas do Android estão sendo representadas;
 * [ ] As classes estão com alta coesão (cada classe possui responsabilidade única, possuindo uma única responsabilidade, executá-las de maneira satisfatória e não assumir responsabilidades que não são suas) e coerência;
 * [ ] As classes possuem um baixo acoplamento (o quanto uma classe depende de outra para funcionar);
+* [ ] A cardinalidade das classes estão corretas;
