@@ -30,7 +30,11 @@ Relatório de Resultados (EOR)
 | Não há nomeação distinta de termos com significados semelhantes | Reprovado |Eliminar múltiplas referências quando se trata do mesmo caso de uso(EOR, diagrama de casos de uso e Plano de Projeto).
 | A matriz de rastreabilidade está de acordo com os casos definidos no EOR | Reprovado | Rastreabilidade parcialmente implementada.
 | O documento de EOR está de acordo com a formatação padrão dos documentos | Aprovado|--
-|Os atalhos no índice do documento estão apontando para os tópicos corretos | Aprovado |--
+| Os atalhos no índice do documento estão apontando para os tópicos corretos | Aprovado |--
+|  A rastreabilidade entre os requisitos funcionais X requisitos funcionais estão definidos | --- | ---
+|  A rastreabilidade entre os requisitos funcionais X requisitos não-funcionais estão definidos | --- | ---
+| Abreviações no EOR estão coerentes com seus respectivos significados completos | --- | ---
+| A estruturação do documento permite uma boa legibilidade | Reprovado | Estruturação incorreta 
 
 ## 3. Comentários adicionais
 
