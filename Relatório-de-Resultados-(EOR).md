@@ -10,7 +10,7 @@ Relatório de Resultados (EOR)
 * 2. [Resultados Detalhados de Artefatos](#2-resultados-detalhados-de-artefatos)
 * 3. [Comentários adicionais](#3-comentários-adicionais)
 
-Relatório de Resultados ([*nome do artefato*])
+Relatório de Resultados (EOR)
 ----------------
 
 ##1. Stakeholders destinados
