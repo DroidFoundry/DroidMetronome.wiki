@@ -123,7 +123,9 @@ Para cada classe significativa no pacote, inclua o respectivo nome, uma breve de
 
 ## 6. Visão de Processos
 
-*[Esta seção descreve a decomposição do sistema em processos leves (threads simples de controle) e processos pesados (agrupamentos de processos leves). Organize a seção em grupos de processos que se comunicam ou interagem. Descreva os modos principais de comunicação entre processos, como transmissão de mensagens e interrupções.]*
+O sistema é gerenciado por meio de processos, esses processos podem ser divididos com base na sua capacidade de influência para o sistema como um todo, podendo ser classificados em dois tipos : 
+* Processos leves: São processos de baixa importância dentro do sistema, tais como threads de baixa prioridade criadas para processamento paralelo.
+* Processos pesados: São processos de alto impacto dentro do sistema como um todo, em que o má gerenciamento pode comprometer outras áreas do sistema ,tais como threads criadas para a interação com o usuário. 
 
 ## 7. Visão de Implantação
 
@@ -167,3 +169,4 @@ As classes que compõem essa camada são, FrontConversor e Executer.
 ## 10. Qualidade
 
 *[Uma descrição de como a arquitetura do software contribui para todos os recursos (exceto a funcionalidade) do sistema: extensibilidade, confiabilidade, portabilidade e assim por diante. Se essas características tiverem significado especial, como, por exemplo, implicações de proteção, segurança ou privacidade, elas devem ser claramente delineadas.]*
+
