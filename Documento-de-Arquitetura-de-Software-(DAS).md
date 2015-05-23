@@ -168,5 +168,4 @@ As classes que compõem essa camada são, FrontConversor e Executer.
 
 ## 10. Qualidade
 
-*[Uma descrição de como a arquitetura do software contribui para todos os recursos (exceto a funcionalidade) do sistema: extensibilidade, confiabilidade, portabilidade e assim por diante. Se essas características tiverem significado especial, como, por exemplo, implicações de proteção, segurança ou privacidade, elas devem ser claramente delineadas.]*
-
+A divisão da aplicação em componentes e dos componentes em classes
