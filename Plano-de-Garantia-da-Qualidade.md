@@ -51,8 +51,8 @@ Os critérios de aceitação serão baseados no MPS-BR
 |Documento Citado|Link|
 |----------------|----|
 
-|Plano de projeto|https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Projeto%20(Scrum)|
-|Plano de Gerência de Configuração|https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Ger%C3%AAncia%20de%20Configura%C3%A7%C3%A3o|
-|Plano de Verificação e Validação|https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Verifica%C3%A7%C3%A3o%20e%20Valida%C3%A7%C3%A3o|
-Plano de Manutenção: https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Manuten%C3%A7%C3%A3o
-Documento de Arquitetura de Software: https://github.com/gabrielaimeeg/DroidMetronome/wiki/Documento%20de%20Arquitetura%20de%20Software%20(DAS)
+|Plano de projeto|https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Projeto%20(Scrum)
+|Plano de Gerência de configuração|https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Ger%C3%AAncia%20de%20Configura%C3%A7%C3%A3o
+|Plano de Verificação e Validação|https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Verifica%C3%A7%C3%A3o%20e%20Valida%C3%A7%C3%A3o
+|Plano de Manutenção|https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Manuten%C3%A7%C3%A3o
+|Documento de Arquitetura de Software|https://github.com/gabrielaimeeg/DroidMetronome/wiki/Documento%20de%20Arquitetura%20de%20Software%20(DAS)
