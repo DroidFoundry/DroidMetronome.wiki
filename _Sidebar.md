@@ -7,7 +7,7 @@
  * **Planejamento**
     * [Plano de Projeto (Scrum)](Plano de Projeto (Scrum))
  * **Procedimentos**
-    * []()
+    * [Relatório de Monitoramento](Relatório de Monitoramento)
 
 ### Gerência de Configuração
  * **Planejamento**
@@ -20,7 +20,6 @@
     * [Documento de Especificação de Objetivos e Requisitos (EOR)](Documento de Especificação de Objetivos e Requisitos (EOR))
     * [Documento de Arquitetura de Software (DAS)](Documento de Arquitetura de Software (DAS))
  * **Procedimentos**
-    * [Relatório de Monitoramento (EOR)](Relatório de Monitoramento (EOR))
 
 ### Verificação e Validação (V&V)
  * **Planejamento**
