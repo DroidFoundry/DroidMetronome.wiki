@@ -168,4 +168,4 @@ As classes que compõem essa camada são, FrontConversor e Executer.
 
 ## 10. Qualidade
 
-A divisão da aplicação em componentes e dos componentes em classes
+A divisão da aplicação em componentes e dos componentes em classes permite identificar mais rapidamente o ponto de falha, pois facilita o isolamento das partes dos sistemas.
