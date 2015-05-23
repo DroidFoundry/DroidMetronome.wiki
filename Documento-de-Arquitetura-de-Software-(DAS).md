@@ -21,6 +21,9 @@ DroidMetronome
 * 8. [Visão de Implementação](#8-visão-de-implementação)
     * 8.1 [Visão Geral](#81-visão-geral)
     * 8.2 [Camadas](#82-camadas)
+    * 8.2.1 [View](#821-view)
+    * 8.2.2 [Model](#822-model) 
+    * 8.2.3 [Controller](#823-controller)
 * 9. [Tamanho e Desempenho](#10-tamanho-e-desempenho)
 * 10. [Qualidade](#11-qualidade)
 
@@ -128,15 +131,34 @@ Para cada classe significativa no pacote, inclua o respectivo nome, uma breve de
 
 ## 8. Visão de Implementação
 
-*[Esta seção descreve a estrutura geral do modelo de implementação, a divisão do software em camadas e subsistemas no modelo de implementação e todos os componentes significativos do ponto de vista da arquitetura.]*
-
 ### 8.1 Visão Geral
 
-*[Esta subseção nomeia e define as diversas camadas e o seu conteúdo, as regras que determinam a inclusão em uma camada específica e as fronteiras entre as camadas. Inclua um diagrama de componentes que mostre os relacionamentos entre as camadas.]*
+Seguindo o padrão arquitetural MVC ,o sistema pode ser dividido em 3 camadas : Model, view, controller.
+Nessas camadas são separados as classes do código com base em sua influência no sistema.
+As classes da camada view são responsáveis apenas pelo front-end do sistema.
+As classes da camada model são as classes atômicas e as classes compostas essenciais para construção do sistema.
+As classes da camada controller são responsáveis pela construção do back-end do sistema.
 
 ### 8.2 Camadas
 
-*[Para cada camada, inclua uma subseção com o respectivo nome, uma lista dos subsistemas localizados na camada e um diagrama de componentes.]*
+### 8.2.1 View
+
+A camada view é responsável pela interação do usuário com o sistema ,nessa camada são realizados etapas como construção de interface de usuário e interação para as configuração das funcionalidades.
+A classe que compõe essa camada é a MainActivity.
+
+### 8.2.2 Model
+
+A camada model é responsável pelo armazenamento das classes mais atômicas do projeto ,nessa camada são realizados ações como a execução básica dos sons e a execução complexa dos sons.
+As classes que compõem essa camada são, AudioPlayer e Compasso.
+
+### 8.2.3 Controller
+
+A camada controller é responsável pela execução de algoritmos complexos como interpretação dos dados da interface para o sistema e o controle do ciclo de vida da aplicação.
+As classes que compõem essa camada são, FrontConversor e Executer.
+
+### 8.2.4 Diagrama de componentes
+
+![](https://raw.githubusercontent.com/gabrielaimeeg/DroidMetronome/master/Projeto/anexos/DroidMetronome_Diagrama%20De%20Componentes.jpg)
 
 ## 9. Tamanho e Desempenho
 
