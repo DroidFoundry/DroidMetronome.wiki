@@ -164,7 +164,8 @@ As classes que compõem essa camada são, FrontConversor e Executer.
 
 ## 9. Tamanho e Desempenho
 
-*[Uma descrição das principais características de dimensionamento do software que têm um impacto na arquitetura, bem como as restrições do desempenho desejado.]*
+O sistema DroidMetronome possui tamanho em disco de 216 Kb e é desenvolvido para a plataforma móvel android, entretanto o sistema deve ser construído visando o desempenho do aparelho em que será instalado.
+A criação de um sistema com muitas classes e arquivos avulsos devem ser ponderados de forma a não afetar (ou afetar o mínimo possível) o desempenho do sistema e do firmware durante a execução.
 
 ## 10. Qualidade
 
