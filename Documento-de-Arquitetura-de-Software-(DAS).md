@@ -44,6 +44,8 @@ Este Documento de Arquitetura de Software se aplica ao aplicativo DroidMetronome
 
 ### 1.3 Definições, Acrônimos e Abreviações
 
+Elicitação: Técnica de obtenção de dados junto aos usuários detententores das informações.
+
 ### 1.4 Referências
 
 Documento de Especificação de Objetivos e Requisitos (EOR)
