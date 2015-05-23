@@ -9,6 +9,7 @@ DroidMetronome
 * 3. [Justificativa e Indicadores de Sucesso](#2-Justificativa-e-Indicadores-de-Sucesso)
 * 4. [Entregas do projeto e critérios de aceitação](#3-entregas-do-projeto-e-criterios-de-aceitaçao)
 * 5. [Ferramentas de Qualidade](#2-Ferramentas-de-Qualidade)
+* 6. [Referencias](#6-Referencias)
 
 1.Objetivos do plano de garantia da qualidade
 ---------------------------------------------
@@ -37,6 +38,8 @@ EX.: Serão realizadas atividades como auditorias ou revisões, para se garantir
 |-----------|----------|-----------|------------|
 |[Auditoria do Processo]|[Aplicável a todos os processos de execução do projeto]|[Mensalmente]|[Auditor]|
 
+6. Referências
 
+[Lista de documentos citadas no Plano de verificação e validação, assim como suas respectivas fontes no qual poderão ser obtida o conteúdo de tais documentos]
 
 
