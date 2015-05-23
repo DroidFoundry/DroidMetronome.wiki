@@ -9,7 +9,7 @@ DroidMetronome
 * 3. [Justificativa e Indicadores de Sucesso](#3-Justificativa-e-Indicadores-de-Sucesso)
 * 4. [Entregas do Projeto e Critérios de Aceitação](#4-Entregas-do-Projeto-e-Criterios-de-Aceitaçao)
 * 5. [Ferramentas de Qualidade](#5-Ferramentas-de-Qualidade)
-* 6. [Referencias}(#6-Referencias)
+* 6. [Referencias](#6-Referencias)
 
 1.Objetivos do Plano de Garantia da Qualidade
 ---------------------------------------------
