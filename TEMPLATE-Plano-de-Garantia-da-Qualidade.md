@@ -39,6 +39,7 @@ EX.: Serão realizadas atividades como auditorias ou revisões, para se garantir
 |[Auditoria do Processo]|[Aplicável a todos os processos de execução do projeto]|[Mensalmente]|[Auditor]|
 
 6. Referências
+--------------
 
 [Lista de documentos citadas no Plano de verificação e validação, assim como suas respectivas fontes no qual poderão ser obtida o conteúdo de tais documentos]
 
