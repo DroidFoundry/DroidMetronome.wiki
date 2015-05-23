@@ -29,14 +29,14 @@ Os critérios de aceitação serão baseados no MPS-BR
 
 |Código EAP | Entrega | Critérios de aceitação | Data prevista de verificação|
 |-----------|---------|------------------------|-----------------------------|
-|1.1|Plano de projeto|GPR1 até GPR12|18/05/2015
-|3.1|Plano de Gerência de configuração|GCO2|18/05/2015
-|7.1|Plano de Validação e Verificação||18/05/2015
-|8.1|Plano de Manutenção||18/05/2015
+|1.1|Plano de projeto|GPR1 até GPR12, gráfico de burndown|18/05/2015
+|3.1|Plano de Gerência de Configuração| --  |18/05/2015
+|7.1|Plano de Validação e Verificação|VER1 até VER6 e VAL1 até VAL6|18/05/2015
+|8.1|Plano de Manutenção| IEEE 828-2012, IEEE 15504 e IEEE 1028 |18/05/2015
 
 5. Ferramentas de Qualidade
 ---------------------------
 
 |Ferramenta |Descrição | Aplicação | Responsável|
 |-----------|----------|-----------|------------|
-|CheckList|Aplicável em todas as entregas deste projeto|No termino de cada etapa, conforme definido no cronograma do projeto|Gestor da Qualidade|
+| CheckList | Aplicável em todas as entregas deste projeto|No termino de cada etapa, conforme definido no cronograma do projeto|Gestor da Qualidade |
