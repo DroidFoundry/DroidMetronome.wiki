@@ -133,6 +133,10 @@ O sistema é gerenciado por meio de processos, esses processos podem ser dividid
 
 *[Esta seção descreve uma ou mais configurações da rede física (hardware) na qual o software é implantado e executado. Ela é uma visão do Modelo de Implantação. Para cada configuração, ela deve indicar no mínimo os nós físicos (computadores, CPUs) que executam o software e as respectivas interconexões (barramento, LAN, ponto a ponto e assim por diante.) Inclua também um mapeamento dos processos da Visão de Processos nos nós físicos.]*
 
+O sistema é construído na linguagem java ,com o foco voltado para dispositivos android.
+A linguagem java utiliza de máquinas virtuais para executar o sistema nas mais diversas plataformas (mobile, tablets, entre outros).
+As máquinas virtuais interpretam o código e executam as instruções nele contidas diretamente nos sistemas, como no diagrama abaixo:
+
 ## 8. Visão de Implementação
 
 ### 8.1 Visão Geral
