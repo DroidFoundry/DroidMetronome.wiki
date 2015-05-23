@@ -48,7 +48,7 @@ Elicitação: Técnica de obtenção de dados junto aos usuários detententores 
 
 ### 1.4 Referências
 
-Documento de Especificação de Objetivos e Requisitos (EOR)
+Documento de Especificação de Objetivos e Requisitos (EOR) : https://github.com/gabrielaimeeg/DroidMetronome/wiki/Documento%20de%20Especifica%C3%A7%C3%A3o%20de%20Objetivos%20e%20Requisitos%20(EOR)
 
 ### 1.5 Visão Geral
 
