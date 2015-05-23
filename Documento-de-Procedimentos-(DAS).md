@@ -4,7 +4,7 @@
 * 1. [Descrição do Documento](#1-identificação-do-documento)
 * 2. [Procedimentos](#2-procedimentos)
 
-Documento de Procedimentos ([*nome do artefato*])
+Documento de Procedimentos (DAS)
 --------------------------------------
 
 ## 1. Descrição do Documento
