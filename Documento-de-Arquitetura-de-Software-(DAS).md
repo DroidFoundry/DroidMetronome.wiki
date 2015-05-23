@@ -62,7 +62,18 @@ Este documento apresenta a arquitetura como uma série de visões: visão de cas
 
 Existem algumas restrições de requisito e de sistema principais que têm uma relação significativa com a arquitetura. São elas:
 
-*[Esta seção descreve os requisitos de software e os objetivos que têm um impacto significativo na arquitetura, como proteção, segurança, privacidade, uso de um produto desenvolvido internamente e adquirido pronto para ser usado, portabilidade, distribuição e reutilização. Ela também captura as restrições especiais que podem ser aplicáveis: estratégia de design e implementação, ferramentas de desenvolvimento, estrutura das equipes, cronograma, código-fonte legado e assim por diante.]*
+| Referencia | Descrição |
+|------------|-----------|
+|RSEG1|Ao se conectar com as redes sociais e for ser feita alguma publicação, sempre pedir permissão.|
+|RUS3|Os sons das batidas, vibrações e luzes LED podem ocorrer individuais ou simultaneamente.|
+|RIHC1|Não é aceito nenhum nenhuma que contenha caracteres especiais, não possui suporte para entradas via teclado. As entradas que precisam ser fornecidas serão inseridas através de parâmetros pré-definidos.|
+|RIEX1|O software do sistema deve ser integrado com as redes sociais e publicar (com a devida autorização do usuário) nelas a utilização do sistema pelo usuário.|
+|RDES1|O sistema não pode travar/encerrar o processo com frequência.|
+|RSEG1|Ao se conectar com as redes sociais e for ser feita alguma publicação, sempre pedir permissão.|
+|RSEG2|edir permissão apenas para postar no mural.|
+|RSEG3|Não invadir dados de aplicações que estão integradas ao metrônomo.|
+|RSEG4|Não acessar as redes sociais sem a devida autorização.|
+|RSEG5|Não compartilhar dados com as redes integradas.|
 
 ## 4. Visão de Casos de Uso
 ![Diagrama_de_Caso_de_Uso](https://raw.githubusercontent.com/gabrielaimeeg/DroidMetronome/43bea8f55fa37f880e07a527669c8c56fde50f1b/Projeto/anexos/DroidMetronome_Diagrama%20de%20caso%20de%20uso.png)
