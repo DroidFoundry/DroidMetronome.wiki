@@ -28,9 +28,12 @@
     * ***EOR***
         * [Documento de procedimentos (EOR)](Documento de procedimentos (EOR))
         * [Relatório de Resultados (EOR)](Relatório de Resultados (EOR))
-    * ***Casos de uso***
+    * ***Casos de Uso***
         * [Documento de procedimentos (Casos de uso)](Documento de procedimentos (Casos de uso))
         * [Relatório de Resultados (Casos de Uso)](Relatório de Resultados (Casos de Uso))
+    * ***Documento de Arquitetura***
+        * [Documento de procedimentos (DAS)](Documento de procedimentos (DAS))
+        * [Relatório de Resultados (DAS)](Relatório de Resultados (DAS))
     * ***Diagrama de componentes***
         * [Documento de procedimentos (Diagrama de componentes)](Documento de procedimentos (Diagrama de componentes))
         * [Relatório de Resultados (Diagrama de Componentes)](Relatório de Resultados (Diagrama de Componentes))
