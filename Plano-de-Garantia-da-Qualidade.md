@@ -30,9 +30,9 @@ Os critérios de aceitação serão baseados no MPS-BR
 |Código EAP | Entrega | Critérios de aceitação | Data prevista de verificação|
 |-----------|---------|------------------------|-----------------------------|
 |1.1|Plano de projeto|GPR1 até GPR12, gráfico de burndown|30/05/2015
-|3.1|Plano de Gerência de Configuração| --  |30/05/2015
+|3.1|Plano de Gerência de Configuração| IEEE 828-2012  |30/05/2015
 |7.1|Plano de Validação e Verificação|VER1 até VER6 e VAL1 até VAL6|31/05/2015
-|8.1|Plano de Manutenção| IEEE 828-2012, IEEE 15504 e IEEE 1028 |31/05/2015
+|8.1|Plano de Manutenção| IEEE 15504, IEEE 1028, e as métricas: "Quantidade de Manutenções Corretivas Aplicadas" e "Análise de Manutenibilidade Pós-Manutenção" |31/05/2015
 
 5. Ferramentas de Qualidade
 ---------------------------
