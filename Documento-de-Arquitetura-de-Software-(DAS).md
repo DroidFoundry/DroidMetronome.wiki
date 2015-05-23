@@ -131,11 +131,11 @@ O sistema é gerenciado por meio de processos, esses processos podem ser dividid
 
 ## 7. Visão de Implantação
 
-*[Esta seção descreve uma ou mais configurações da rede física (hardware) na qual o software é implantado e executado. Ela é uma visão do Modelo de Implantação. Para cada configuração, ela deve indicar no mínimo os nós físicos (computadores, CPUs) que executam o software e as respectivas interconexões (barramento, LAN, ponto a ponto e assim por diante.) Inclua também um mapeamento dos processos da Visão de Processos nos nós físicos.]*
-
 O sistema é construído na linguagem java ,com o foco voltado para dispositivos android.
 A linguagem java utiliza de máquinas virtuais para executar o sistema nas mais diversas plataformas (mobile, tablets, entre outros).
 As máquinas virtuais interpretam o código e executam as instruções nele contidas diretamente nos sistemas, como no diagrama abaixo:
+
+![](https://raw.githubusercontent.com/gabrielaimeeg/DroidMetronome/204fde3fa07d78a0988f570cb436db2603119bca/Projeto/anexos/DroidMetronome_Diagrama%20de%20Implanta%C3%A7%C3%A3o.jpg)
 
 ## 8. Visão de Implementação
 
