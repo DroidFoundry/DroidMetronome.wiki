@@ -21,5 +21,6 @@ Documento de Monitoramento do EOR
 ## 2. Relato do Monitoramento
 --------------
 
+Inicialmente foram levantados 
 
 [_Informar desvios, incoerência e problemas passados durante o período. Ou, em caso de não haver desvios, relatar que o plano está seguindo o que foi determinado no Plano de Projeto._]
