@@ -33,4 +33,4 @@ Observou-se dificuldade no estabelecimento de checklists para a avaliação dos 
 
 ###Perspectiva da Garantia da Qualidade
 
-Não foi possível implementar a Garantia da Qualidade na primeira sprint por falta de tempo.
+Não foi possível executar as atividades da Garantia da Qualidade na primeira sprint por falta de tempo.
