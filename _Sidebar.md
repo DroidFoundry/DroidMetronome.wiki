@@ -13,7 +13,7 @@
  * **Planejamento**
     * [Plano de Gerência de Configuração](Plano de Gerência de Configuração)
  * **Procedimentos**
-    * []()
+    * [Auditoria de Configuração 01 (Scrum Sprint 1)](Auditoria de Configuração 01 (Scrum Sprint 1))
 
 ### Engenharia de Requisitos e Arquitetura
  * **Planejamento**
