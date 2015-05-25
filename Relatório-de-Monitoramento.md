@@ -29,7 +29,7 @@ O Documento de Especificação de Objetivos e Requisitos referencia os casos de 
 
 ###Perspectiva da Verificação & Validação
 
-Observou-se dificuldade no estabelecimento de checklists para a avaliação dos documentos especificados no plano. O professor Gilmar disponibilizou por email o que gostaria que fosse avaliado em cada documento na segunda sprint, logo isso será adicionado ao Plano de Verificação & Validação no inicio da segunda sprint. Não foi possível a implementação dos testes unitários, de integração e de sistema no código fonte por falta de tempo e dificuldades da equipe de executá-los no Android; estes serão realizados na segunda sprint.
+Observou-se dificuldade no estabelecimento de checklists para a avaliação dos documentos especificados no plano. O professor Gilmar disponibilizou por email o que gostaria que fosse avaliado em cada documento na segunda sprint, logo isso será adicionado ao Plano de Verificação & Validação no inicio da segunda sprint. Não foi possível a implementação dos testes unitários, de integração e de sistema no código fonte por falta de tempo e dificuldades da equipe de executá-los no Android, logo, foram feitos somente testes manuais pelos desenvolvedores; os demais serão realizados na segunda sprint.
 
 ###Perspectiva da Garantia da Qualidade
 
