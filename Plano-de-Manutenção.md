@@ -105,10 +105,11 @@ As atividades de manutenção terão início assim que as primeiras funcionalida
 ## 6. Descrição das Atividades
 
 ### 6.1. Criar Plano de Manutenção
-O objetivo desta atividade é gerar uma estrutura que servirá de guia para o desenvolvimento da manutenção, o Plano de Manutenção. O Plano de Manutenção consiste em um documento que deverá especificar todas as etapas que deverão ser feitas durante o projeto, este artefatos será gerado pelo Gerente de Manutenção e será apresentado a todos os envolvidos.
+O objetivo desta atividade é gerar uma estrutura que servirá de guia para o desenvolvimento da manutenção, o Plano de Manutenção. O Plano de Manutenção consiste em um documento que deverá especificar todas as etapas que deverão ser feitas durante o projeto, este artefatos será gerado pelo Gerente de Manutenção e será apresentado a todos os envolvidos, conforme o especificado no [Plano de Gerencia de Configuração](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Ger%C3%AAncia%20de%20Configura%C3%A7%C3%A3o).
 
 ### 6.2 Aprovar Mudança
-O inicio desta atividade ocorrerá quando uma mudança for solicitada, o objetivo é analisar e decidir, com base na viabilidade na realização da mudança, se esta será ou não implementada. Tais decisões são realizadas com reuniões entre os stakeholders e o cliente deve ser avisado caso a decisão de não implementação seja feita. Após o fim desta atividade poderão ocorrer duas possíveis atividades: Planejar Mudança ou Registro de Inviabilidade.
+O inicio desta atividade ocorrerá quando uma mudança for solicitada por meio de Issues do gitHub.
+A manutenção em conjunto com a gerencia de configuração formam o [comitê de controle de mudança (CCB)](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Ger%C3%AAncia%20de%20Configura%C3%A7%C3%A3o#322-comit%C3%AA-de-controle-de-mudan%C3%A7a-ccb) que tem por objetivo, analisar e decidir, com base na viabilidade na realização da mudança, se esta será ou não implementada. Tais decisões são realizadas com reuniões entre os stakeholders e o cliente deve ser avisado caso a decisão de não implementação seja feita. Após o fim desta atividade poderão ocorrer duas possíveis atividades: Planejar Mudança ou Registro de Inviabilidade.
 
 ### 6.2.1 Planejar Mudança
 O objetivo desta atividade é elaborada como será implementada a mudança solicitada, a mudança deverá ser analisada para extrair quais as funcionalidades referentes a modificação, além disso deverão ser analisados os riscos, impactos, custos e viabilidade de cada funcionalidade a ser implementada.
