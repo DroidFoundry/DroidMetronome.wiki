@@ -19,7 +19,26 @@ Plano de Verificação e Validação
 
 ## 1. Objetivos
 
-O plano de verificação e validação visa prover um padrão mínimo de requisitos que seja escopo do processo de verificação e validação.
+O plano de verificação e validação visa prover um padrão mínimo de requisitos que seja escopo do processo de verificação e validação, tendo como artefatos gerados no processo de verificação e validação, alem desse plano, deverão ser geradas os seguintes artefatos:
+
+| Artefatos gerados |
+|-------------------|
+| [Documento de procedimentos (EOR)](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Documento%20de%20procedimentos%20(EOR)) |
+| [Relatório de resultados (EOR)](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Relat%C3%B3rio%20de%20Resultados%20(EOR)) |
+| [Documento de procedimentos (DAS)](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Documento%20de%20procedimentos%20(DAS)) | 
+| [Relatório de resultados (DAS)](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Relat%C3%B3rio%20de%20Resultados%20(DAS)) |
+| [Documento de procedimentos (Diagrama de Classes)](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Documento%20de%20Procedimentos%20(Diagrama%20de%20Classes)) |
+| [Relatório de resultados (Diagrama de Classes)](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Relat%C3%B3rio%20de%20Resultados%20(Diagrama%20de%20Classes)) |
+| [Documento de procedimentos (Diagrama de componentes)](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Documento%20de%20procedimentos%20(Diagrama%20de%20componentes)) |
+| [Relatório de resultados (Diagrama de componentes)](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Relat%C3%B3rio%20de%20Resultados%20(Diagrama%20de%20Componentes)) |
+| [Documento de procedimentos (Casos de uso)](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Documento%20de%20procedimentos%20(Casos%20de%20uso)) |
+| [Relatório de resultados (Casos de uso)](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Relat%C3%B3rio%20de%20Resultados%20(Casos%20de%20Uso)) |
+| Documento de procedimentos (Casos de teste unitário) |
+| Relatório de resultados (Casos de teste unitário) |
+| Documento de procedimentos (Casos de teste de integração) |
+| Relatório de resultados (Casos de teste de integração)] |
+| Documento de procedimentos (Casos de teste de sistema)] |
+| Relatório de resultados (Casos de teste de sistema)] |
 
 ## 2. Definições, acrônimos e abreviações
 
@@ -43,7 +62,8 @@ Ambiente operacional: ambiente de funcionamento, ou de uso, do produto em quest�
 * [Documento de Arquitetura de Software(DAS)](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Documento%20de%20Arquitetura%20de%20Software%20(DAS))
 * [Diagrama de classes](https://raw.githubusercontent.com/gabrielaimeeg/DroidMetronome/master/Projeto/anexos/DroidMetronome_DiagramaDeClasses.png)
 * [Diagrama de casos de uso](https://github.com/gabrielaimeeg/DroidMetronome/blob/master/Projeto/anexos/DroidMetronome_Diagrama%20de%20caso%20de%20uso.png)
-
+* [Diagrama de componentes]
+(https://raw.githubusercontent.com/gabrielaimeeg/DroidMetronome/master/Projeto/anexos/DroidMetronome_Diagrama%20De%20Componentes.jpg)
 
 ## 4. Artefatos e Métodos
 * Todos os artefatos citados abaixo estão em ordem decrescente de prioridade.
