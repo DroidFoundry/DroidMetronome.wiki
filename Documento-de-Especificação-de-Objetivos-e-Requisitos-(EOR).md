@@ -91,36 +91,40 @@ Quando um musico está preocupado com a parte técnica da execução, muitas vez
 ## 3. Requisitos e restrições não funcionais 
 --------------------------------------------
 
-**CSU1**- Definir compasso
+**CSU1**- Executar metrônomo
 
-**CSU2**- Definir velocidade do compasso do metrônomo
+**CSU2**- Reproduzir compasso
 
-**CSU3**- Definir som do compasso
+**CSU3**- Definir compasso
 
-**CSU4**- Colocar timer de funcionamento do metrônomo
+**CSU4**- Definir velocidade
 
-**CSU5**- Escolher figura rítmica
+**CSU5**- Definir som
 
-**CSU6**- visualizar informações sobre o aplicativo
+**CSU6**- Definir Timer
 
-**CSU7**- Definir modo vibratório
+**CSU7**- Escolher Figura Rítmica
 
-**CSU8**- Definir modo LED
+**CSU8**- Abrir Configurações
 
-**CSU9**- Definir modo Auto-Lock
+**CSU9**- Visualizar Informações
 
-**CSU10**- Integrar com redes sociais
+**CSU10**- Definir Modo Vibratório
 
-**CSU11**- Reproduzir compasso
+**CSU11**- Definir Modo LED
+
+**CSU12**- Definir Modo Auto-Lock
+
+**CSU13**- Integrar com Redes Sociais
 
 --------------------------------------------
 ### 3.1 Requisitos e Restrições de Usabilidade (RUS)
 | Ref. 	|              Descrição                                               	| Caso de Uso     	|
 |------	|-------------------------------------------------------------------	|-----------------	|
-| RUS1 	| O usuário pode definir a velocidade do metrônomo dentro de um intervalo de 1 a 300 bpms.                                             	| CSU2            	|
-| RUS2 	| O timer de funcionamento do metrônomo pode estar dentro de 1 a 15 minutos.                                                           	| CSU4            	|
-| RUS3 	| Os sons das batidas, vibrações e luzes LED podem ocorrer individuais ou simultaneamente.                                             	| CSU3, CSU7, CS8 	|
-| RUS4 	| O numerador do compasso não pode ser maior que 16 e o denominador do compasso só pode ser múltiplos de 2 e não pode ser maior que 32 	| CSU1            	|
+| RUS1 	| O usuário pode definir a velocidade do metrônomo dentro de um intervalo de 1 a 300 bpms.                                             	| CSU4            	|
+| RUS2 	| O timer de funcionamento do metrônomo pode estar dentro de 1 a 15 minutos.                                                           	| CSU6            	|
+| RUS3 	| Os sons das batidas, vibrações e luzes LED podem ocorrer individuais ou simultaneamente.                                             	| CSU5, CSU10, CS11 	|
+| RUS4 	| O numerador do compasso não pode ser maior que 16 e o denominador do compasso só pode ser múltiplos de 2 e não pode ser maior que 32 	| CSU3            	|
 | RUS5 	| O sistema deve inicializar com valores padrões de compasso 4/4 e velocidade 120 bpms e um som padrão. 	| Não se aplica.            	|
 
 ### 3.2	Requisitos e Restrições de Interface Homem-Computador (RHIC)
