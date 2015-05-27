@@ -29,7 +29,5 @@ Documento de procedimentos
 * [ ] Verificação da rastreabilidade bidirecional entre requisitos e produtos de trabalho; 
 * [ ] Verificação da formatação do documentos;
 * [ ] Verificação de referenciação de documentos; 
-* [ ] A rastreabilidade entre os requisitos funcionais X requisitos funcionais estão definidos;
-* [ ] Definição da rastreabilidade entre os requisitos funcionais X requisitos funcionais;
-* [ ] Definição da rastreabilidade entre os requisitos funcionais X requisitos não-funcionais; 
+* [ ] A rastreabilidade entre os requisitos funcionais X requisitos funcionais estão definidos; 
 * [ ] Verificar a legibilidade e organização do documento, baseado na sua estruturação;
