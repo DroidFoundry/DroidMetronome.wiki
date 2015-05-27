@@ -14,9 +14,9 @@ Documento de procedimentos
 ## 1. Identificação do Documento
 
 
-| Artefato Avaliado   | Nome do Responsável   |
+| Artefato Avaliado   | Nome do Responsável |
 |---------------------|-------------------------|
-| Documento de Objetivos e Requisitos | Pedro Henrique Silva Farias|
+| Documento de Objetivos e Requisitos | Renan Ofugi Mikami |
 
 ## 2. Procedimentos
 
