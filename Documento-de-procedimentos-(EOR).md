@@ -20,7 +20,6 @@ Documento de procedimentos
 
 ## 2. Procedimentos
 
-* [ ] Definição clara de todos os requisitos;
 * [ ] Cada requisito possui identificação única;
 * [ ] Cada requisito possui clareza na suas definições;
 * [ ] Os casos de uso definidos no EOR não estão ambíguos;
