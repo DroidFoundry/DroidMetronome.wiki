@@ -25,7 +25,6 @@ Documento de procedimentos
 * [ ] Os casos de uso definidos no EOR não estão ambíguos;
 * [ ] Os casos de uso definidos no EOR não estão contraditórios;
 * [ ] Não há nomeação distinta do mesmo termo;
-* [ ] Identificação de inconsistência entre requisitos e os outros artefatos gerados no projeto ( planos, atividades e produtos de trabalho);
 * [ ] Estabelecimento e manutenção da rastreabilidade bidirecional entre requisitos e produtos de trabalho;
 * [ ] Registro das necessidades de mudança, estão documentadas 
 * [ ] O documento de EOR está de acordo com a formatação padrão dos documentos;
@@ -34,4 +33,3 @@ Documento de procedimentos
 * [ ] A rastreabilidade entre os requisitos funcionais X requisitos não-funcionais estão definidos;
 * [ ] Abreviações no EOR estão coerentes com seus respectivos significados completos;
 * [ ] A estruturação do documento permite uma boa legibilidade;
-* [ ] Caso haja, verificar se as mudanças dos requisitos foram incorporadas ao escopo ou cronograma do projeto
