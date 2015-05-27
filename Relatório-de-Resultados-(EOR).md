@@ -31,7 +31,7 @@ Relatório de Resultados (EOR)
 | A matriz de rastreabilidade está de acordo com os casos definidos no EOR | Reprovado | Rastreabilidade parcialmente implementada.
 | O documento de EOR está de acordo com a formatação padrão dos documentos | Aprovado|--
 | Os atalhos no índice do documento estão apontando para os tópicos corretos | Aprovado |--
-|  A rastreabilidade entre os requisitos funcionais X requisitos funcionais estão definidos | Aprovado | ---
+|  A rastreabilidade entre os requisitos funcionais X requisitos não funcionais estão definidos | Aprovado | ---
 |  A rastreabilidade entre os requisitos funcionais X requisitos funcionais estão definidos | Reprovado | No foi feita a rastreabilidade entre requisitos funcionais vs requisitos funcionais
 | Abreviações no EOR estão coerentes com seus respectivos significados completos | Aprovado | ---
 | A estruturação do documento permite uma boa legibilidade | Reprovado | Estruturação incorreta 
