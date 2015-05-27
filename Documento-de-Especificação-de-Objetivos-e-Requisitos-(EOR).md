@@ -207,8 +207,11 @@ Cor verde: segunda iteração do PMBOK
 ### 4.2 Descrição de Casos de Uso
 
 **CSU1**- Executar Metrônomo
+
 	Ator(es): Usuário
+
 	Descrição: Neste caso de uso, o usuário inicializa o sistema DroidMetronome
+
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
@@ -216,8 +219,11 @@ Cor verde: segunda iteração do PMBOK
 | RFUN 1.1 | Possibilitar ao usuário inicializar o sistema para sua utilização. | Evidente |Alta  |
 
 **CSU2**- Reproduzir compasso
+
 	Ator(es): Usuário
+
 	Descrição: Neste caso de uso, inicia-se as batidas do metrônomo com as configurações selecionadas pelo usuário.
+
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
@@ -225,8 +231,11 @@ Cor verde: segunda iteração do PMBOK
 | RFUN 2.1 | Quando as configurações do metrônomo são definidas, o usuário inicia as batidas. | Evidente | Alta|
 
 **CSU3**- Definir compasso
+
 	Ator(es): Usuário
+
 	Descrição: Neste caso de uso, o usuário define a divisão quantitativa de pulsos e repousos em uma composição musical.
+
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
@@ -234,8 +243,11 @@ Cor verde: segunda iteração do PMBOK
 | RFUN 3.1 | Possibilitar ao usuário definir os padrões de pulsos e repousos. | Evidente |Alta  |
 
 **CSU4**- Definir velocidade
+
 	Ator(es): Usuário
+
 	Descrição: Este caso de uso ocorre quando o usuário precisa modificar a velocidade dos batimentos do metrônomo, sendo estes medidos em BPM (batidas por minuto).
+
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
@@ -244,8 +256,11 @@ Cor verde: segunda iteração do PMBOK
 | RFUN 4.2 | O usuário pausa os batimentos para regular o intervalo das batidas | Oculta |Média  |
 
 **CSU5**- Definir som
+
 	Ator(es): Usuário
+
 	Descrição: O usuário tem a possibilidade de selecionar alguns sons pré-definidos. Estes sons estarão já no “.apk”, de forma que o usuário possa selecionar o que mais lhe agradar. 
+
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
@@ -253,8 +268,11 @@ Cor verde: segunda iteração do PMBOK
 | RFUN 5.1 | Possibilitar ao usuário selecionar uma melodia de batida para tocar em um loop na velocidade selecionada. | Evidente |Alta  |
 
 **CSU6**- Definir timer
+
 	Ator(es): Usuário
+
 	Descrição: O usuário tem a possibilidade de definir um tempo de duração das batidas.
+
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
@@ -263,8 +281,11 @@ Cor verde: segunda iteração do PMBOK
 | RFUN 6.2 | O usuário pode optar por pausar os batimentos antes do tempo pré-determinado. | Evidente | Média |
 
 **CSU7**- Escolher figura rítmica
+
 	Ator(es): Usuário
+
 	Descrição: A figura rítmica é uma parte fundamental para o funcionamento de um metrônomo, sendo este o responsável por definir a duração do compasso.
+
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
@@ -272,8 +293,11 @@ Cor verde: segunda iteração do PMBOK
 | RFUN 7.1 | O usuário tem a opção de selecionar uma figura  rítmica para definir o compasso. | Evidente | Alta|
 
 **CSU8**- Abrir Configurações
+
 	Ator(es): Usuário
+
 	Descrição: As configurações mais avançadas do sistema estão agrupadas nas configurações do sistema. Estas configurações são visualizar informações, definir os modos vibratórios, LED, auto-lock e integrar com as redes sociais.
+
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
@@ -281,8 +305,11 @@ Cor verde: segunda iteração do PMBOK
 | RFUN 8.1 | O usuário abre a aba das configurações do sistema para personalizar mais seu uso. | Evidente | Média|
 
 **CSU9**- Visualizar informações sobre o aplicativo
+
 	Ator(es): Usuário
+
 	Descrição: Dentro das configurações será disponibilizado para o usuário algumas informações a respeito do sistema “DroidMetronome”. 
+
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
@@ -290,8 +317,11 @@ Cor verde: segunda iteração do PMBOK
 | RFUN 9.1 | O usuário tem a possibilidade de consultar as informações a respeito do sistema “DroidMetronome”. | Evidente | Média |
 
 **CSU10**- Definir modo vibratório
+
 	Ator(es): Usuário
+
 	Descrição: O sistema contará com a possibilidade de além dos sons das batidas, o aparelho poderá vibrar de forma a acompanhar os batimentos.
+
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
@@ -299,8 +329,11 @@ Cor verde: segunda iteração do PMBOK
 | RFUN 10.1 | Possibilitar que o usuário ative o modo vibratório, onde o aparelho vibrará a cada batimento. | Evidente | Baixa |
 
 **CSU11**- Definir modo LED
+
 	Ator(es): Usuário
+
 	Descrição: Descrição: O sistema contará com a possibilidade de além dos sons das batidas e das vibrações do aparelho, o aparelho poderá acender e desligar a luz LED do aparelho de forma a acompanhar os batimentos.
+
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
@@ -308,8 +341,11 @@ Cor verde: segunda iteração do PMBOK
 | RFUN 11.1 | Possibilitar que o usuário ative o modo LED, onde o aparelho acenderá e deligará a luz LED do aparelho a cada batimento. | Evidente | Baixa |
 
 **CSU12**- Definir modo Auto-Lock
+
 	Ator(es): Usuário
+
 	Descrição: Durante a reprodução do aplicativo, o usuário tem a opção de bloquear o aplicativo para que a tela não seja bloqueada.
+
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
@@ -317,8 +353,11 @@ Cor verde: segunda iteração do PMBOK
 | RFUN 12.1 | O usuário tem a possibilidade de ativar e desativar o modo Auto-Lock, no qual impede que o sistema entre em modo de descanso. | Evidente | Média|
 
 **CSU13**- Integrar com redes sociais
+
 	Ator(es): Usuário
+
 	Descrição: O usuário tem a possibilidade de divulgar que está usando o sistema “DroidMetronome” para as redes sociais como Twitter, Facebook, Whattsapp entre outros.
+
 	Requisitos Funcionais:
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
