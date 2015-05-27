@@ -40,4 +40,7 @@ Relatório de Resultados (EOR)
 ## 3. Comentários adicionais
 
 * subseção 3: Requisitos e restrições não funcionais: Não há uma definição clara da abreviação "CSUx", sendo x a numeração de 1 a 13 definido nesta subseção.
-* Subseção 4.2: Descrição de Casos de Uso: o caso de uso "Executar Metronomo" e "Reproduzir compasso" são semelhantes. Tendo como definição dos requisitos não 
+* Subseção 4.2: Descrição de Casos de Uso: o caso de uso "Executar Metronomo" e "Reproduzir compasso" são semelhantes. Tendo como definição dos requisitos funcionais:
+   * CSU1: RFUN1.1: "Possibilitar ao **usuário inicializar o sistema** para sua utilização." 
+   * CSU2: RFUN2.1: "Quando as configurações do metrônomo são definidas, **o usuário inicia as batidas**."
+*Subseções 1.1, 1.2: subseções de difícil legibilidade, sugestão de mudança para divisão em tópicos para cada frase terminada em ";".
