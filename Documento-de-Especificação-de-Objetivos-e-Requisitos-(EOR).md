@@ -58,12 +58,19 @@ Inicialmente é realizado uma breve introdução a respeito deste documento, sua
 
 ### 1.4 Definição de Siglas e Nomenclaturas
 Isócrono: De duração igual;
+
 EOR: Documento de especificações de objetivos e requisitos; 
+
 BPM: Métrica utilizada para quantificar a velocidade dos batimentos do metrônomo, sendo este medido em x batidas por minuto. 
+
 Modo LED: Modo onde cada batimento do sistema liga e desliga a lanterna do dispositivo;
+
 Modo vibratório: Modo onde cada batimento do sistema faz o do dispositivo vibrar;
+
 Modo Auto-Lock: Modo onde o aparelho fica incapacitado debloquear a tela enquanto o aplicativo estiver acionado;
-Figura rítmica: As figuras rítmicas, ou figuras musicais são símbolos usados para representar uma duração sonora que terão uma proporção na duração entre elas. As figuras rítmicas são: breve (8 tempos), semibreve (4 tempos), mínima (2 tempos), semimínima (1 tempo), colcheia (1/2 tempo), semicolcheia (1/4 tempo), fusa (1/8 tempo), semifusa (1/16 tempo) e quartifusa (1/32 tempo),
+
+Figura rítmica: As figuras rítmicas, ou figuras musicais são símbolos usados para representar uma duração sonora que terão uma proporção na duração entre elas. As figuras rítmicas são: breve (8 tempos), semibreve (4 tempos), mínima (2 tempos), semimínima (1 tempo), colcheia (1/2 tempo), semicolcheia (1/4 tempo), fusa (1/8 tempo), semifusa (1/16 tempo) e quartifusa (1/32 tempo);
+
 Compasso: O compasso é uma forma de dividir quantitativamente em grupos os sons de uma composição musical, com base em pulsos e repousos. Alguns exemplos de compassos são o 4/4 (o mais utilizado), ¾, 12/8 e outros. 
 
 
@@ -125,19 +132,19 @@ Quando um musico está preocupado com a parte técnica da execução, muitas vez
 | RUS2 	| O timer de funcionamento do metrônomo pode estar dentro de 1 a 15 minutos.                                                           	| CSU6            	|
 | RUS3 	| Os sons das batidas, vibrações e luzes LED podem ocorrer individuais ou simultaneamente.                                             	| CSU5, CSU10, CS11 	|
 | RUS4 	| O numerador do compasso não pode ser maior que 16 e o denominador do compasso só pode ser múltiplos de 2 e não pode ser maior que 32 	| CSU3            	|
-| RUS5 	| O sistema deve inicializar com valores padrões de compasso 4/4 e velocidade 120 bpms e um som padrão. 	| Não se aplica.            	|
+| RUS5 	| O sistema deve inicializar com valores padrões de compasso 4/4 e velocidade 120 bpms e um som padrão. 	| CSU1            	|
 
 ### 3.2	Requisitos e Restrições de Interface Homem-Computador (RHIC)
 | Ref.  	|                          Descrição                       	| Caso de Uso |
 |-------	|----------------------------------------------------------	|---------------|
-| RIHC1 	| Não é aceito nenhum nenhuma que contenha caracteres especiais, não possui suporte para entradas via teclado. As entradas que precisam ser fornecidas serão inseridas através de parâmetros pré-definidos. 	| CSU1,CSU2, CSU3,CSU4, CSU7,CSU8, CSU9. 	|
-| RIHC2 	| Deve estar visível na tela principal do sistema a velocidade do compasso e qual compasso está sendo utilizado.                                                                                            	| CSU1, CSU2,CSU4                           	|
+| RIHC1 	| Não é aceito nenhuma entrada que contenha caracteres especiais, não possui suporte para entradas via teclado. As entradas que precisam ser fornecidas serão inseridas através de parâmetros pré-definidos. 	| Todos. 	|
+| RIHC2 	| Deve estar visível na tela principal do sistema a velocidade do compasso e qual compasso está sendo utilizado.                                                                                            	| CSU1, CSU3,CSU4                           	|
 | RIHC3 	| Deve ser utilizado “Google Material Design” para a interface.                                                                                                                                             	| Usado em toda a interface.                	|
 
 ### 3.3 Requisitos e Restrições de Interface Externa (RIEX)
 | Ref.  	|                          Descrição                       	| Caso de Uso |
 |-------	|----------------------------------------------------------	|---------------|
-| RIEX1 	| O software do sistema deve ser integrado com as redes sociais e publicar (com a devida autorização do usuário) nelas a utilização do sistema pelo usuário.| CSU10	|
+| RIEX1 	| O software do sistema deve ser integrado com as redes sociais e publicar (apenas quando emitido o comando pelo usuário) nelas a utilização do sistema pelo usuário.| CSU13	|
 
 ### 3.4 Requisitos e Restrições de Plataforma de Hardware (RPHW)
 | Ref.  	|                          Descrição                       	| Caso de Uso |
@@ -164,10 +171,10 @@ Quando um musico está preocupado com a parte técnica da execução, muitas vez
 | Ref.  	|              Descrição                      	| Caso de Uso 	|
 |-------	|------------------------------------------	|-------------	|
 | RSEG1 	| Ao se conectar com as redes sociais e for ser feita alguma publicação, sempre pedir permissão. 	| CSU10|
-| RSEG2 	| Pedir permissão apenas para postar no mural.        | CSU10       	|
-| RSEG3 	| Não invadir dados de aplicações que estão integradas ao metrônomo.   | CSU10       	|
-| RSEG4 	| Não acessar as redes sociais sem a devida autorização.       | CSU10       	|
-| RSEG5 	| Não compartilhar dados com as redes integradas.              | CSU10       	|
+| RSEG2 	| Pedir permissão apenas para postar no mural.        | CSU13       	|
+| RSEG3 	| Não invadir dados de aplicações que estão integradas ao metrônomo.   | CSU13       	|
+| RSEG4 	| Não acessar as redes sociais sem a devida autorização.       | CSU13       	|
+| RSEG5 	| Não compartilhar dados pessoais do usuário com as redes integradas.              | CSU13       	|
 
 ### 3.9 Requisitos e Restrições de Manutenibilidade (RMAN)
 | Ref.  	|                          Descrição                       	| Caso de Uso |
