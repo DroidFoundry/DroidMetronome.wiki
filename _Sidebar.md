@@ -29,6 +29,7 @@
         * [Documento de procedimentos (EOR)](Documento de procedimentos (EOR))
         * [Documento de procedimentos (EOR - Sprint planning 2)](Documento de procedimentos (EOR   sprint planning 2))
         * [Relatório de Resultados (EOR)](Relatório de Resultados (EOR))
+        * [Relatório de Resultados (EOR - Sprint planning 2)](Relatório de Resultados (EOR - Sprint planning 2))
     * ***Casos de Uso***
         * [Documento de procedimentos (Casos de uso)](Documento de procedimentos (Casos de uso))
         * [Relatório de Resultados (Casos de Uso)](Relatório de Resultados (Casos de Uso))
