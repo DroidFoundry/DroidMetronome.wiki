@@ -20,14 +20,19 @@ Documento de procedimentos
 
 ## 2. Procedimentos
 
-* [ ] Os casos de uso implementado na sprint estão de acordo com os definidos no EOR;
+* [ ] Definição clara de todos os requisitos;
+* [ ] Cada requisito possui identificação única;
+* [ ] Cada requisito possui clareza na suas definições;
 * [ ] Os casos de uso definidos no EOR não estão ambíguos;
 * [ ] Os casos de uso definidos no EOR não estão contraditórios;
-* [ ] Não há nomeação distinta de termos com significados semelhantes;
-* [ ] As matrizes de rastreabilidades estão de acordo com os casos definidos no EOR;
+* [ ] Não há nomeação distinta do mesmo termo;
+* [ ] Identificação de inconsistência entre requisitos e os outros artefatos gerados no projeto ( planos, atividades e produtos de trabalho);
+* [ ] Estabelecimento e manutenção da rastreabilidade bidirecional entre requisitos e produtos de trabalho;
+* [ ] Registro das necessidades de mudança, estão documentadas 
 * [ ] O documento de EOR está de acordo com a formatação padrão dos documentos;
 * [ ] Os atalhos no índice do documento estão apontando para os tópicos corretos;
 * [ ] A rastreabilidade entre os requisitos funcionais X requisitos funcionais estão definidos;
 * [ ] A rastreabilidade entre os requisitos funcionais X requisitos não-funcionais estão definidos;
 * [ ] Abreviações no EOR estão coerentes com seus respectivos significados completos;
 * [ ] A estruturação do documento permite uma boa legibilidade;
+* [ ] Caso haja, verificar se as mudanças dos requisitos foram incorporadas ao escopo ou cronograma do projeto
