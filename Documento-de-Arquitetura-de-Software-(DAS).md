@@ -44,7 +44,7 @@ Este Documento de Arquitetura de Software se aplica ao aplicativo DroidMetronome
 
 ### 1.3 Definições, Acrônimos e Abreviações
 
-Elicitação: Técnica de obtenção de dados junto aos usuários detententores das informações.
+Elicitação: Técnica de obtenção de dados junto aos usuários detentores das informações.
 
 ### 1.4 Referências
 
@@ -78,23 +78,27 @@ Existem algumas restrições de requisito e de sistema principais que têm uma r
 ## 4. Visão de Casos de Uso
 ![Diagrama_de_Caso_de_Uso](https://raw.githubusercontent.com/gabrielaimeeg/DroidMetronome/master/Projeto/anexos/DroidMetronome_Diagrama%20de%20caso%20de%20uso.png)
 
-Cor amarela: função primária do sistema de inicialização
-Cor cinza: primeira iteração do SCRUM
-Cor azul: segunda iteração do SCRUM
-Cor vermelha: primeira iteração do PMBOK
-Cor verde: segunda iteração do PMBOK
+| Cor | Descrição |
+|-----|-----------|
+|Amarela|função primária do sistema de inicialização
+|Cinza|primeira iteração do SCRUM
+|Azul|segunda iteração do SCRUM
+|Vermelha|primeira iteração do PMBOK
+|Verde|segunda iteração do PMBOK
 
 ### 4.1 Realizações de Casos de Uso
 
-CSU1: Neste caso de uso, o usuário inicializa o sistema DroidMetronome.
-CSU2: Neste caso de uso, inicia-se as batidas do metrônomo com as configurações selecionadas pelo usuário.
-CSU3: Neste caso de uso, o usuário define a divisão quantitativa de pulsos e repousos em uma composição musical.
-CSU4: Este caso de uso ocorre quando o usuário precisa modificar a velocidade dos batimentos do metrônomo, sendo estes medidos em BPM (batidas por minuto).
-CSU5: Neste caso de uso, o usuário terá a possibilidade de selecionar alguns sons pré-definidos. Estes sons estarão já no “.apk”, de forma que o usuário possa selecionar o que mais lhe agradar. 
-CSU6: Neste caso de uso, o usuário terá a possibilidade de definir um tempo para a duração das batidas.
-CSU7: Neste caso de uso, o usuário poderá definir uma figura rítmica, sendo esta uma parte fundamental para o funcionamento de um metrônomo, sendo este o responsável por definir a duração do compasso.
-CSU8: Neste caso de uso, o usuário poderá abrir as configurações mais avançadas do sistema. Estas configurações são visualizar informações, definir os modos vibratórios, LED, auto-lock e integrar com as redes sociais.
-CSU9: Neste caso de uso, o usuário poderá obter algumas informações a respeito do sistema “DroidMetronome”. 
+|Caso de uso | Descrição |
+|------------|-----------|
+|CSU1|Neste caso de uso, o usuário inicializa o sistema DroidMetronome.
+|CSU2| Neste caso de uso, inicia-se as batidas do metrônomo com as configurações selecionadas pelo usuário.
+|CSU3| Neste caso de uso, o usuário define a divisão quantitativa de pulsos e repousos em uma composição musical.
+|CSU4| Este caso de uso ocorre quando o usuário precisa modificar a velocidade dos batimentos do metrônomo, sendo estes medidos em BPM (batidas por minuto).
+|CSU5| Neste caso de uso, o usuário terá a possibilidade de selecionar alguns sons pré-definidos. Estes sons estarão já no “.apk”, de forma que o usuário possa selecionar o que mais lhe agradar. 
+|CSU6| Neste caso de uso, o usuário terá a possibilidade de definir um tempo para a duração das batidas.
+|CSU7| Neste caso de uso, o usuário poderá definir uma figura rítmica, sendo esta uma parte fundamental para o funcionamento de um metrônomo, sendo este o responsável por definir a duração do compasso.
+|CSU8| Neste caso de uso, o usuário poderá abrir as configurações mais avançadas do sistema. Estas configurações são visualizar informações, definir os modos vibratórios, LED, auto-lock e integrar com as redes sociais.
+|CSU9| Neste caso de uso, o usuário poderá obter algumas informações a respeito do sistema “DroidMetronome”. 
 
 ## 5. Visão Lógica
 
@@ -107,7 +111,7 @@ A visão geral do DroidMetronome é composta por 3 pacotes:
 - Controller: Este determina o fluxo de apresentação servindo como uma camada intermediária, ou seja, o intercessor entre o View e o Model.
 - Model: Este é responsável por tudo oque a aplicação ira fazer. Modelando os dados e o comportamento do sistema, bem como preocupa com o armazenamento, manipulação e geração de dados, sendo um encapsulador de dados e de comportamento independente da apresentação (view).
 
-![Camadas_MVC](https://raw.githubusercontent.com/gabrielaimeeg/DroidMetronome/43bea8f55fa37f880e07a527669c8c56fde50f1b/Projeto/anexos/DroidMetronome_Representa%C3%A7%C3%A3o%20da%20Arquitetura%20-%20MVC.png)
+![Camadas_MVC](https://raw.githubusercontent.com/gabrielaimeeg/DroidMetronome/master/Projeto/anexos/DroidMetronome_Representa%C3%A7%C3%A3o%20da%20Arquitetura%20-%20MVC.png)
 
 ### 5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 
@@ -118,25 +122,46 @@ Classes:
 - MainActivity: Esta classe será a interface para o usuário, nela é onde realiza a entrada de dados. Onde possui como atributos principais:
      executer : E o objeto que prepara e executa o compasso.
      inExecution: E um boolean que faz a verificação da execução.
+     npBPM:
+     npQntBatidas:
 
-- Activity: E a classe de interface da plataforma android.
+- ActionBarActivity: E a classe de interface da plataforma android.
+
+- ConfiguracoesActivity:
+     field: 
 
 Pacote - Control
 Classes:
 - Executer: Responsavel para o preparamento e execução do compasso. Onde possui como atributo principal:
     compasso: Chama a classe Compasso para dentro da classe Executer para realizar as funções de definição e reprodução dos sons.
 
-- Interface Runnable: Uma interface de thread.
+- Thread: Uma interface de thread.
 
 - FrontConversor: Responsavel pela conversão dos dados da interface frontEnd para BackEnd.
+     som:
+     frequenciaBPM:
+     quantidadeBatidas:
+     figuraRitimica:
+     tempoMinutos:
 
 Pacote - Model
 Classes:
 - Compasso: Uma thread que assume o papel de armazenamento dos atributos e execuções dos sons.
+     som:
+     frequenciaBPM:
+     quantidadeBatidas:
+     figuraRitimica:
+     tempoMinutos:
+
 - AudioPlayer: Executor do som quando chamado pela classe compasso.
+     somAlto:
+     somBaixo:
+     sound:
+     batidasMaximo:
+     batidasAtual:
+     idSom:
 
-
-Para cada classe significativa no pacote, inclua o respectivo nome, uma breve descrição e, opcionalmente, uma descrição de algumas de suas responsabilidades, operações e atributos mais importantes.]*
+Para cada classe significativa no pacote, inclua o respectivo nome, uma breve descrição e, opcionalmente, uma descrição de algumas de suas responsabilidades, operações e atributos mais importantes.
 
 ## 6. Visão de Processos
 
