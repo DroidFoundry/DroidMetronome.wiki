@@ -76,7 +76,7 @@ Existem algumas restrições de requisito e de sistema principais que têm uma r
 |RSEG5|Não compartilhar dados com as redes integradas.|
 
 ## 4. Visão de Casos de Uso
-![Diagrama_de_Caso_de_Uso](https://raw.githubusercontent.com/gabrielaimeeg/DroidMetronome/43bea8f55fa37f880e07a527669c8c56fde50f1b/Projeto/anexos/DroidMetronome_Diagrama%20de%20caso%20de%20uso.png)
+![Diagrama_de_Caso_de_Uso](https://raw.githubusercontent.com/gabrielaimeeg/DroidMetronome/master/Projeto/anexos/DroidMetronome_Diagrama%20de%20caso%20de%20uso.png)
 
 ### 4.1 Realizações de Casos de Uso
 
@@ -107,7 +107,7 @@ A visão geral do DroidMetronome é composta por 3 pacotes:
 
 ### 5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 
-![Diagrama_de_Classes_DroidMetronome](https://raw.githubusercontent.com/gabrielaimeeg/DroidMetronome/43bea8f55fa37f880e07a527669c8c56fde50f1b/Projeto/anexos/DroidMetronome_DiagramaDeClasses.png)
+![Diagrama_de_Classes_DroidMetronome](https://raw.githubusercontent.com/gabrielaimeeg/DroidMetronome/master/Projeto/anexos/DroidMetronome_Diagrama%20de%20classes.png)
 
 Pacote - View
 Classes:
