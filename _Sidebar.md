@@ -26,10 +26,10 @@
     * [Plano de Verificação e Validação](Plano de Verificação e Validação)
  * **Procedimentos**
     * ***EOR***
-        * [Documento de procedimentos (EOR - sprint 1)](Documento de procedimentos (EOR))
-        * [Documento de procedimentos (EOR - sprint 2)](Documento de procedimentos (EOR sprint 2))
-        * [Relatório de Resultados (EOR - sprint 1)](Relatório de Resultados (EOR))
-        * [Relatório de Resultados (EOR - sprint 2)](Relatório de Resultados (EOR Sprint 2))
+        * [Documento de procedimentos (EOR 1)](Documento de procedimentos (EOR 1))
+        * [Documento de procedimentos (EOR 2)](Documento de procedimentos (EOR 2))
+        * [Relatório de Resultados (EOR 1)](Relatório de Resultados (EOR 1))
+        * [Relatório de Resultados (EOR 2)](Relatório de Resultados (EOR 2))
     * ***Casos de Uso***
         * [Documento de procedimentos (Casos de uso)](Documento de procedimentos (Casos de uso))
         * [Relatório de Resultados (Casos de Uso)](Relatório de Resultados (Casos de Uso))
