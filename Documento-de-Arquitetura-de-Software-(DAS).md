@@ -139,7 +139,7 @@ Pacote - Model
 |Classe | Descrição | Atributos Principais |
 |-------|-----------|----------------------|
 |Compasso|Thread que assume o papel de armazenamento dos atributos e execuções dos sons|som,frequenciaBPM,stopNow,iguraRitimica,tempoMinutos
-|AudioPlayer|Executor do som quando chamado pela classe compasso|somAlto,somBaixo,sound,batidasMaximo, batidasAtual,idSom
+|AudioPlayer|Executor do som quando chamado pela classe compasso|somAlto, somBaixo, sound, batidasMaximo, batidasAtual, idSom
 
 Para cada classe significativa no pacote, inclua o respectivo nome, uma breve descrição e, opcionalmente, uma descrição de algumas de suas responsabilidades, operações e atributos mais importantes.
 
