@@ -8,11 +8,12 @@ DroidMetronome
     * 1.1 [Objetivos](#11-objetivos)	
     * 1.2 [Público Alvo](#12-público-alvo)	
     * 1.3 [Organização do documento](#13-organização-do-documento)	
-    * 1.4 [Definição de Siglas e Nomenclaturas](#14-definição-de-siglas-e-nomenclaturas)	
+    * 1.4 [Definição de Siglas e Nomenclaturas](#14-definição-de-siglas-e-nomenclaturas)		
 * 2. [Descrição do problema e do sistema](#2-descrição-do-problema-e-do-sistema)
     * 2.1 [Identificação e missão do Sistema](#21-identificação-e-missão-do-sistema)	
     * 2.2 [Domínio do problema e contexto de sua aplicação](#22-domínio-do-problema-e-contexto-de-sua-aplicação)	
     * 2.3 [Descrição dos interessados do sistema](#23-descrição-dos-interessados-do-sistema)	
+    * 2.4 [Levantamento e Avaliação dos Requisitos](#24-levantamento-e-avaliação-dos-requisitos)	
 * 3. [Requisitos e restrições não funcionais](#3-requisitos-e-restrições-não-funcionais)
     * 3.1 [Requisitos e Restrições de Usabilidade (RUS)](#31-requisitos-e-restrições-de-usabilidade-rus)	
     * 3.2 [Requisitos e Restrições de Interface Homem-Computador (RHIC)](#32-requisitos-e-restrições-de-interface-homem-computador-rhic)	
@@ -37,20 +38,32 @@ DroidMetronome
 Este documento se refere à documentação realizada do processo de gerenciamento de requisitos do sistema “DroidMetronome”. Visando estar realizando a especificação e detalhamento dos requisitos coletados na atividade de elicitação do processo de gerência de requisitos.
 ### 1.1 Objetivos
 Este documento tem os seguintes objetivos:
+
 Definir os interessados no sistema e as suas necessidades que devem ser satisfeitas pelo sistema a ser desenvolvido;
+
 Derivar os casos de uso e requisitos do sistema de forma a orientar a equipe de que será responsável pelo seu desenvolvimento;
+
 Estabelecer um contrato para negociação e concordância entre todos os interessados;
+
 Reduzir retrabalho com projeto, codificação e teste através da especificação detalhada dos requisitos;
+
 Prover uma base para avaliação de prazos e custos de desenvolvimento;
+
 Facilitar a transferência dos produtos do desenvolvimento para novos usuários, novos clientes, novos ambientes operacionais e novas equipes de desenvolvimento e manutenção;
+
 Prover uma base para a evolução futura do sistema a partir de uma versão aprovada (linha de base) deste documento. 
 
 ### 1.2 Público Alvo
 O público-alvo deste documento são:
+
 Engenheiros responsáveis pela coordenação deste projeto, podendo estes serem engenheiros de requisitos, engenheiros de projeto, e demais engenheiros envolvidos;
+
 Desenvolvedores e programadores envolvidos no projeto;
+
 Usuários finais do projeto;
+
 Possíveis futuros novos envolvidos que necessitarão compreender o sistema e suas funcionalidades;
+
 Demais envolvidos no projeto;
 
 ### 1.3 Organização do documento
@@ -73,7 +86,6 @@ Figura rítmica: As figuras rítmicas, ou figuras musicais são símbolos usados
 
 Compasso: O compasso é uma forma de dividir quantitativamente em grupos os sons de uma composição musical, com base em pulsos e repousos. Alguns exemplos de compassos são o 4/4 (o mais utilizado), ¾, 12/8 e outros. 
 
-
 ## 2. Descrição do problema e do sistema
 -----------------------------------------
 ### 2.1 Identificação e missão do Sistema
@@ -85,7 +97,6 @@ Quando um musico está preocupado com a parte técnica da execução, muitas vez
 
 ###2.3 Descrição dos interessados do sistema
 
-
 | Interessado(s) 	| Descrição 	|
 |:----------------:	|---------	|
 |Gerente de requisitos 	|O gerente de requisitos deve desenvolver este EOR buscando uma melhor coerência e detalhamento deste para o compreendimento de todos os interessados e rastreamentos dos requisitos aqui levantados.|
@@ -94,6 +105,10 @@ Quando um musico está preocupado com a parte técnica da execução, muitas vez
 |Desenvolvedores       |Os desenvolvedores se utilizam do EOR para compreender, através do detalhamento dos requisitos, qual solução que deve ser tomada em forma de código para atender tais requisitos.|
 |Gestor da Qualidade   |Através deste EOR o gestor estará medindo a conformidade entre as necessidades do sistema e o processo adotada para o solucionamento das mesmas.|
 |Verificador e Validador|Tais interessados, podendo ser distintos um do outro, buscarão validar este EOR juntamente com a qualidade de processo e produto.|
+
+###2.4 Levantamento e Avaliação dos Requisitos
+
+O Product Owner foi o responsável pelo levantamento dos requisitos, tal levantamento foi feito e documentado na ata de reunião para aprovação do EOR, em que toda a equipe estava presente, garantindo que os requisitos estivessem de acordo com a necessidade do fornecedor destes. Como resultado deste levantamento, foi elaborado este documento e sua aprovação foi registrada no documento de Aprovação do EOR, onde se encontra os critérios de avaliação dos requisitos. O monitoramento dos requisitos serão registrados via Relatório de Monitoramento da Gerência de Projetos e este documento será revisado a cada sprint, podendo ser alterado caso haja justificativa no relatório. 
 
 ## 3. Requisitos e restrições não funcionais 
 --------------------------------------------
@@ -131,8 +146,10 @@ Quando um musico está preocupado com a parte técnica da execução, muitas vez
 | RUS1 	| O usuário pode definir a velocidade do metrônomo dentro de um intervalo de 1 a 300 bpms.                                             	| CSU4            	|
 | RUS2 	| O timer de funcionamento do metrônomo pode estar dentro de 1 a 15 minutos.                                                           	| CSU6            	|
 | RUS3 	| Os sons das batidas, vibrações e luzes LED podem ocorrer individuais ou simultaneamente.                                             	| CSU5, CSU10, CS11 	|
-| RUS4 	| O numerador do compasso não pode ser maior que 16 e o denominador do compasso só pode ser múltiplos de 2 e não pode ser maior que 32 	| CSU3            	|
+| RUS4 	| O numerador do compasso não pode ser maior que 16 e o denominador do compasso só pode ser um número exponencial de 2 (como 1, 2, 4, 8, 16...) e não pode ser maior que 32 	| CSU3            	|
 | RUS5 	| O sistema deve inicializar com valores padrões de compasso 4/4 e velocidade 120 bpms e um som padrão. 	| CSU1            	|
+| RUS6 	| O sistema deve inicializar com a Semimínima como figura rítmica padrão. 	| CSU1            	|
+| RUS7 	| A figura rítmica pode possuir os valores de  4 tempos (semibreve), 2 tempos (mínimia), 1 tempo (semínimia), 1/2 tempo (colcheia) ou 1/4 (semicolcheia). 	| CSU1            	|
 
 ### 3.2	Requisitos e Restrições de Interface Homem-Computador (RHIC)
 | Ref.  	|                          Descrição                       	| Caso de Uso |
@@ -170,7 +187,7 @@ Quando um musico está preocupado com a parte técnica da execução, muitas vez
 ### 3.8 Requisitos e Restrições de Segurança (RSEG)
 | Ref.  	|              Descrição                      	| Caso de Uso 	|
 |-------	|------------------------------------------	|-------------	|
-| RSEG1 	| Ao se conectar com as redes sociais e for ser feita alguma publicação, sempre pedir permissão. 	| CSU10|
+| RSEG1 	| Ao se conectar com as redes sociais e for ser feita alguma publicação, sempre pedir permissão. 	| CSU13|
 | RSEG2 	| Pedir permissão apenas para postar no mural.        | CSU13       	|
 | RSEG3 	| Não invadir dados de aplicações que estão integradas ao metrônomo.   | CSU13       	|
 | RSEG4 	| Não acessar as redes sociais sem a devida autorização.       | CSU13       	|
@@ -252,7 +269,7 @@ Cor verde: segunda iteração do PMBOK
 
 | Ref.     |                          Descrição                       	| Categoria | Prioridade |
 |-------|----------------------------------------------------------|---------------|---------------|
-| RFUN 4.1 | Possibilitar ao usuário modificar a velocidade com que as batidas ocorrem antes de iniciar as batidas. | Evidente |Alta  |
+| RFUN 4.1 | Possibilitar ao usuário modificar a velocidade com que as batidas ocorrem antes de estas serem iniciadas. | Evidente |Alta  |
 | RFUN 4.2 | O usuário pausa os batimentos para regular o intervalo das batidas | Oculta |Média  |
 
 **CSU5**- Definir som
@@ -376,12 +393,25 @@ Este espaço é reservado para o surgimento de futuros requisitos.
 ## 6. Referências cruzadas complementares 
 ---------------------------------------------
 
-![](https://github.com/gabrielaimeeg/DroidMetronome/blob/master/Projeto/anexos/DroidMetronome_Matriz%20de%20rastreabilidade.png)
+_**Rastreabilidade entre requisitos Funcionais e Requisitos Não-Funcionais**_
+
+![](https://github.com/gabrielaimeeg/DroidMetronome/blob/master/Projeto/anexos/DroidMetronome_Matriz%20de%20rastreabilidade%20Func%20X%20N%20Func.png)
+
+_**Rastreabilidade entre requisitos Funcionais e Requisitos Funcionais**_
+
+![](https://github.com/gabrielaimeeg/DroidMetronome/blob/master/Projeto/anexos/DroidMetronome_Matriz%20de%20rastreabilidade%20Func%20X%20Func.png)
+
+_**Rastreabilidade entre casos de uso e código-fonte**_
+
+A rastreabilidade bidirecional entre os casos de uso e o código-fonte estão descritos nos comentários Javadoc no código-fonte, disponível no repositório GitHub no seguinte [LINK](https://github.com/gabrielaimeeg/DroidMetronome/tree/master/DroidMetronome).
+Para acessar o conteúdo do código-fonte é necessário ter a IDE "AndroidStudio", definida no Plano de Gerência de Configuração disponível no seguinte [LINK](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Gerência%20de%20Configuração).
 
 ## 7. Aprovação Formal 
 ---------------------------------------------
 
 Por meio deste documento, confirmo que os requisitos aqui presentes abordam todas as áreas do sistema a ser desenvolvido e de requisitos futuros (sejam elas melhorias ou novas funcionalidades), de forma a desenvolver um software com qualidade e segurança. Confirmo também que este documento aborda todos os requisitos e funcionalidades de forma correta e clara ao que foi solicitado e ao que foi dito e pedido nas entrevistas, etnografias e questionários. Confirmo também que não há requisitos extras neste documento, todos os requisitos aqui citados foram requeridos e atendem à alguma funcionalidade necessária.
+
+![aprovação eor](https://raw.githubusercontent.com/gabrielaimeeg/DroidMetronome/master/Projeto/anexos/registros%20de%20aprova%C3%A7%C3%A3o/DroidMetronome_%20Aprova%C3%A7%C3%A3o%20do%20EOR%20%28Sprint%202%29.jpg)
 
 ## 8. Bibliografia
 ---------------------------------------------
