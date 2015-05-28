@@ -149,7 +149,7 @@ Classes:
 - Compasso: Uma thread que assume o papel de armazenamento dos atributos e execuções dos sons.
      som:
      frequenciaBPM:
-     quantidadeBatidas:
+     stopNow:
      figuraRitimica:
      tempoMinutos:
 
