@@ -131,8 +131,7 @@ Pacote - Control
 |-------|-----------|----------------------|
 |Executer| Responsavel para o preparamento e execução do compasso|compasso
 |Thread|Interface de thread|
-|FrontConversor|Responsavel pela conversão dos dados da interface frontEnd para BackEnd|som, frequenciaBPM,
-quantidadeBatidas, figuraRitimica, tempoMinutos
+|FrontConversor|Responsavel pela conversão dos dados da interface frontEnd para BackEnd|som, frequenciaBPM, quantidadeBatidas, figuraRitimica, tempoMinutos
 
 Pacote - Model
 
@@ -140,8 +139,6 @@ Pacote - Model
 |-------|-----------|----------------------|
 |Compasso|Thread que assume o papel de armazenamento dos atributos e execuções dos sons|som,frequenciaBPM,stopNow,iguraRitimica,tempoMinutos
 |AudioPlayer|Executor do som quando chamado pela classe compasso|somAlto, somBaixo, sound, batidasMaximo, batidasAtual, idSom
-
-Para cada classe significativa no pacote, inclua o respectivo nome, uma breve descrição e, opcionalmente, uma descrição de algumas de suas responsabilidades, operações e atributos mais importantes.
 
 ## 6. Visão de Processos
 
