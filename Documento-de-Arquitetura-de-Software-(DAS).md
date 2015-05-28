@@ -70,7 +70,7 @@ Existem algumas restrições de requisito e de sistema principais que têm uma r
 |RIEX1|O software do sistema deve ser integrado com as redes sociais e publicar (com a devida autorização do usuário) nelas a utilização do sistema pelo usuário.|
 |RDES1|O sistema não pode travar/encerrar o processo com frequência.|
 |RSEG1|Ao se conectar com as redes sociais e for ser feita alguma publicação, sempre pedir permissão.|
-|RSEG2|edir permissão apenas para postar no mural.|
+|RSEG2|Pedir permissão apenas para postar no mural de sua conta social.|
 |RSEG3|Não invadir dados de aplicações que estão integradas ao metrônomo.|
 |RSEG4|Não acessar as redes sociais sem a devida autorização.|
 |RSEG5|Não compartilhar dados com as redes integradas.|
@@ -118,48 +118,28 @@ A visão geral do DroidMetronome é composta por 3 pacotes:
 ![Diagrama_de_Classes_DroidMetronome](https://raw.githubusercontent.com/gabrielaimeeg/DroidMetronome/master/Projeto/anexos/DroidMetronome_Diagrama%20de%20classes.png)
 
 Pacote - View
-Classes:
-- MainActivity: Esta classe será a interface para o usuário, nela é onde realiza a entrada de dados. Onde possui como atributos principais:
-     executer : E o objeto que prepara e executa o compasso.
-     inExecution: E um boolean que faz a verificação da execução.
-     npBPM:
-     npQntBatidas:
 
-- ActionBarActivity: E a classe de interface da plataforma android.
-
-- ConfiguracoesActivity:
-     field: 
+|Classe | Descrição | Atributos Principais |
+|-------|-----------|----------------------|
+|MainActivity|Interface onde o usuário realiza a entrada de dados|executer, inExecution, npBPM, npQntBatidas
+|ActionBarActivity|Interface da plataforma android|
+|ConfiguracoesActivity||field
 
 Pacote - Control
-Classes:
-- Executer: Responsavel para o preparamento e execução do compasso. Onde possui como atributo principal:
-    compasso: Chama a classe Compasso para dentro da classe Executer para realizar as funções de definição e reprodução dos sons.
 
-- Thread: Uma interface de thread.
-
-- FrontConversor: Responsavel pela conversão dos dados da interface frontEnd para BackEnd.
-     som:
-     frequenciaBPM:
-     quantidadeBatidas:
-     figuraRitimica:
-     tempoMinutos:
+|Classe | Descrição | Atributos Principais |
+|-------|-----------|----------------------|
+|Executer| Responsavel para o preparamento e execução do compasso|compasso
+|Thread|Interface de thread|
+|FrontConversor|Responsavel pela conversão dos dados da interface frontEnd para BackEnd|som, frequenciaBPM,
+quantidadeBatidas, figuraRitimica, tempoMinutos
 
 Pacote - Model
-Classes:
-- Compasso: Uma thread que assume o papel de armazenamento dos atributos e execuções dos sons.
-     som:
-     frequenciaBPM:
-     stopNow:
-     figuraRitimica:
-     tempoMinutos:
 
-- AudioPlayer: Executor do som quando chamado pela classe compasso.
-     somAlto:
-     somBaixo:
-     sound:
-     batidasMaximo:
-     batidasAtual:
-     idSom:
+|Classe | Descrição | Atributos Principais |
+|-------|-----------|----------------------|
+|Compasso|Thread que assume o papel de armazenamento dos atributos e execuções dos sons|som,frequenciaBPM,stopNow,iguraRitimica,tempoMinutos
+|AudioPlayer|Executor do som quando chamado pela classe compasso|somAlto,somBaixo,sound,batidasMaximo, batidasAtual,idSom
 
 Para cada classe significativa no pacote, inclua o respectivo nome, uma breve descrição e, opcionalmente, uma descrição de algumas de suas responsabilidades, operações e atributos mais importantes.
 
