@@ -78,19 +78,23 @@ Existem algumas restrições de requisito e de sistema principais que têm uma r
 ## 4. Visão de Casos de Uso
 ![Diagrama_de_Caso_de_Uso](https://raw.githubusercontent.com/gabrielaimeeg/DroidMetronome/master/Projeto/anexos/DroidMetronome_Diagrama%20de%20caso%20de%20uso.png)
 
+Cor amarela: função primária do sistema de inicialização
+Cor cinza: primeira iteração do SCRUM
+Cor azul: segunda iteração do SCRUM
+Cor vermelha: primeira iteração do PMBOK
+Cor verde: segunda iteração do PMBOK
+
 ### 4.1 Realizações de Casos de Uso
 
-- Definir compasso: Este caso ocorre quando o usuário define a divisão quantitativa de pulsos e repousos em uma composição musical.
-- Definir velocidade do compasso do metrônomo: Este caso ocorre quando o usuário modifica a velocidade dos batimentos do metrônomo, sendo estes medidos em BPM (batidas por minuto).
-- Definir som do compasso: Este caso ocorre quando o usuário seleciona alguns sons pré-definidos.
-- Colocar timer de funcionamento do metrônomo: Este caso ocorre quando o usuário defini um tempo de duração das batidas.
-- Escolher figura rítmica: Este caso ocorre quando a figura rítmica sendo uma parte fundamental para o funcionamento de um metrônomo, assim defini a duração do compasso.
-- Visualizar informações sobre o aplicativo: Este caso ocorre quando o usuário deseja visualizar algumas informações a respeito do sistema “DroidMetronome”.
-- Definir modo vibratório: Este caso ocorre quando o usuário deseja que o metrônomo vibre de forma a acompanhar os batimentos.
-- Definir modo LED: Este caso ocorre quando o usuário acende ou desliga a luz LED do aparelho de forma a acompanhar os batimentos.
-- Definir modo Auto-Lock: Este caso ocorre quando o usuário bloqueia o aplicativo para que a tela não seja bloqueada durante a execução do compasso.
-- Integrar com redes sociais: Este caso ocorre quando o usuário divulga que está usando o sistema “DroidMetronome” para as redes sociais como Twitter, Facebook, Whattsapp entre outros.
-- Reproduzir compasso: Este caso ocorre quando o usuário inicia as batidas do metrônomo com as configurações selecionadas por ele.
+CSU1: Neste caso de uso, o usuário inicializa o sistema DroidMetronome.
+CSU2: Neste caso de uso, inicia-se as batidas do metrônomo com as configurações selecionadas pelo usuário.
+CSU3: Neste caso de uso, o usuário define a divisão quantitativa de pulsos e repousos em uma composição musical.
+CSU4: Este caso de uso ocorre quando o usuário precisa modificar a velocidade dos batimentos do metrônomo, sendo estes medidos em BPM (batidas por minuto).
+CSU5: Neste caso de uso, o usuário terá a possibilidade de selecionar alguns sons pré-definidos. Estes sons estarão já no “.apk”, de forma que o usuário possa selecionar o que mais lhe agradar. 
+CSU6: Neste caso de uso, o usuário terá a possibilidade de definir um tempo para a duração das batidas.
+CSU7: Neste caso de uso, o usuário poderá definir uma figura rítmica, sendo esta uma parte fundamental para o funcionamento de um metrônomo, sendo este o responsável por definir a duração do compasso.
+CSU8: Neste caso de uso, o usuário poderá abrir as configurações mais avançadas do sistema. Estas configurações são visualizar informações, definir os modos vibratórios, LED, auto-lock e integrar com as redes sociais.
+CSU9: Neste caso de uso, o usuário poderá obter algumas informações a respeito do sistema “DroidMetronome”. 
 
 ## 5. Visão Lógica
 
