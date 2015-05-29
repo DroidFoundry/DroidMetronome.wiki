@@ -1,0 +1,36 @@
+<!--Documento de casos de testes versão em Markdown-->
+Documento de Procedimentos (Casos de uso)
+===================
+
+Índice Analítico
+----------------
+
+* 1. [Identificação do Documento](#1-identificação-do-documento)
+* 2. [Procedimentos](#2-procedimentos)
+
+Documento de procedimentos
+--------------------------------------
+
+## 1. Identificação do Documento
+
+
+| Artefato Avaliado   | Nome do Responsável   |
+|---------------------|-------------------------|
+| Casos de uso        |         Hiago Koziel                |
+
+## 2. Procedimentos
+
+* [ ] O diagrama de casos de uso estão de acordo com os definidos no EOR; 
+* [ ] A nomenclatura utilizada no diagrama está de acordo com o UML;
+* [ ] Os atores presentes no diagrama estão realizando as funções especificadas apenas para ele;
+* [ ] Cada caso de uso é arquiteturalmente significativo;
+* [ ] Cada caso de uso é um condutor para atenuar um ou mais riscos importantes, incluindo qualquer requisito desafiador não-funcional;
+* [ ] Não há nenhum caso de uso cujas preocupações arquiteturais já estejam abordadas por outro caso de uso;
+* [ ] Os aspectos arquiteturalmente significativos do caso de uso são claros e não se perdem em detalhes;
+* [ ] O caso de uso é claro e provavelmente não é alterado de maneira que afete a arquitetura ou há um plano no local para como atingir tal clareza e estabilidade
+nenhum caso de uso arquiteturalmente significativo foi perdido (pode requer alguma análise dos casos de uso não selecionados para esta visualização).
+* [ ] Cada caso de uso é arquiteturalmente significativo e é um condutor para atenuar um ou mais riscos importantes, incluindo qualquer requisito desafiador não-funcional.
+* [ ] Não há nenhum caso de uso cujas preocupações arquiteturais já estejam abordadas por outro caso de uso;
+* [ ] Os aspectos arquiteturalmente significativos do caso de uso são claros e não se perdem em detalhes;
+* [ ] Os casos de uso são claros e provavelmente são alterados de maneira que afete a arquitetura;
+* [ ] Nenhum caso de uso arquiteturalmente significativo foi perdido na implementação;
