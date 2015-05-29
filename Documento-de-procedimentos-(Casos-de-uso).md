@@ -16,8 +16,7 @@ Documento de procedimentos
 
 | Artefato Avaliado   | Nome do Responsável   |
 |---------------------|-------------------------|
-| Casos de uso        |                         |
-| Casos de uso        |                         |
+| Casos de uso        |         Hiago Koziel                |
 
 ## 2. Procedimentos
 
