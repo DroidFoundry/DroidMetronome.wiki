@@ -8,7 +8,7 @@
     * [Plano de Projeto (Scrum)](Plano de Projeto (Scrum))
  * **Procedimentos**
     * [Relatório de Monitoramento](Relatório de Monitoramento)
-    * [Relatório de Monitoramento](Relatório de Monitoramento) 2
+    * [Relatório de Monitoramento 2](Relatório de Monitoramento 2)
 
 ### Gerência de Configuração
  * **Planejamento**
