@@ -24,7 +24,6 @@ Relatório de Resultados (EOR)
 
 | Procedimentos | Resultado | Comentário |
 |-------------|-----------|------------|
-
 Definição clara de todos os requisitos | Aprovado | --
 Requisitos não são ambíguos | Aprovado | --
 Requisitos são relevantes e completos | Aprovado | --
