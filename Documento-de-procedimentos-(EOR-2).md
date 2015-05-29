@@ -34,3 +34,10 @@ Documento de procedimentos
 * [ ] Documento legível e organizado;
 * [ ] O entendimento dos requisitos foi obtido junto ao fornecedor de requisitos
 * [ ] Os requisitos foram avaliados/aprovados com base em critérios objetivos e um comprometimento da equipe técnica com estes requisitos é obtido;
+* [ ] Metas e objetivos do software permanecem consistentes com metas e objetivos do sistema;
+* [ ] O fluxo e a estrutura de informação são adequadamente definidas para o domínio da informação;
+* [ ] O modelo de casos de uso estão claros;
+* [ ] As funções importantes permanecem dentro do escopo e cada uma foi adequadamente descrita;
+* [ ] O comportamento do software é consistente com a informação que ele deve processar e as funções que deve executar;
+* [ ] As restrições de projeto são realísticas;
+* [ ] Não existem inconsistências, omissões ou redundâncias;
