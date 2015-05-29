@@ -27,9 +27,9 @@ Documento de procedimentos
 * [ ] Cada caso de uso é um condutor para atenuar um ou mais riscos importantes, incluindo qualquer requisito desafiador não-funcional;
 * [ ] Não há nenhum caso de uso cujas preocupações arquiteturais já estejam abordadas por outro caso de uso;
 * [ ] Os aspectos arquiteturalmente significativos do caso de uso são claros e não se perdem em detalhes;
-* [ ] O caso de uso é claro e provavelmente não é alterado de maneira que afete a arquitetura ou há um plano no local para como atingir tal clareza e estabilidade
-nenhum caso de uso arquiteturalmente significativo foi perdido (pode requer alguma análise dos casos de uso não selecionados para esta visualização).
-* [ ] Cada caso de uso é arquiteturalmente significativo e é um condutor para atenuar um ou mais riscos importantes, incluindo qualquer requisito desafiador não-funcional.
+* [ ] Os casos de uso são claros e provavelmente não serão alterados de maneira que afete a arquitetura;
+* [ ] Nenhum caso de uso arquiteturalmente significativo foi perdido na implementação;
+* [ ] Cada caso de uso é arquiteturalmente significativo e é um condutor para atenuar um ou mais riscos importantes, incluindo qualquer requisito desafiador não-funcional;
 * [ ] Não há nenhum caso de uso cujas preocupações arquiteturais já estejam abordadas por outro caso de uso;
 * [ ] Os aspectos arquiteturalmente significativos do caso de uso são claros e não se perdem em detalhes;
 * [ ] Os casos de uso são claros e provavelmente são alterados de maneira que afete a arquitetura;
