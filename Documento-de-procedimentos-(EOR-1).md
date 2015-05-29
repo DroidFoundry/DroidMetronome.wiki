@@ -20,7 +20,12 @@ Documento de procedimentos
 
 ## 2. Procedimentos
 
-* [ ] Os casos de uso implementados na sprint estão de acordo com os definidos no EOR
+* [ ] O entendimento dos requisitos foi obtido juntamente com os fornecedores de requisitos;
+* [ ] Os requisitos são avaliados com base em critérios objetivos;
+* [ ] Estabelecimento de documentação formal do comprometimento da equipe técnica;
+* [ ] Estabelecimento de rastreabilidade bidirecional entre requisito e produto de trabalho;
+* [ ] Ge
+* [ ] Os casos de uso implementados na sprint estão de acordo com os definidos no EOR;
 * [ ] Os casos de uso definidos no EOR não estão ambíguos;
 * [ ] Os casos de uso definidos no EOR não estão contraditórios;
 * [ ] Não há nomeação distinta de termos com significados semelhantes;
