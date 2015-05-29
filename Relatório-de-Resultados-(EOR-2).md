@@ -30,7 +30,7 @@ Requisitos são relevantes e completos | Aprovado | --
 Requisitos são consistentes e não contraditórios entre si | Aprovado | --
 Os requisitos são implementáveis, testáveis e rastreáveis | Aprovado | --
 Identificação única para cada requisito definido | Aprovado | --
-Análise de clareza nas definições presentes no EOR | Reprovado | Rejeição: Subseção 3
+Análise de clareza nas definições presentes no EOR | Reprovado | Rejeição: Seção 3
 Verificação da rastreabilidade bidirecional entre requisitos e produtos de trabalho | Aprovado | --
 Verificação da formatação do documento de acordo com o template | Aprovado | --
 Verificação de referenciação de documentos | Reprovado | Rejeição: Subseção 2.3
@@ -48,5 +48,6 @@ Não existem inconsistências, omissões ou redundâncias | Aprovado | --
 
 ## 3. Comentários adicionais
 
-* subseção 3: Requisitos e restrições não funcionais: Não há uma definição clara da abreviação "CSUx", sendo x a numeração de 1 a 13 definido nesta subseção.
-* criar tabela de rastreamento de requisitos funcinais vs requisitos funcionais
+* Seção 3: Requisitos e restrições não funcionais: Não há uma definição clara da abreviação "CSUx", sendo x a numeração de 1 a 13 definido nesta subseção.
+* Subseção 2.3: referencia o Plano de Projeto, porém não há links para o plano.
+* Criar tabela de rastreamento de requisitos funcinais vs requisitos funcionais.
