@@ -24,18 +24,29 @@ Relatório de Resultados (EOR)
 
 | Procedimentos | Resultado | Comentário |
 |-------------|-----------|------------|
-| Definição clara de todos os requisitos | Aprovado | sem comentário
-| Identificação única para cada requisito no EOR | Aprovado | sem comentário
-| Análise de clareza nas definições presentes no EOR | Reprovado | Rejeição: subseção 3 |
-| Identificação de ambiguidade entre requisitos definidos no EOR | aprovado | -- | sem comentário 
-| Identificação de contradição entre requisitos no EOR | Aprovado | sem comentário
-| Identificação de nomeações distintas de definições semelhantes | Reprovado | Rejeição: Subseção 4.2
-| Verificação da rastreabilidade bidirecional entre requisitos e produtos de trabalho | -- | --
-| Verificação da formatação do documentos | Aprovado | sem comentário
-| Verificação de referenciação de documentos | Aprovado | sem comentário
-| Definição da rastreabilidade entre os requisitos funcionais X requisitos funcionais | -- | --
-| Definição da rastreabilidade entre os requisitos funcionais X requisitos não-funcionais | Aprovado | sem comentário
-| Verificar a legibilidade e organização do documento, baseado na sua estruturação | Reprovado | Rejeição : subseções 1.1, 1.2 |
+
+Definição clara de todos os requisitos | Aprovado | --
+Requisitos não são ambíguos; 
+Requisitos são relevantes e completos; 
+Requisitos são consistentes e não contraditórios entre si; 
+Os requisitos são implementáveis, testáveis e rastreáveis;
+Identificação única para cada requisito definido;
+Análise de clareza nas definições presentes no EOR;
+Verificação da rastreabilidade bidirecional entre requisitos e produtos de trabalho; 
+Verificação da formatação do documento de acordo com o template;
+Verificação de referenciação de documentos; 
+A rastreabilidade entre os requisitos funcionais X requisitos funcionais estão definidos; 
+Documento legível e organizado;
+O entendimento dos requisitos foi obtido junto ao fornecedor de requisitos
+Os requisitos foram avaliados/aprovados com base em critérios objetivos e um comprometimento da equipe técnica com estes requisitos é obtido;
+Metas e objetivos do software permanecem consistentes com metas e objetivos do sistema;
+O fluxo e a estrutura de informação são adequadamente definidas para o domínio da informação;
+O modelo de casos de uso estão claros;
+As funções importantes permanecem dentro do escopo e cada uma foi adequadamente descrita;
+O comportamento do software é consistente com a informação que ele deve processar e as funções que deve executar;
+As restrições de projeto são realísticas;
+Não existem inconsistências, omissões ou redundâncias;
+
 
 ## 3. Comentários adicionais
 
