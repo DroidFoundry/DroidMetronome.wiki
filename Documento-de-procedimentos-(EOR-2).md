@@ -21,13 +21,16 @@ Documento de procedimentos
 ## 2. Procedimentos
 
 * [ ] Definição clara de todos os requisitos;
-* [ ] Identificação única para cada requisito definido no EOR;
+* [ ] Requisitos não são ambíguos; 
+* [ ] Requisitos são relevantes e completos; 
+* [ ] Requisitos são consistentes e não contraditórios entre si; 
+* [ ] Os requisitos são implementáveis, testáveis e rastreáveis;
+* [ ] Identificação única para cada requisito definido;
 * [ ] Análise de clareza nas definições presentes no EOR;
-* [ ] Identificação de ambiguidade entre requisitos definidos no EOR;
-* [ ] Identificação de contradição entre requisitos no EOR;
-* [ ] Identificação de nomeações distintas de definições semelhantes;
 * [ ] Verificação da rastreabilidade bidirecional entre requisitos e produtos de trabalho; 
-* [ ] Verificação da formatação do documentos;
+* [ ] Verificação da formatação do documento de acordo com o template;
 * [ ] Verificação de referenciação de documentos; 
 * [ ] A rastreabilidade entre os requisitos funcionais X requisitos funcionais estão definidos; 
-* [ ] Verificar a legibilidade e organização do documento, baseado na sua estruturação;
+* [ ] Documento legível e organizado;
+* [ ] O entendimento dos requisitos foi obtido junto ao fornecedor de requisitos
+* [ ] Os requisitos foram avaliados/aprovados com base em critérios objetivos e um comprometimento da equipe técnica com estes requisitos é obtido;
