@@ -46,7 +46,7 @@ Os critérios de aceitação serão baseados no MPS-BR
 
 6. Referencias
 --------------
-[Plano de projeto] (https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Projeto%20(Scrum))
+[Plano de Projeto] (https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Projeto%20(Scrum))
 
 [Plano de Gerência de Configuração](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Ger%C3%AAncia%20de%20Configura%C3%A7%C3%A3o)
 
