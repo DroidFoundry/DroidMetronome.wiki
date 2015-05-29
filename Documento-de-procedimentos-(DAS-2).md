@@ -11,7 +11,7 @@ Documento de Procedimentos (DAS)
 
 | Artefato Avaliado |Descrição do artefato| Nome do Responsável |
 |-------------------|---------------------|---------------------|
-| Documento de Arquitetura  | Registrar, controlar e planejar a arquitetura do projeto. | Gabriela Aimée Guimarães |
+| Documento de Arquitetura  | Registrar, controlar e planejar a arquitetura do projeto. | Julianny Alves da Silva |
 
 ## 2. Procedimentos
 - [ ] Listados os requisitos não funcionais encontrados no sistema, com o nome do requisito e descrição das suas características
