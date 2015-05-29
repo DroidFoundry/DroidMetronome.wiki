@@ -53,5 +53,3 @@ Plano de Gerência de configuração: https://github.com/gabrielaimeeg/DroidMetr
 Plano de Verificação e Validação: https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Verifica%C3%A7%C3%A3o%20e%20Valida%C3%A7%C3%A3o
 
 Plano de Manutenção: https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Manuten%C3%A7%C3%A3o
-
-Documento de Arquitetura de Software: https://github.com/gabrielaimeeg/DroidMetronome/wiki/Documento%20de%20Arquitetura%20de%20Software%20(DAS)
