@@ -15,15 +15,30 @@ Nota: NC = não conformidade
 
 |Id da NC |Item |Descrição |Prazo para correção |Responsável pela correção |Status |
 |---------|------------------|-------------------------|----------------------|--------------------|-------|
-|[NC001]  |[Plano de projeto]|[Escopo não foi definido]|[1 dia até dd/mm/aaaa]|[Gerente de Projeto]|[Corrigido]|
-|[NC002]  |[EOR]|[RNFs não foram definidos]|[2 dia até dd/mm/aaaa]|[Gerente de Requisitos]|[Não corrigido]|
+|NC001  | GPR1 | Há ausência do conteúdo no subtópico 5.5 | --- | Gerente de Projeto | --- |
+|NC002  | GPR4 | Ausencia total | --- | Gerente de projeto | --- |
+|NC003  | GPR5 | Informações sobre orçamento ausente | --- | Gerente de projeto | --- |
+|NC004  | GPR6 | falta de especificidade | --- | Gerente de projeto | --- |
+|NC005  | GPR13 | dados referentes ao cronograma estão ausentes neste documento | --- | Gerente de projeto | --- |
+|NC006  | GPR14 | Ausencia de dados | --- | Gerente de projeto | --- |
+
 2. Relatório de não conformidades
 ---------------------------------
-[Nesta seção, caso seja necessário, os membros da equipe podem colocar alguma observação sobre uma não conformidade]
 
 ### 2.1 NC001
-		[...]
+   Na subseção " 5.5 Orçamento, Esforço e Custos" há ausencia total de conteúdo, portanto o escopo do prduto está definido, porém o escopo do projeto não está totalmente definido.
 
 ### 2.2 NC002
-	[Equipe está com falta de conhecimento neste tipo de software, dificultando a especificação dos RNF]
-	
+   Ausencia total de informação. Irregularidade: [subseção 5.5](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Projeto%20%28Scrum%29#55-or%C3%A7amento-esfor%C3%A7o-e-custos)
+
+### 2.3 NC003  
+   Ausencia de informação sobre orçamento. Irregularidade: [subseção 5.5](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Projeto%20%28Scrum%29#55-or%C3%A7amento-esfor%C3%A7o-e-custos).
+
+### 2.4 NC004
+   Prioridade de tratamento realizada de forma geral, sendo necessário a adição de informação sobre análise aoo tratamento de erros específicos para cada risco. Irregularidade: [Tabela de Exposição](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Projeto%20%28Scrum%29#tabela-de-exposi%C3%A7%C3%A3o).
+
+### 2.5 NC005
+   Ausencia de dados referente ao orçamento, consequentemente há ausencia de monitoramento. Irregularidade: [subseção 5.5](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Projeto%20%28Scrum%29#55-or%C3%A7amento-esfor%C3%A7o-e-custos)
+
+### 5.6 NC006
+   Não foi definido o orçamento, esforço e nem os custos referentes ao projeto, portanto não há monitoramento dos recursos materiais e humanos, bem como possui ausencia de dados relevantes citados nesse tópico anteriormente. Irregularidade: [subseção 5.5](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Projeto%20%28Scrum%29#55-or%C3%A7amento-esfor%C3%A7o-e-custos).
