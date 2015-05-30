@@ -4,6 +4,10 @@ DroidMetronome
 Relatório de Avaliação 1 - Plano de Projeto
 ---------------------------------------------------------
 
+| Avaliador |
+|-----------|
+| Renan Ofugi Mikami |
+
 |Item    |Descrição                                            |Atendimento            |Comentários         |
 |------------|-----------------------------------------------------|-----------------------|--------------------|
 | GPR1 | O escopo do trabalho para o projeto é definido | Parcialmente Atendido | Ausencia de conteúdo na subseção 5.5 |
