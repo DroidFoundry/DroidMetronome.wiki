@@ -15,12 +15,12 @@ Nota: NC = não conformidade
 
 |Id da NC |Item |Descrição |Prazo para correção |Responsável pela correção |Status |
 |---------|------------------|-------------------------|----------------------|--------------------|-------|
-|NC001  | GPR1 | Há ausência do conteúdo no subtópico 5.5 | --- | Gerente de Projeto | --- |
-|NC002  | GPR4 | Ausencia total | --- | Gerente de projeto | --- |
-|NC003  | GPR5 | Informações sobre orçamento ausente | --- | Gerente de projeto | --- |
-|NC004  | GPR6 | falta de especificidade | --- | Gerente de projeto | --- |
-|NC005  | GPR13 | dados referentes ao cronograma estão ausentes neste documento | --- | Gerente de projeto | --- |
-|NC006  | GPR14 | Ausencia de dados | --- | Gerente de projeto | --- |
+|NC001  | GPR1 | Há ausência do conteúdo no subtópico 5.5 | 31/05/2015 | Gerente de Projeto | PERMANECE INCORRETO |
+|NC002  | GPR4 | Ausencia total | 31/05/2015 | Gerente de projeto | PERMANECE INCORRETO |
+|NC003  | GPR5 | Informações sobre orçamento ausente | 31/05/2015 | Gerente de projeto | PERMANECE INCORRETO |
+|NC004  | GPR6 | falta de especificidade | 31/05/2015 | Gerente de projeto | PERMANECE INCORRETO |
+|NC005  | GPR13 | dados referentes ao cronograma estão ausentes neste documento | 31/05/2015 | Gerente de projeto | PERMANECE INCORRETO |
+|NC006  | GPR14 | Ausencia de dados | 31/05/2015 | Gerente de projeto | PERMANECE INCORRETO |
 
 2. Relatório de não conformidades
 ---------------------------------
