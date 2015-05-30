@@ -24,4 +24,4 @@ Relatório de Avaliação 1 - Plano de Projeto
 | GPR16 | O envolvimento das partes interessadas no projeto é planejado, monitorado e mantido | Totalmente Atendido | -- |
 | GPR17 | Revisões são realizadas em marcos do projeto e conforme estabelecido no planejamento | Totalmente Atendido | -- |
 | GPR18 | Registros de problemas identificados e o resultado da análise de questões pertinentes, incluindo dependências críticas, são estabelecidos e tratados com as partes interessadas | Totalmente Atendido | Encontrado nos Relatórios de Monitoramento |
-| GPR19 | Ações para corrigir desvios em relação ao planejado e para prevenir a repetição dos problemas identificados são estabelecidas, implementadas e acompanhadas até a sua conclusão | Totalmente Atendido | Encontrado na Issue de Solicitação de Mudança do Plano |
+| GPR19 | Ações para corrigir desvios em relação ao planejado e para prevenir a repetição dos problemas identificados são estabelecidas, implementadas e acompanhadas até a sua conclusão | Totalmente atendido | --- |
