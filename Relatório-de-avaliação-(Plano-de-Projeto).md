@@ -19,7 +19,7 @@ Relatório de Avaliação 1 - Plano de Projeto
 | GPR11 | A viabilidade de atingir as metas do projeto é explicitamente avaliada considerando restrições e recursos disponíveis. Se necessário, ajustes são realizados  | Totalmente Atendido | -- |
 | GPR12 | O Plano do Projeto é revisado com todos os interessados e o compromisso com ele é obtido e mantido | Totalmente Atendido | -- |
 | GPR13 | O escopo, as tarefas, as estimativas, o orçamento e o cronograma do projeto são monitorados em relação ao planejado | Parcialmente Atendido | dados referentes ao cronograma estão ausentes neste documento |
-| GPR14 | Os recursos materiais e humanos bem como os dados relevantes do projeto são monitorados em relação ao planejado  | Parcialmente Atendido | O cronograma ausente é um dado relevante |
+| GPR14 | Os recursos materiais e humanos bem como os dados relevantes do projeto são monitorados em relação ao planejado  | Parcialmente Atendido | Ausencia de dados |
 | GPR15 | Os riscos são monitorados em relação ao planejado | Totalmente Atendido | -- |
 | GPR16 | O envolvimento das partes interessadas no projeto é planejado, monitorado e mantido | Totalmente Atendido | -- |
 | GPR17 | Revisões são realizadas em marcos do projeto e conforme estabelecido no planejamento | Totalmente Atendido | -- |
