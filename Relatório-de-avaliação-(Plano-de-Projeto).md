@@ -6,7 +6,7 @@ Relatório de Avaliação 1 - Plano de Projeto
 
 |Item    |Descrição                                            |Atendimento            |Comentários         |
 |------------|-----------------------------------------------------|-----------------------|--------------------|
-| GPR1 | O escopo do trabalho para o projeto é definido | Parcialmente atendido | Há ausência do conteúdo no subtópico 5.5 |
+| GPR1 | O escopo do trabalho para o projeto é definido | Totalmente atendido | -- |
 | GPR2 | As tarefas e os produtos de trabalho do projeto são dimensionados utilizando métodos apropriados | Totalmente atendido | -- |
 | GPR3 | O modelo e as fases do ciclo de vida do projeto são definidos  | Totalmente atendido | -- |
 | GPR4 | O esforço e o custo para a execução das tarefas e dos produtos de trabalho são estimados com base em dados históricos ou referências técnicas | Não atendido | Ausencia total |
