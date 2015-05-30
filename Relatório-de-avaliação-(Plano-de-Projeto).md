@@ -14,7 +14,7 @@ Relatório de Avaliação 1 - Plano de Projeto
 | GPR6 | Os riscos do projeto são identificados e o seu impacto, probabilidade de ocorrência e prioridade de tratamento são determinados e documentados | Parcialmente atendido | falta de especificidade |
 | GPR7 | Os recursos humanos para o projeto são planejados considerando o perfil e o conhecimento necessários para executá-lo | Totalmente atendidos | -- |
 | GPR8 |  Os recursos e o ambiente de trabalho necessários para executar o projeto são planejados | Totalemte atendidos | -- |
-| GPR9 | Os dados relevantes do projeto são identificados e planejados quanto à forma de coleta, armazenamento e distribuição. Um mecanismo é estabelecido para acessá-los, incluindo, se pertinente, questões de privacidade e segurança  | Totalmente aprovado | -- |
+| GPR9 | Os dados relevantes do projeto são identificados e planejados quanto à forma de coleta, armazenamento e distribuição. Um mecanismo é estabelecido para acessá-los, incluindo, se pertinente, questões de privacidade e segurança  | Totalmente atendido | -- |
 | GPR10 | Um plano geral para a execução do projeto é estabelecido com a integração de planos específicos  | --	 | -- |
 | GPR11 | A viabilidade de atingir as metas do projeto é explicitamente avaliada considerando restrições e recursos disponíveis. Se necessário, ajustes são realizados  | Atendida | -- |
 | GPR12 | O Plano do Projeto é revisado com todos os interessados e o compromisso com ele é obtido e mantido | totalmente atendido | -- |
