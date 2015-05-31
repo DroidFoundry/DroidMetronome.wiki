@@ -13,13 +13,13 @@ Documento de procedimentos
 
 ## 1. Identificação do Documento
 
-
 | Artefato Avaliado   | Nome do Responsável   |
 |---------------------|-------------------------|
 | Casos de uso        |         Hiago Koziel                |
 
 ## 2. Procedimentos
 
-* [ ] O diagrama de casos de uso estão de acordo com os definidos no EOR; 
-* [ ] A nomenclatura utilizada no diagrama está de acordo com o UML;
+* [ ] O diagrama de casos de uso está de acordo com os definidos no EOR; 
+* [ ] A nomenclatura utilizada no diagrama está de acordo com a notação UML;
 * [ ] Os atores presentes no diagrama estão realizando as funções especificadas apenas para ele;
+* [ ] O diagrama de casos de uso está coerente e coeso com os requisitos levantados;
