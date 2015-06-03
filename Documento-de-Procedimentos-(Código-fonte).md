@@ -22,8 +22,9 @@ Os casos de teste no DroidMetronome são possíveis entradas de usuário atravé
 **Casos de teste para andamento musical (função `Compasso.setFrequencia`)**
 
 * [ ] O sistema inicializa com o valor padrão de 120 BPMs;
-* [ ] O sistema inicializa com o valor padrão de 120 BPMs;
-* [ ] O sistema inicializa com o valor padrão de 120 BPMs;
+* [ ] O sistema executa as batidas sem oscilação dessas para uma determinada velocidade nas diferentes velocidas possíveis de BPMs;
+* [ ] O sistema executa as batidas sem oscilação dessas com todos os sons disponíveis;
+* [ ] É possível definir a velocidade do metrônomo dentro do intervalo de 1 a 300 bpms.;
 
 | Caso de teste | Descrição | Entrada | Saída Esperada |
 |---------------|-----------|---------|----------------|
@@ -35,15 +36,19 @@ Os casos de teste no DroidMetronome são possíveis entradas de usuário atravé
 
 **Casos de teste para "numerador" do compasso (função `Compasso.setQuantidadeBatidas`)**
 
+* [ ] O usuário só pode selecinar os valores do numerador válidos e pré-determinados pelo [EOR](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Documento%20de%20Especificação%20de%20Objetivos%20e%20Requisitos%20(EOR));
+
 | Caso de teste | Descrição | Entrada | Saída Esperada |
 |---------------|-----------|---------|----------------|
 |       CT1     | beat = 1  |    1    | Válido         |
 |       CT2     | 1 < beat < 16 |  2  | Válido         |
 |       CT3     | 1 < beat < 16 |  4  | Válido         |
-|       CT4     | 1 < beat < 16 |  15  | Válido         |
+|       CT4     | 1 < beat < 16 |  8  | Válido         |
 |       CT5     | beat = 16 |    16   | Válido         |
 
 **Casos de teste para "denominador" do compasso**
+
+* [ ] O usuário só pode selecinar os valores do denominador válidos e pré-determinados pelo [EOR](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Documento%20de%20Especificação%20de%20Objetivos%20e%20Requisitos%20(EOR));
 
 | Caso de teste | Descrição | Entrada | Saída Esperada |
 |---------------|-----------|---------|----------------|
