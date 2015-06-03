@@ -15,11 +15,15 @@ Documento de Procedimentos (Código fonte)
 
 ## 2. Procedimentos
 
-* OBS: Os casos de teste obrigatoriamente não possui valores inválidos, pelo fato de todos os valores aparecem ao usuário de forma que ele escolha uma das opções exibidas.
+* OBS: Os casos de teste obrigatoriamente não possuem valores inválidos, pelo fato de todos os valores aparecem ao usuário de forma que ele escolha uma das opções exibidas.
 
 Os casos de teste no DroidMetronome são possíveis entradas de usuário através da interface gráfica do aplicativo:
 
 **Casos de teste para andamento musical (função `Compasso.setFrequencia`)**
+
+* [ ] O sistema inicializa com o valor padrão de 120 BPMs;
+* [ ] O sistema inicializa com o valor padrão de 120 BPMs;
+* [ ] O sistema inicializa com o valor padrão de 120 BPMs;
 
 | Caso de teste | Descrição | Entrada | Saída Esperada |
 |---------------|-----------|---------|----------------|
@@ -36,8 +40,8 @@ Os casos de teste no DroidMetronome são possíveis entradas de usuário atravé
 |       CT1     | beat = 1  |    1    | Válido         |
 |       CT2     | 1 < beat < 16 |  2  | Válido         |
 |       CT3     | 1 < beat < 16 |  4  | Válido         |
-|       CT3     | 1 < beat < 16 |  15  | Válido         |
-|       CT4     | beat = 16 |    16   | Válido         |
+|       CT4     | 1 < beat < 16 |  15  | Válido         |
+|       CT5     | beat = 16 |    16   | Válido         |
 
 **Casos de teste para "denominador" do compasso**
 
