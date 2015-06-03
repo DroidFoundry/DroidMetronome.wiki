@@ -24,7 +24,7 @@ Os casos de teste no DroidMetronome são possíveis entradas de usuário atravé
 * [ ] O sistema inicializa com o valor padrão de 120 BPMs;
 * [ ] O sistema executa as batidas sem oscilação dessas para uma determinada velocidade nas diferentes velocidas possíveis de BPMs;
 * [ ] O sistema executa as batidas sem oscilação dessas com todos os sons disponíveis;
-* [ ] É possível definir a velocidade do metrônomo dentro do intervalo de 1 a 300 bpms.;
+* [ ] É possível definir a velocidade do metrônomo dentro do intervalo de 1 a 300 bpms;
 
 | Caso de teste | Descrição | Entrada | Saída Esperada |
 |---------------|-----------|---------|----------------|
