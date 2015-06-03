@@ -64,12 +64,12 @@ Os casos de teste no DroidMetronome são possíveis entradas de usuário atravé
 | Caso de teste | Descrição | Entrada | Saída Esperada |
 |---------------|-----------|---------|----------------|
 |       CT1     | BPM = 10 && beat = 1 && den = 2  |    10,1,2    | Válido         |
-|       CT2     | (10 < BPM < 300) && (1 < beat < 16) && (1 < den < 32) | 20,5,4  | Válido         |
-|       CT3     | (10 < BPM < 300) && (1 < beat < 16) && (1 < den < 32) | 150,8,6  | Válido         |
+|       CT2     | (10 < BPM < 300) && (1 < beat < 16) && (1 < den < 32) | 20,2,4  | Válido         |
+|       CT3     | (10 < BPM < 300) && (1 < beat < 16) && (1 < den < 32) | 150,4,6  | Válido         |
 |       CT4     | (10 < BPM < 300) && (1 < beat < 16) && (1 < den < 32) | 290,2,32  | Válido         |
-|       CT5     | (10 < BPM < 300) && (1 < beat < 16) && (1 < den < 32) | 11,3,32  | Válido         |
-|       CT6     | (10 < BPM < 300) && (1 < beat < 16) && (1 < den < 32) | 13,15,2  | Válido         |
-|       CT7     | (10 < BPM < 300) && (1 < beat < 16) && (1 < den < 32) | 12,15,32  | Válido         |
-|       CT8     | (10 < BPM < 300) && (1 < beat < 16) && (1 < den < 32) | 299,1,2  | Válido         |
-|       CT9     | (10 < BPM < 300) && (1 < beat < 16) && (1 < den < 32) | 290,15,2  | Válido         |
+|       CT5     | (10 < BPM < 300) && (1 < beat < 16) && (1 < den < 32) | 11,8,32  | Válido         |
+|       CT6     | (10 < BPM < 300) && (1 < beat < 16) && (1 < den < 32) | 13,16,2  | Válido         |
+|       CT7     | (10 < BPM < 300) && (1 < beat < 16) && (1 < den < 32) | 12,16,32  | Válido         |
+|       CT8     | (10 < BPM < 300) && (1 < beat < 16) && (1 < den < 32) | 299,2,2  | Válido         |
+|       CT9     | (10 < BPM < 300) && (1 < beat < 16) && (1 < den < 32) | 290,8,2  | Válido         |
 |       CT10    | BPM = 300 && beat = 16 && den = 32 |    300,16,32   | Válido         |
