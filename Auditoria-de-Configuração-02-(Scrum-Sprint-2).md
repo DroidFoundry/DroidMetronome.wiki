@@ -53,6 +53,7 @@ Abaixo segue a relação de todos os artefatos e os resultados da auditoria para
 |Relatório de Monitoramento|Presente|Arquivo ["Relatório-de-Monitoramento.md"](Relatório de Monitoramento)|---
 |Plano de Gerência de Configuração|Presente|Arquivo ["Plano-de-Gerência-de-Configuração.md"](Plano de Gerência de Configuração)|---
 |Auditoria de Configuração 01 (Scrum Sprint 1)|Presente|Arquivo ["Auditoria-de-Configuração-01-(Scrum-Sprint-1).md"](Auditoria de Configuração 01 (Scrum Sprint 1))|---
+|Auditoria de Configuração 02 (Scrum Sprint 2)|Presente|Arquivo ["Auditoria-de-Configuração-02-(Scrum-Sprint-2).md"](Auditoria de Configuração 02 (Scrum Sprint 2))|---
 |Documento de Especificação de Objetivos e Requisitos (EOR)|Presente|Arquivo ["Documento-de-Especificação-de-Objetivos-e-Requisitos-(EOR).md"](Documento de Especificação de Objetivos e Requisitos (EOR))|---
 |Documento de Arquitetura de Software (DAS)|Presente|Arquivo ["Documento-de-Procedimentos-(DAS).md"](Documento de Arquitetura de Software (DAS))|---
 |Plano de Verificação e Validação|Presente|Arquivo ["Plano-de-Verificação-e-Validação.md"](Plano de Verificação e Validação)|---
