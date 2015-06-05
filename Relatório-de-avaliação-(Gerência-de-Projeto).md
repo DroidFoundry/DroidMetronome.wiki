@@ -9,6 +9,7 @@ Relatório de Avaliação 1 - Gerência de Projetos
 | Renan Ofugi Mikami |
 
 Descrição | Atendimento | Comentários
+---------|--------------|-----------
 O escopo foi definido? | -- | --
 As tarefas e os produtos de trabalho do projeto foram dimensionados? | -- | --
 O modelo e as fases do ciclo de vida do projeto são definidos? | -- | --
