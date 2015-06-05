@@ -1,7 +1,7 @@
 DroidMetronome
 ===================
 
-Relatório de Avaliação 1 - Plano de Verificação & Validação
+Relatório de Avaliação 1 - Verificação & Validação
 ------------------------------------------------------------
 
 |Identificação   |Descrição                                       |Atendimento            |Comentários         |
