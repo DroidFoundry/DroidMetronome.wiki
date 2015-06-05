@@ -4,11 +4,17 @@ DroidMetronome
 Relatório de Avaliação 1 - Plano de Verificação & Validação
 ------------------------------------------------------------
 
-|Item    |Descrição                                       |Atendimento            |Comentários         |
+|Identificação   |Descrição                                       |Atendimento            |Comentários         |
 |-------|-------------------------------------------------|-----------------------|--------------------|
-| VER1 e VAL1 | Produtos de trabalho a serem verificados e validados são identificados | -- | -- |
-| VER2 e VAL2 | Uma estratégia de verificação e validação é desenvolvida e implementada, estabelecendo cronograma, revisores envolvidos, métodos para verificação e qualquer material a ser utilizado na verificação e na validação | -- | -- |
-| VER3 e VAL3 | Critérios e procedimentos para verificação e validação dos produtos de trabalho a serem verificados/validados são identificados e um ambiente para verificação e validação é estabelecido | -- | -- |
-| VER4 e VAL4 |  Atividades de verificação e validação, incluindo testes e revisões por pares, são executadas  | -- | -- |
-| VER5 e VAL5 | Defeitos são identificados e registrados  | -- | -- |
-| VER6 e VAL6 | Resultados de atividades de verificação e validação são analisados e disponibilizados para as partes interessadas  | -- | -- |
+| 1 | Produtos de trabalho a serem verificados e validados foram identificados? | Atendidos | -- |
+| 2 | Uma estratégia de verificação e validação foi desenvolvida e implementada, estabelecendo cronograma, revisores envolvidos, métodos para verificação e qualquer material a ser utilizado na verificação e na validação? | Atendido | -- |
+| 3 | Critérios e procedimentos para verificação e validação dos produtos de trabalho a serem verificados/validados foram identificados e um ambiente para verificação e validação foi estabelecido? | Atendido | -- |
+| 4 |  Atividades de verificação e validação, incluindo testes e revisões por pares, foram executadas?  | Atendido | -- |
+| 5 | Defeitos foram identificados e registrados?  | Atendido | -- |
+| 6 | Resultados de atividades de verificação e validação foram analisados e disponibilizados para as partes interessadas? | Atendido | -- |
+| 5 | EOR passou por V&V?  | Atendido | -- |
+| 5 | DAS passou por V&V?  | Atendido | -- |
+| 5 | Diagrama de Classes passou por V&V?  | Parcialmente Atendido | O Diagrama de Classes só passou por V&V no final do projeto. |
+| 5 | Diagrama de Componentes passou por V&V?  | Atendido | -- |
+| 5 | Casos de Uso passou por V&V?  | Atendido | -- |
+| 5 | Código Fonte passou por V&V?  | Atendido | -- |
