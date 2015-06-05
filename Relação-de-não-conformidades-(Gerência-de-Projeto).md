@@ -23,10 +23,10 @@ Nota: NC = não conformidade
 ---------------------------------
 
 ### 2.1 NC001
-   Na subseção " 5.5 Orçamento, Esforço e Custos" há ausencia total de conteúdo, portanto o escopo do produto está definido, porém o escopo do projeto não está totalmente definido.
+   Na subseção " 5.5 Orçamento, Esforço e Custos" há ausência total de conteúdo, portanto o escopo do produto está definido, porém o escopo do projeto não está totalmente definido.
 
 ### 2.2 NC002
    Ausencia total de informação. Irregularidade: [subseção 5.5](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Projeto%20%28Scrum%29#55-or%C3%A7amento-esfor%C3%A7o-e-custos)
 
 ### 2.3 NC003  
-   Ausencia de informação sobre orçamento. Irregularidade: [subseção 5.5](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Projeto%20%28Scrum%29#55-or%C3%A7amento-esfor%C3%A7o-e-custos).
+   Ausencia de informação sobre a forma de levantamento de esforço das atividades.
