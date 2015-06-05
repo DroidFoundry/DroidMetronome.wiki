@@ -69,7 +69,7 @@
     * [Relatório de Avaliação (Gerência de Projeto)](Relatório de avaliação (Gerência de Projeto))
     * [Relação de não conformidades (Gerência de Projeto)](Relação de não conformidades (Gerência de Projeto))
     * [Relatório de Avaliação (Gerência de Configuração)](Relatório de avaliação (Gerência de Configuração))
-    * [Relação de não conformidades (Plano de Gerência de Configuração)](Relação de não conformidades (Plano de Gerência de Configuração))
+    * [Relação de não conformidades (Gerência de Configuração)](Relação de não conformidades (Gerência de Configuração))
     * [Relatório de Avaliação (Plano de Verificação & Validação)](Relatório de avaliação (Plano de Verificação & Validação))
     * [Relação de não conformidades (Gerência de Configuração)](Relação de não conformidades (Gerência de Configuração))
     * [Relatório de Avaliação (Plano de Manutenção)](Relatório de avaliação (Plano de Manutenção))
