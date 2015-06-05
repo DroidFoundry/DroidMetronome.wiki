@@ -25,6 +25,7 @@ O Relatório de Monitoramento foi levantado regularmente? | -- | --
 Ações para corrigir desvios em relação ao planejado foram realizadas? | -- | --
 Um mecanismo foi estabelecido para acessar os artefatos, incluindo, se pertinente, questões de privacidade e segurança? | -- | --
 As estimativas de cada atividade foram preenchidas? | -- | --
+A metodologia definida é o Scrum? | -- | --
 Foi gerada a baseline do cronograma? | -- | --
 As mudanças que ocorreram no cronograma foram justificadas e foi obtido novamente o comprometimento com o envolvido na atividade alterada? | -- | --
 Foram gerados os produtos de trabalho previstos no processo para todas as atividades concluídas? | -- | --
