@@ -35,10 +35,17 @@ Relatório de Resultados (Diagrama de Classes)
 
 
 
-| . | AKI | - |
-| . | AKI | - |
-| . | AKI | - |
-| . | AKI | - |
+| Todas as classes necessárias ao atendimento dos requisitos estão presentes | Aprovado | - |
+| Não existem requisitos órfãos | Aprovado | - |
+| Há pertinência dos atributos e operações de cada classe | Aprovado | - |
+| A finalidade do diagrama é claramente especificada e facilmente compreendida | Aprovado| Nas descrições de cada classe há alguns campos como descrição e atributos principais que estão em brancos |
+| O layout gráfico é simples e transmite com clareza as informações pretendidas | Aprovado | - |
+| O diagrama contém informações suficientes para atingir seu objetivo, porém não mais do que isso | Aprovado | - |
+| O encapsulamento é usado com eficiência para encobrir detalhes e melhorar a clareza | Aprovado | - |
+| A abstração é usada com eficiência para encobrir detalhes e melhorar a clareza | Aprovado | - |
+| A colocação de elementos do modelo transmite os relacionamentos de modo eficaz; elementos similares ou bastante relacionados são agrupados | Aprovado | - |
+| Os relacionamentos entre os elementos do modelo são fáceis de entender | Reprovado | Alguns relacionamentos estão ilegíveis |
+| A identificação dos elementos do modelo colabora para o entendimento | Aprovado | - |
 
 ## 3. Comentários adicionais
 Sem comentários.
