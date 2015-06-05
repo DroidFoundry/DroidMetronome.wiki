@@ -29,4 +29,4 @@ Nota: NC = não conformidade
    Ausencia total de informação. Irregularidade: [subseção 5.5](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Projeto%20%28Scrum%29#55-or%C3%A7amento-esfor%C3%A7o-e-custos)
 
 ### 2.3 NC003  
-   Ausencia de informação sobre a forma de levantamento de esforço das atividades.
+   Ausência de informação sobre a forma de levantamento de esforço das atividades.
