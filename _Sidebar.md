@@ -67,7 +67,7 @@
     * [Plano de Garantia da Qualidade](Plano de Garantia da Qualidade)
  * **Procedimentos**
     * [Relatório de Avaliação (Gerência de Projeto)](Relatório de avaliação (Gerência de Projeto))
-    * [Relação de não conformidades (Plano de Projeto)](Relação de não conformidades (Plano de Projeto))
+    * [Relação de não conformidades (Gerência de Projeto)](Relação de não conformidades (Gerência de Projeto))
     * [Relatório de Avaliação (Plano de Gerência de Configuração)](Relatório de avaliação (Plano de Gerência de Configuração))
     * [Relação de não conformidades (Plano de Gerência de Configuração)](Relação de não conformidades (Plano de Gerência de Configuração))
     * [Relatório de Avaliação (Plano de Verificação & Validação)](Relatório de avaliação (Plano de Verificação & Validação))
