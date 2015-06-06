@@ -393,13 +393,9 @@ Este espaço é reservado para o surgimento de futuros requisitos.
 ## 6. Referências cruzadas complementares 
 ---------------------------------------------
 
-_**Rastreabilidade entre requisitos Funcionais e Requisitos Não-Funcionais**_
+_**Matriz de rastreabilidade**_
 
-![](https://github.com/gabrielaimeeg/DroidMetronome/blob/master/Projeto/anexos/DroidMetronome_Matriz%20de%20rastreabilidade%20Func%20X%20N%20Func.png)
-
-_**Rastreabilidade entre requisitos Funcionais e Requisitos Funcionais**_
-
-![](https://github.com/gabrielaimeeg/DroidMetronome/blob/master/Projeto/anexos/DroidMetronome_Matriz%20de%20rastreabilidade%20Func%20X%20Func.png)
+![](https://github.com/gabrielaimeeg/DroidMetronome/blob/master/Projeto/anexos/DroidMetronome_Matriz%20de%20rastreabilidade.png)
 
 _**Rastreabilidade entre casos de uso e código-fonte**_
 
