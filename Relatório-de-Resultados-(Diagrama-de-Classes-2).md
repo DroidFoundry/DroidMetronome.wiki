@@ -31,10 +31,6 @@ Relatório de Resultados (Diagrama de Classes)
 | As classes estão com alta coesão (cada classe possui responsabilidade única, possuindo uma única responsabilidade, executá-las de maneira satisfatória e não assumir responsabilidades que não são suas) e coerência | Aprovado | - |
 | As classes possuem um baixo acoplamento (o quanto uma classe depende de outra para funcionar) | Aprovado | Entretanto a classe compasso pode se tornar menos acoplada com o uso de interface ao invés de heranças |
 | A cardinalidade das classes estão corretas. | Aprovado | - |
-
-
-
-
 | Todas as classes necessárias ao atendimento dos requisitos estão presentes | Aprovado | - |
 | Não existem requisitos órfãos | Aprovado | - |
 | Há pertinência dos atributos e operações de cada classe | Aprovado | - |
