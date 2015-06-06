@@ -321,7 +321,7 @@ Cor verde: segunda iteração do PMBOK
 |-------|----------------------------------------------------------|---------------|---------------|
 | RFUN 8.1 | O usuário abre a aba das configurações do sistema para personalizar mais seu uso. | Evidente | Média|
 
-**CSU9**- Visualizar informações sobre o aplicativo
+**CSU9**- Visualizar informações
 
 	Ator(es): Usuário
 
