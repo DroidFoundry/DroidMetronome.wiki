@@ -210,15 +210,13 @@ O Product Owner foi o responsável pelo levantamento dos requisitos, tal levanta
 
 ![](https://github.com/gabrielaimeeg/DroidMetronome/blob/master/Projeto/anexos/DroidMetronome_Diagrama%20de%20caso%20de%20uso.png)
 
-Cor amarela: função primária do sistema de inicialização
-
-Cor cinza: primeira iteração do SCRUM 
-
-Cor azul: segunda iteração do SCRUM 
-
-Cor vermelha: primeira iteração do PMBOK 
-
-Cor verde: segunda iteração do PMBOK 
+| Cor | Descrição |
+|-----|-----------|
+|Amarela|função primária do sistema de inicialização
+|Cinza|primeira iteração do SCRUM
+|Azul|segunda iteração do SCRUM
+|Vermelha|primeira iteração do PMBOK
+|Verde|segunda iteração do PMBOK
 
 
 ### 4.2 Descrição de Casos de Uso
