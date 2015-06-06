@@ -30,7 +30,7 @@ Os critérios de aceitação serão baseados no MPS-BR
 
 |Código EAP | Entrega | Critérios de aceitação | Data prevista de verificação|
 |-----------|---------|------------------------|-----------------------------|
-|1.1|Plano de projeto|GPR1 até GPR12, gráfico de burndown|30/05/2015
+|1.1|Plano de projeto| [Relatório de avaliação (Gerência de Projeto)](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Relat%C3%B3rio%20de%20avalia%C3%A7%C3%A3o%20(Ger%C3%AAncia%20de%20Projeto))|30/05/2015
 |3.1|Plano de Gerência de Configuração| IEEE 828-2012, Auditoria da GCS |30/05/2015
 |7.1|Plano de Verificação Validação|VER1 até VER6 e VAL1 até VAL6|31/05/2015
 |8.1|Plano de Manutenção| IEEE 15504, IEEE 1028, e as métricas: "Quantidade de Manutenções Corretivas Aplicadas" e "Análise de Manutenibilidade Pós-Manutenção" |31/05/2015
