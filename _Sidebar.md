@@ -16,6 +16,7 @@
     * [Plano de Gerência de Configuração](Plano de Gerência de Configuração)
  * **Procedimentos**
     * [Auditoria de Configuração 01 (Scrum Sprint 1)](Auditoria de Configuração 01 (Scrum Sprint 1))
+    * [Auditoria de Configuração 02 (Scrum Sprint 2)](Auditoria de Configuração 02 (Scrum Sprint 2))
 
 ### Engenharia de Requisitos e Arquitetura
  * **Planejamento**
@@ -60,8 +61,6 @@
 ### Manutenção
  * **Planejamento**
     * [Plano de Manutenção](Plano de Manutenção)
- * **Procedimentos**
-    * []()
 
 ### Garantia da Qualidade
  * **Planejamento**
