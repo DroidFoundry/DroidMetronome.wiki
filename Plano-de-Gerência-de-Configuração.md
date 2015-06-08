@@ -7,7 +7,6 @@ DroidMetronome
 * 1. [Introdução e Finalidade](#1-introdução-e-finalidade)
     * 1.1 [Definições, Acrônimos e Abreviações](#11-definições-acrônimos-e-abreviações)
     * 1.2 [Referências](#12-referências)
-    * 1.3 [Visão Geral](#13-visão-geral)
 * 2. [Gerenciamento de Configuração de Software](#2-gerenciamento-de-configuração-de-software)
     * 2.1 [Organização, Responsabilidades e Interfaces](#21-organização-responsabilidades-e-interfaces)
     * 2.2 [Ferramentas, Ambiente e Infra-estrutura](#22-ferramentas-ambiente-e-infra-estrutura)
@@ -24,14 +23,11 @@ DroidMetronome
         * 3.3.2 [Relatórios e Auditorias](#332-relatórios-e-auditorias)
 * 4. [Marcos](#4-marcos)
 * 5. [Treinamento e Recursos](#5-treinamento-e-recursos)
-* 6. [Controle de Software de Subcontratados e Fornecedores](#6-controle-de-software-de-subcontratados-e-fornecedores)
 
 
 1. Introdução e Finalidade
 --------------------------
-O Plano de Gerenciamento de Configuração apresenta todas as tarefas do Gerenciamento de Configuração e mudanças que serão implementadas no decorrer do ciclo de vida do projeto DroidMetronome, produto do trabalho Integrador do 5° Período de Engenharia de Software - INF-UFG 2015/1 do grupo da empresa fictícia *DroidFoundry* (mais informações sobre os membros da equipe no [Plano de Projeto](../Plano de Projeto (Scrum)#88-equipe-responsabilidades-e-partes-interessadas)). 
-
-Sua função contempla a identificação e configuração do software produzido, garantindo assim a sua integridade durante o desenvolvimento e o controle de mudanças durante o desenvolvimento do projeto, mantendo o domínio das mudanças ocorridas durante o desenvolvimento. Nesse documento detalha-se toda a infra-estrutura utilizada nesse projeto.
+O Plano de Gerência de Configuração do **DroidMetronome** apresenta todas as tarefas do Gerenciamento de Configuração e mudanças no projeto, para garantir a sua integridade e o mantendo o domínio das mudanças ocorridas durante o desenvolvimento. Nesse documento detalha-se toda a infra-estrutura utilizada nesse projeto.
 
 ### 1.1 Definições, Acrônimos e Abreviações
 
@@ -47,23 +43,11 @@ Sua função contempla a identificação e configuração do software produzido,
 
 ### 1.2 Referências
 
-* [Template de Plano de Gerenciamento de Configuração](../TEMPLATE - Plano de Gerenciamento de Configuração), disponibilizado pelo professor da disciplina de Gerência de Configuração de Software para uso originalmente com o RUP;
+###### i. SANTOS, Gustavo Moraes dos et al. Template de Plano de Gerenciamento de Configuração. Disponível em: <http://github.com/gabrielaimeeg/DroidMetronome/wiki/TEMPLATE-Plano-de-Gerenciamento-de-Configuração>. Acesso em: 28 mar. 2015.
 
-* Especificação do Projeto Integrador do 5° Período de Engenharia de Software - INF-UFG 2015/1 disponibilizados pelos professores.
+###### ii. ZINADER, Juliana Pereira de Souza (Org.) et al. Especificação do Projeto Integrador do 5° Período de Engenharia de Software - INF-UFG 2015/1. Goiânia: 2015. 1.ed.
 
-### 1.3 Visão Geral
-
-A partir do tópico 2, teremos uma visão geral do passo a passo de como ocorrerá as etapas da confecção do produto.
-
-- Seção 2 - Serão definidos os papéis, as responsabilidades das atividades e as ferramentas dentro do plano;
-
-- Seção 3 - É exposto como serão identificados os Itens de Configuração, criadas e controladas as *baselines*, e a relação entre os Itens de Configuração e o repositório controlado com versões.
-
-- Seção 4 - É apresentado os marcos internos e de cliente relacionados ao esforço de CM do projeto ou produto. É detalhado sobre o período em que o referido plano deve sofrer alterações;
-
-- Seção 5 - Discorre sobre as ferramentas de software, a equipe e as capacitações necessárias para efetuar as ações necessárias de mudanças no produto necessárias;
-
-- Seção 6 - Apresenta a forma de auditoria de configuração sobre *software* de terceiros.
+###### iii. WERNER, Tom Preston. Semantic versioning 2.0.0. Disponível em: <http://semver.org>. Acesso em: 28 mar. 2015.
 
 
 2. Gerenciamento de Configuração de Software
@@ -89,6 +73,8 @@ As atividades da Gerência de Configuração estão definidas no MPS.BR nível F
 
 ### 2.2 Ferramentas, Ambiente e Infra-estrutura
 
+##### Ferramentas
+
 |Tipo                                 |Ferramenta                                         |Versão     |
 |-------------------------------------|---------------------------------------------------|-----------|
 |Sistema Operacional                  |[Linux Mint](http://www.linuxmint.com)             |17.1       |
@@ -101,6 +87,21 @@ As atividades da Gerência de Configuração estão definidas no MPS.BR nível F
 |Editor de Desenho Vetorial           |[Inkscape](https://inkscape.org)                   |0.48.4     |
 |Controle de mudanças                 |[GitHub Issues](http://github.com)                 |           |
 |Comunicação                          |[Hangouts](http://plus.google.com/hangouts)        |           ||
+
+##### Requisitos mínimos de Hardware do Ambiente de Desenvolvimento
+
+* Microprocessador dual-core 1.8GHz com suporte ao ***quemu*** (microprocessadores com ***VT-x*** / ***Intel HAXM*** ou ***AMD-V***)
+* Memória RAM 4GB
+* Espaço livre em disco 16GB
+* Conexão com a Internet.
+
+##### Requisitos mínimos de Hardware do Ambiente de Execução (*smartphone*)
+
+* Microprocessador dual-core 1GHz ARMv7 (com sistema Android 4.0 ou superior instalado)
+* Memória RAM 512MB
+* Espaço livre em memória interna 2MB
+    * **Obs.:** Para usar as funções de "ligar luz LED" e "ligar vibratório" no aplicativo, é necessário que o aparelho tenha um *flash LED* e um *vibrador* funcionais.
+
 
 3. O Programa de Gerenciamento de Configuração
 ----------------------------------------------
@@ -134,7 +135,7 @@ E serão construídas com as seguintes orientações:
 * Adição de novas funcionalidades sem quebrar compatibilidade com versões anteriores, avança o `<minor>`.
 * Correção de bugs e outras alterações, avança `<patch>`.
 
-Para mais informações, visite [http://semver.org/](http://semver.org/).
+Para mais informações, visite o site do ***semver*** na Internet [[iii]](#iii-semantic-versioning-v20-semver-disponivel-em-httpsemverorg-acesso-em-28-mar-2015).
 
 ##### Notas de release
 
@@ -153,7 +154,7 @@ A ordem das categorias de mudanças devem ser obedecidas conforme texto acima. C
 
 #### 3.1.3 Estrutura do Repositório de Versões
 
-O [GitHub](http://github.com) é uma plataforma de hospedagem de projetos de software que oferece, além de armazenamento de repositórios Git e SVN, uma área do repositório específica para documentação online (Portal Wiki) e outra para controlar tarefas e mudanças no projeto (issues). A fim de se ter melhor aproveitamento da plataforma e agilidade no ciclo de vida *Scrum* do **DroidMetronome**, todos os artefatos de software e o gerenciamento do projeto será feito no GitHub ou em ferramentas integradas ao GitHub. A decisão pela centralização do projeto nessa plataforma foi tomada pelo fato de que muitos projetos de software vistos e realizados pelos integrantes da equipe anteriormente tinham parte dos artefatos em uma plataforma, outra em outra plataforma, e os artefatos armazenados na plataforma menos usada dificilmente eram lidos ou revisados.
+O [GitHub](http://github.com) é uma plataforma de hospedagem de projetos de software que oferece, além de armazenamento de repositórios ***GIT*** e/ou ***SVN***, uma área do repositório específica para documentação online (Portal Wiki) e outra para controlar tarefas e mudanças no projeto (issues). A fim de se ter melhor aproveitamento da plataforma e agilidade no ciclo de vida *Scrum* do **DroidMetronome**, todos os artefatos de software e o gerenciamento do projeto será feito no GitHub e/ou em ferramentas integradas ao GitHub.
 
 ##### Repositório principal
 
@@ -172,7 +173,8 @@ O [repositório do **DroidMetronome**](https://github.com/gabrielaimeeg/DroidMet
 |./anexos/ciclo de vida | • Arquivos de imagem do Ciclo de Vida do projeto ***DroidMetronome***
 |./anexos/registros de aprovação | • Arquivos de imagem com assinaturas à mão de integrantes da equipe ***DroidMetronome*** | 
 |./extras | *Itens diversos relacionados ao projeto que não se encaixa em nenhuma das categorias montadas no repositório: Fotos, Vídeos, Apresentações, etc.*: </br> • Protótipo de Interface Gráfica (GUI) do aplicativo ***DroidMetronome***
-|./extras/ícone | • Arquivos de imagem do ícone do projeto e aplicativo ***DroidMetronome*** | 
+|./extras/ícone | • Arquivos de imagem do ícone do projeto e aplicativo ***DroidMetronome*** |
+|./extras/apresentações de slides | • Apresentações de slides feitas para os professores |
 
 
 ##### Repositório de documentação (Wiki)
@@ -228,15 +230,11 @@ Quando alguém cria uma nova *issue* (reporta um *bug*, solicita uma nova funcio
 
 #### 3.2.2 Comitê de Controle de Mudança (CCB)
 
-O Comitê de Controle de Mudança (CCB) será responsável por avaliar o impacto, benefícios, riscos associados, além de aprovar e priorizar as mudanças submetidas para a reunião do CCB. É formada pelo Gerente de Configuração, o Mantenedor de Software e o Gerente de Projeto e que será responsável pela gestão de mudanças do projeto, para ter uma organização sobre as solicitações de mudanças no ***DroidMetronome***.
+O Comitê de Controle de Mudança (CCB) será responsável por avaliar o impacto, benefícios, riscos associados, além de aprovar e priorizar as mudanças submetidas para a reunião do CCB. É formada pelo Gerente de Configuração, o Mantenedor de Software e o Gerente de Projeto e juntos farão a gestão de mudanças do projeto, para ter uma organização sobre as solicitações de mudanças no ***DroidMetronome***.
 
-A gerente de projeto ficará responsável por redigir as Análises de Viabilidade e Riscos e o Planejamento de mudanças (caso sejam aprovadas), coordenar as reuniões, receber, organizar e comunicar informações referentes a mudanças e gerar a pauta, com antecedência de pelo menos um dia, e a ata com as decisões tomadas, disponibilizando-os em repositório único para manter um histórico de fácil acesso e consulta (item [3.1.3](#313-estrutura-do-repositório-de-versões)).
+A gerente de projeto ficará responsável por redigir as Análises de Viabilidade e Riscos e o Planejamento de mudanças (caso sejam aprovadas), coordenar as reuniões, receber, organizar e comunicar informações referentes a mudanças e gerar a pauta, com antecedência de pelo menos um dia, e a ata com as decisões tomadas, disponibilizando-os em repositório único para manter um histórico de fácil acesso e consulta (seção [3.1.3](#313-estrutura-do-repositório-de-versões)).
 
 Um *Template* para *issue* de **Solicitação de Mudança (SM)** está disponível no [Wiki do GitHub](https://github.com/gabrielaimeeg/DroidMetronome/wiki) para padronizar as informações necessárias para uma solicitação de mudança.
-
-O CCB deverá discutir sobre a elaboração de um cronograma de mudanças, onde serão colocadas as janelas de manutenção e os dias em que mudanças não são executadas.
-
-O CCB deverá se reunir regularmente para avaliar as SM's, podendo ser semanalmente, ou 2x por semana.
 
 A solicitação de mudança (SM) deve ser deve ser registrada nas ***Issues*** do GitHub, assim como as Análises de Viabilidade e Riscos e o Planejamento de mudanças, disponível no [repositório do projeto](https://github.com/gabrielaimeeg/DroidMetronome/issues). Algumas informações são necessárias para a devida criação do solicitação.
 
@@ -246,18 +244,18 @@ A solicitação de mudança (SM) deve ser deve ser registrada nas ***Issues*** d
 
 O [repositório do projeto](https://github.com/gabrielaimeeg/DroidMetronome) deverá ser "clonado" por todos os integrantes da equipe de preferência em um diretório monitorado por um algum aplicativo de sincronização para nuvem (como [***Dropbox***](https://www.dropbox.com), [***MEGA***](https://mega.co.nz)) e caso algum imprevisto aconteça em algum computador de um integrante da equipe ou com o repositório, o conteúdo poderá ser recuperado pelo serviço de armazenamento em nuvem no qual estava o diretório do repositório Git.
 
-O processo de liberação do projeto diz respeito ao conteúdo do **release**, a quem ele se destina e se há quaisquer problemas conhecidos e instruções de instalação. Mais informações no item [3.1.2](#312-baselines-do-projeto).
+O processo de liberação do projeto diz respeito ao conteúdo do **release**, a quem ele se destina e se há quaisquer problemas conhecidos e instruções de instalação. Mais informações no seção [3.1.2](#312-baselines-do-projeto).
 
 #### 3.3.2 Relatórios e Auditorias
 
-As auditorias, que tem como entrada-chave a saída das atividades de Verificação e Validação de software, serão realizadas sempre antes da liberação da baseline para o cliente, sendo responsável por verificar se o que está sendo liberado para o cliente está completo, no que tange as cláusulas contratuais, e correta, atendendo ao requisitos estabelecidos.
+As auditorias, que tem como entrada-chave a saída das atividades de Verificação e Validação de software, serão realizadas **sempre antes** da liberação da baseline para o cliente, sendo responsável por verificar se o que está sendo liberado para o cliente está completo, no que tange as cláusulas contratuais, e correta, atendendo ao requisitos estabelecidos.
 
-A auditoria será responsável por verificar se os componentes estão presentes nas versões especificadas e confirmar a presença de todos os artefatos necessários. Caso, durante a auditoria, alguma falha seja encontrada devem ser executados os seguintes passos:
+A auditoria será responsável por verificar se os componentes estão presentes nas versões especificadas e confirmar a presença de todos os artefatos necessários. Caso, durante a auditoria, alguma falha seja encontrada (Item de Configuração não encontrado), devem ser executados os seguintes passos:
 
 * Identificação do problema, apresentando a discrepância nos artefatos envolvidos.
 * Identificar ação corretiva junto aos membros do CCB.
 * Se for detectado a ausência de algum artefato, deve ser comunicado ao responsável do artefato para incluí-lo no gerenciamento de configuração.
-* Se um requisito não for atendido plenamente, deve ser postergado para uma baseline futura ou negociar para cancelá-lo.
+* Se um artefato não foi feito, ou não está completo, deve ser postergado para uma baseline futura ou negociar para cancelá-lo.
 * Se uma *issue* (SM) estiver em aberto, deverá ser analisado qual o melhor encaminhamento, se deverá ser fechada, cancelada ou adiada.
 
 Um *template* para documento de **Auditoria de Configuração (ACS)** está disponível no [Wiki do GitHub](https://github.com/gabrielaimeeg/DroidMetronome/wiki) para padronizar as informações necessárias para uma auditoria de configuração bem sucedida.
@@ -268,9 +266,9 @@ Os principais marcos do projeto são os de último dia de *sprint*, em que há a
 
 O Plano de Gerência de Configuração é alterado nos seguintes casos:
 * O repositório de versões não está atendendo as necessidades dos integrantes da equipe;
-* O Plano não foi aprovado pela ***V&V*** e precisa ser refatoração.
+* O Plano não foi aprovado pela ***V&V*** e precisa ser refatorado.
 
-Quando for necessária a refatoração deste Plano, deve ser criada uma nova *issue* de solicitação de mudança no Plano de GCS.
+Quando for necessária a refatoração deste Plano, deve ser criada uma nova *issue* de **solicitação de mudança** no Plano de GCS.
 
 5. Treinamento e Recursos
 -------------------------
@@ -278,8 +276,3 @@ Quando for necessária a refatoração deste Plano, deve ser criada uma nova *is
 * No site do GitHub há um tutorial iterativo para aprender a usar o [Git](http://git-scm.com) em 15 minutos, criado pelo ***Code School***: [https://try.github.io](https://try.github.io/)
 * A documentação online do [Git](http://git-scm.com) tem diversos conteúdos a respeito de controle de versão e gerência de configuração de forma completa, mas didática: [http://git-scm.com/doc](http://git-scm.com/doc)
 * Nos [guias online do GitHub](https://guides.github.com/) tem um guia rápido para aprendizagem da linguagem de marcação *Markdown*: [https://guides.github.com/features/mastering-markdown/](https://guides.github.com/features/mastering-markdown/)
-
-
-6. Controle de Software de Subcontratados e Fornecedores
---------------------------------------------------------
-Excepcionalmente no projeto de desenvolvimento do **DroidMetronome** não haverá Aquisição de software de terceiros, como especificado no [item 8.5 do Plano de Projeto](../Plano de Projeto (Scrum)#85-cronograma-custos-marcos-e-entregáveis).
