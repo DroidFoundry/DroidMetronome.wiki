@@ -33,7 +33,7 @@ DroidMetronome
 * 7. [Aprovação Formal](#7-aprovação-formal)	
 * 8. [Bibliografia](#8-bibliografia)		
 
-## 1. Introdução
+1. Introdução
 --------------
 Este documento se refere à documentação realizada do processo de gerenciamento de requisitos do sistema “DroidMetronome”. Visando estar realizando a especificação e detalhamento dos requisitos coletados na atividade de elicitação do processo de gerência de requisitos.
 ### 1.1 Objetivos
@@ -86,7 +86,7 @@ Figura rítmica: As figuras rítmicas, ou figuras musicais são símbolos usados
 
 Compasso: O compasso é uma forma de dividir quantitativamente em grupos os sons de uma composição musical, com base em pulsos e repousos. Alguns exemplos de compassos são o 4/4 (o mais utilizado), ¾, 12/8 e outros. 
 
-## 2. Descrição do problema e do sistema
+2. Descrição do problema e do sistema
 -----------------------------------------
 ### 2.1 Identificação e missão do Sistema
 Consiste em um sistema mobile para a plataforma especifica Android, ou seja, um aplicativo que funciona como um relógio que irá produzir pulsos de durações regulares e exatas, conforme parâmetros de velocidade dinâmica estabelecida pelos usuários. Sendo estes usuários cantores, compositores, maestros, arranjadores e instrumentistas para determinar a velocidade de uma música ou parte dela, a ser seguida por todos que devem executá-la. 
@@ -95,7 +95,7 @@ Consiste em um sistema mobile para a plataforma especifica Android, ou seja, um 
 Quando um musico está preocupado com a parte técnica da execução, muitas vezes não consegue manter as constâncias das pulsações, ou seja, os tempos que interpreta não são isócronos. O uso deste sistema chamado DroidMetronome auxilia os estudantes e profissionais a vencer tais dificuldades, mantendo o compasso correto. Isso também ajuda o musico a manter concentração independente das distrações externas. Para baixistas e bateristas em particular é importante manter a pulsação correta para mantê-los na linha com o restante do arranjo. O DroidMetronome é extremamente importante para gravações de músicas, samplers, shows com playback ou grooves eletrônicos. 
 
 
-###2.3 Descrição dos interessados do sistema
+### 2.3 Descrição dos interessados do sistema
 
 | Interessado(s) 	| Descrição 	|
 |:----------------:	|---------	|
@@ -106,11 +106,11 @@ Quando um musico está preocupado com a parte técnica da execução, muitas vez
 |Gestor da Qualidade   |Através deste EOR o gestor estará medindo a conformidade entre as necessidades do sistema e o processo adotada para o solucionamento das mesmas.|
 |Verificador e Validador|Tais interessados, podendo ser distintos um do outro, buscarão validar este EOR juntamente com a qualidade de processo e produto.|
 
-###2.4 Levantamento e Avaliação dos Requisitos
+### 2.4 Levantamento e Avaliação dos Requisitos
 
-O Product Owner foi o responsável pelo levantamento dos requisitos, tal levantamento foi feito e documentado na ata de reunião para aprovação do EOR, em que toda a equipe estava presente, garantindo que os requisitos estivessem de acordo com a necessidade do fornecedor destes. Como resultado deste levantamento, foi elaborado este documento e sua aprovação foi registrada no documento de Aprovação do EOR, onde se encontra os critérios de avaliação dos requisitos. O monitoramento dos requisitos serão registrados via Relatório de Monitoramento da Gerência de Projetos e este documento será revisado a cada sprint, podendo ser alterado caso haja justificativa no relatório. 
+O Product Owner foi o responsável pelo levantamento dos requisitos, e o gerente de requisitos responsavel por especificar e alterar este documento. Tal levantamento foi feito e documentado na ata de reunião para aprovação do EOR, em que toda a equipe estava presente, garantindo que os requisitos estivessem de acordo com a necessidade do fornecedor destes. Como resultado deste levantamento e definição de requisitos, ao final deste documento na seção 7 consta a aprovação formal para os requisitos presentes neste documento, e os critérios para análise dos requisitos. O monitoramento dos requisitos serão registrados via Relatório de Monitoramento da Gerência de Projetos e este documento será revisado a cada sprint, podendo ser alterado caso haja justificativa no relatório. 
 
-## 3. Requisitos e restrições não funcionais 
+3. Requisitos e restrições não funcionais 
 --------------------------------------------
 
 **CSU1**- Executar metrônomo
@@ -139,7 +139,7 @@ O Product Owner foi o responsável pelo levantamento dos requisitos, tal levanta
 
 **CSU13**- Integrar com Redes Sociais
 
---------------------------------------------
+
 ### 3.1 Requisitos e Restrições de Usabilidade (RUS)
 | Ref. 	|              Descrição                                               	| Caso de Uso     	|
 |------	|-------------------------------------------------------------------	|-----------------	|
@@ -156,7 +156,7 @@ O Product Owner foi o responsável pelo levantamento dos requisitos, tal levanta
 |-------	|----------------------------------------------------------	|---------------|
 | RIHC1 	| Não é aceito nenhuma entrada que contenha caracteres especiais, não possui suporte para entradas via teclado. As entradas que precisam ser fornecidas serão inseridas através de parâmetros pré-definidos. 	| Todos. 	|
 | RIHC2 	| Deve estar visível na tela principal do sistema a velocidade do compasso e qual compasso está sendo utilizado.                                                                                            	| CSU1, CSU3,CSU4                           	|
-| RIHC3 	| Deve ser utilizado “Google Material Design” para a interface.                                                                                                                                             	| Usado em toda a interface.                	|
+| RIHC3 	| Deve ser utilizado “Google Material Design” para a interface.                                                                                                                                             	| Todos                	|
 
 ### 3.3 Requisitos e Restrições de Interface Externa (RIEX)
 | Ref.  	|                          Descrição                       	| Caso de Uso |
@@ -182,7 +182,7 @@ O Product Owner foi o responsável pelo levantamento dos requisitos, tal levanta
 ### 3.7 Requisitos e restrições de disponibilidade (RDIS).
 | Ref.  	|                          Descrição                       	| Caso de Uso |
 |-------	|----------------------------------------------------------	|---------------|
-| RDIS1 	| O aplicativo deve inicializar por completo em até 3 segundos.  | Inicialização|
+| RDIS1 	| O aplicativo deve inicializar por completo em até 3 segundos.  | CS1 |
 
 ### 3.8 Requisitos e Restrições de Segurança (RSEG)
 | Ref.  	|              Descrição                      	| Caso de Uso 	|
@@ -201,9 +201,9 @@ O Product Owner foi o responsável pelo levantamento dos requisitos, tal levanta
 ### 3.10 Requisitos e Restrições de Documentação (RDOC)
 | Ref.  	|                          Descrição                       	| Caso de Uso |
 |-------	|----------------------------------------------------------	|---------------|
-| RDOC1 	|Devem ser lançadas as notas de release a cada nova baseline. | Não se aplica|
+| RDOC1 	| Devem ser lançadas as notas de release a cada nova baseline. | Não se aplica|
 
-## 4. Casos de Uso e Requisitos Funcionais
+4. Casos de Uso e Requisitos Funcionais
 ---------------------------------
 
 ### 4.1 Diagramas de Caso de Uso e Lista de casos de uso
@@ -299,7 +299,7 @@ O Product Owner foi o responsável pelo levantamento dos requisitos, tal levanta
 
 	Ator(es): Usuário
 
-	Descrição: A figura rítmica é uma parte fundamental para o funcionamento de um metrônomo, sendo este o responsável por definir a duração do compasso.
+	Descrição: A figura rítmica é uma parte fundamental para o funcionamento de um metrônomo, sendo este uma subdivisão do compasso.
 
 	Requisitos Funcionais:
 
@@ -323,7 +323,7 @@ O Product Owner foi o responsável pelo levantamento dos requisitos, tal levanta
 
 	Ator(es): Usuário
 
-	Descrição: Dentro das configurações será disponibilizado para o usuário algumas informações a respeito do sistema “DroidMetronome”. 
+	Descrição: Dentro das configurações será disponibilizado para o usuário algumas informações a respeito do sistema “DroidMetronome”, sendo estas descricao do app, numero da versao, autores do app e homepage do app.
 
 	Requisitos Funcionais:
 
@@ -379,7 +379,7 @@ O Product Owner foi o responsável pelo levantamento dos requisitos, tal levanta
 |-------|----------------------------------------------------------|---------------|---------------|
 | RFUN 13.1 | O usuário pode compartilhar nas redes sociais que está utilizando o sistema “DroidMetronome”. | Evidente | Média|
 
-## 5. Requisitos Futuros (RFUT)
+5. Requisitos Futuros (RFUT)
 ---------------------------------
 
 Este espaço é reservado para o surgimento de futuros requisitos.
@@ -388,7 +388,7 @@ Este espaço é reservado para o surgimento de futuros requisitos.
 |-------|------------|---------------|
 |  | |   |
 
-## 6. Referências cruzadas complementares 
+6. Referências cruzadas complementares 
 ---------------------------------------------
 
 _**Matriz de rastreabilidade**_
@@ -400,17 +400,15 @@ _**Rastreabilidade entre casos de uso e código-fonte**_
 A rastreabilidade bidirecional entre os casos de uso e o código-fonte estão descritos nos comentários Javadoc no código-fonte, disponível no repositório GitHub no seguinte [LINK](https://github.com/gabrielaimeeg/DroidMetronome/tree/master/DroidMetronome).
 Para acessar o conteúdo do código-fonte é necessário ter a IDE "AndroidStudio", definida no Plano de Gerência de Configuração disponível no seguinte [LINK](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Gerência%20de%20Configuração).
 
-## 7. Aprovação Formal 
+7. Aprovação Formal 
 ---------------------------------------------
 
 Por meio deste documento, confirmo que os requisitos aqui presentes abordam todas as áreas do sistema a ser desenvolvido e de requisitos futuros (sejam elas melhorias ou novas funcionalidades), de forma a desenvolver um software com qualidade e segurança. Confirmo também que este documento aborda todos os requisitos e funcionalidades de forma correta e clara ao que foi solicitado e ao que foi dito e pedido nas entrevistas, etnografias e questionários. Confirmo também que não há requisitos extras neste documento, todos os requisitos aqui citados foram requeridos e atendem à alguma funcionalidade necessária.
 
-![aprovação eor](https://raw.githubusercontent.com/gabrielaimeeg/DroidMetronome/master/Projeto/anexos/registros%20de%20aprova%C3%A7%C3%A3o/DroidMetronome_%20Aprova%C3%A7%C3%A3o%20do%20EOR%20%28Sprint%202%29.jpg)
+![aprovação eor](https://github.com/gabrielaimeeg/DroidMetronome/blob/master/Projeto/anexos/registros de aprovação/DroidMetronome_Aprovação do EOR.jpg)
 
-## 8. Bibliografia
+8. Bibliografia
 ---------------------------------------------
 
 [1] Ronaldo Lopes de Oliveira, EOR – Modelo de Documento de Especificação de Objetivos e Requisitos de Software, Versão 2.0, abril de 2014.
 Meta-Modelo usado como guia para definição do formato e conteúdo deste documento.
-
----------------------------------------------
