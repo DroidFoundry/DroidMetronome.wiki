@@ -51,15 +51,24 @@ Deverá ser possível definir tipos diferentes de compassos, definir velocidade 
 
 ### 1.4 Referências
 Templates dos documentos utilizados e gerados:
-* [Template - Plano de manutenção](https://github.com/gabrielaimeeg/DroidMetronomeANTIGO/wiki/TEMPLATE---Plano-de-Manutenção)
-* [Template - Documento de solicitação de mudança](https://github.com/gabrielaimeeg/DroidMetronomeANTIGO/wiki/TEMPLATE---Documento-de-solicitação-de-mudança)
-* [Template - Documento de controle e correção](https://github.com/gabrielaimeeg/DroidMetronomeANTIGO/wiki/TEMPLATE---Documento-de-Controle-e-Correção)
-* [Template - Documento de análise de viabilidade e riscos](https://github.com/gabrielaimeeg/DroidMetronomeANTIGO/wiki/TEMPLATE:-Documento-de-an%C3%A1lise-de-viabilidade-e-riscos)
-* [Template - Notas de release](https://github.com/gabrielaimeeg/DroidMetronomeANTIGO/wiki/TEMPLATE:-Notas-de-release)
-* [Template - Documento de migração](https://github.com/gabrielaimeeg/DroidMetronomeANTIGO/wiki/TEMPLATE:-Documento-de-Migra%C3%A7%C3%A3o)
+* [Template - Plano de manutenção](https://github.com/gabrielaimeeg/DroidMetronome/wiki/TEMPLATE%20Plano%20de%20Manuten%C3%A7%C3%A3o)
+* [Template - Documento de solicitação de mudança](https://github.com/gabrielaimeeg/DroidMetronome/wiki/TEMPLATE%20Documento%20de%20Solicita%C3%A7%C3%A3o%20de%20Mudan%C3%A7a)
+* [Template - Documento de controle e correção](https://github.com/gabrielaimeeg/DroidMetronome/wiki/TEMPLATE%20Documento%20de%20Controle%20e%20Corre%C3%A7%C3%A3o)
+* [Template - Documento de análise de viabilidade e riscos](https://github.com/gabrielaimeeg/DroidMetronome/wiki/TEMPLATE%20Documento%20de%20An%C3%A1lise%20de%20Viabilidade%20e%20Riscos)
+* [Template - Notas de release](https://github.com/gabrielaimeeg/DroidMetronome/wiki/TEMPLATE%20Notas%20de%20Release)
+* [Template - Documento de migração](https://github.com/gabrielaimeeg/DroidMetronome/wiki/TEMPLATE%20Documento%20de%20Migra%C3%A7%C3%A3o )
 
 ### 1.5 Visão Geral da Manutenção
-A manutenção inicia com o preenchimento do Documento de Solicitação de Mudanças. A viabilidade da mudança pedida será avaliada e seus riscos levantados, todos registrados no Documento de Análise de Viabilidade e Riscos; caso esta seja reprovada, uma nota é gerada avisando os interessados de que não será possível a realização do pedido. Em caso de aprovação, inicia-se a etapa do planejamento, em que os efeitos colaterais da mudança são avaliados e sua realização é elaborada. Após a etapa de planejamento, a mudança é implementada no produto. Deverão ser feitos testes unitários, de integração e de sistema no software após a implementação das mudanças e seus resultados documentados nos documentos de Verificação e Validação. Ao final, as notas de release deverão ser feitas e entregues ao usuário.
+A manutenção inicia com o preenchimento do Documento de Solicitação de Mudanças.
+
+A viabilidade da mudança pedida será avaliada e seus riscos levantados, todos registrados no Documento de Análise 
+de Viabilidade e Riscos em que ,caso esta seja reprovada, uma nota é gerada avisando os interessados de que não será possível a realização do pedido. Em caso de aprovação, inicia-se a etapa do planejamento, em que os efeitos colaterais da mudança são avaliados e sua realização é elaborada.
+
+Após a etapa de planejamento, a mudança é implementada no produto. 
+
+Deverão ser feitos testes unitários, de integração e de sistema no software após a implementação das mudanças e seus resultados documentados nos documentos de Verificação e Validação. 
+
+Ao final, as notas de release deverão ser feitas e entregues ao usuário.
 
 ## 2. Equipe e Papéis
 Gerente de Manutenção (GMN) : 
@@ -90,26 +99,42 @@ Papéis:
 
 
 ## 3. Estimativas e Análise de Recursos
-Para a implementação do processo de manutenção ,serão necessárias o uso de ferramentas para auxiliar os envolvidos no desenvolvimento da atividade ,tais como: Ferramentas de comunicação (Skype ,raidcall ,hangout) ,IDE's de desenvolvimento (NetBeans) e ferramentas para gerenciamento dos itens gerados (GitHub).
+Para a implementação do processo de manutenção ,serão necessárias o uso de ferramentas para auxiliar os envolvidos no desenvolvimento da atividade ,tais como: 
+
+| Nome da ferramenta | Utilidade |
+|--------------------|-----------|
+| Skype             | Comunicação|
+| Raidcall          | Comunicação|
+| Hangout           | Comunicação|
+| Android Studio    | Desenvolvimento|
+| Github            | Gerenciamento |
+
 Além do comprometimento e interesse de toda a equipe envolvida.
 
 ## 4. Componentes do Processo
-![Ciclo de Vida de Manutenção](https://raw.githubusercontent.com/gabrielaimeeg/DroidMetronomeANTIGO/master/diagramas/Ciclo%20de%20Vida%20de%20Manuten%C3%A7%C3%A3o.png)
 * Identificar e analisar todos os problemas e as manutenções necessárias ao sistema
 * Executar modificação planejada no sistema
 * Realizar testes com o objetivo de revisar e aprovar a manutenção.
 
 ## 5. Cronograma, Datas e Prazos
-As atividades de manutenção terão início assim que as primeiras funcionalidades forem entregues, ou seja, primeira versão do produto concluída. Alterações em funcionalidade já feitas devem ser acionadas pelo Documento de Solicitação de Mudança, iniciando a manutenção; seu término só poderá ser medido após a análise do pedido e a estimativa de duração for determinada. As primeiras funcionalidades serão entregues no dia 18/05, final da primeira sprint e, consequentemente, o início da manutenção.
+As atividades de manutenção terão início assim que as primeiras funcionalidades forem entregues, ou seja, primeira versão do produto concluída.
+
+Alterações em funcionalidade já feitas devem ser acionadas pelo Documento de Solicitação de Mudança, iniciando a manutenção; seu término só poderá ser medido após a análise do pedido e a estimativa de duração for determinada. 
+
+As primeiras funcionalidades serão entregues no dia 18/05, final da primeira sprint e, consequentemente, o início da manutenção.
 
 ## 6. Descrição das Atividades
 
 ### 6.1. Criar Plano de Manutenção
-O objetivo desta atividade é gerar uma estrutura que servirá de guia para o desenvolvimento da manutenção, o Plano de Manutenção. O Plano de Manutenção consiste em um documento que deverá especificar todas as etapas que deverão ser feitas durante o projeto, este artefatos será gerado pelo Gerente de Manutenção e será apresentado a todos os envolvidos, conforme o especificado no [Plano de Gerencia de Configuração](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Ger%C3%AAncia%20de%20Configura%C3%A7%C3%A3o).
+O objetivo desta atividade é gerar uma estrutura que servirá de guia para o desenvolvimento da manutenção, o Plano de Manutenção.
+
+O Plano de Manutenção consiste em um documento que deverá especificar todas as etapas que deverão ser feitas durante o projeto, este artefatos será gerado pelo Gerente de Manutenção e será apresentado a todos os envolvidos, conforme o especificado no [Plano de Gerencia de Configuração](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Ger%C3%AAncia%20de%20Configura%C3%A7%C3%A3o).
 
 ### 6.2 Aprovar Mudança
 O inicio desta atividade ocorrerá quando uma mudança for solicitada por meio de Issues do gitHub.
-A manutenção em conjunto com a gerencia de configuração formam o [comitê de controle de mudança (CCB)](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Ger%C3%AAncia%20de%20Configura%C3%A7%C3%A3o#322-comit%C3%AA-de-controle-de-mudan%C3%A7a-ccb) que tem por objetivo, analisar e decidir, com base na viabilidade na realização da mudança, se esta será ou não implementada. Tais decisões são realizadas com reuniões entre os stakeholders e o cliente deve ser avisado caso a decisão de não implementação seja feita. Após o fim desta atividade poderão ocorrer duas possíveis atividades: Planejar Mudança ou Registro de Inviabilidade.
+A manutenção em conjunto com a gerencia de configuração formam o [comitê de controle de mudança (CCB)](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Ger%C3%AAncia%20de%20Configura%C3%A7%C3%A3o#322-comit%C3%AA-de-controle-de-mudan%C3%A7a-ccb) que tem por objetivo, analisar e decidir, com base na viabilidade na realização da mudança, se esta será ou não implementada.
+
+Tais decisões são realizadas com reuniões entre os stakeholders e o cliente deve ser avisado caso a decisão de não implementação seja feita. Após o fim desta atividade poderão ocorrer duas possíveis atividades: Planejar Mudança ou Registro de Inviabilidade.
 
 ### 6.2.1 Planejar Mudança
 O objetivo desta atividade é elaborada como será implementada a mudança solicitada, a mudança deverá ser analisada para extrair quais as funcionalidades referentes a modificação, além disso deverão ser analisados os riscos, impactos, custos e viabilidade de cada funcionalidade a ser implementada.
@@ -127,10 +152,16 @@ O objetivo desta atividade é analisar o resultado da modificação e garantir q
 Após o término e aprovação da implementação, a modificação é revisada e armazenada para fins de controle.
 
 ## 7. Estrutura Analítica de Projeto(EAP)
-![EAP Manutenção](https://raw.githubusercontent.com/gabrielaimeeg/DroidMetronomeANTIGO/master/diagramas/EAP%20DroidMetronome%20-%20Plano%20de%20Manutencao.png)
+A estrutura análitica do projeto para a manutenção está dentro da EAD geral no tópico 8.![EAP geral](https://raw.githubusercontent.com/gabrielaimeeg/DroidMetronome/master/Projeto/anexos/DroidMetronome_Estrutura%20anal%C3%ADtica%20do%20projeto%20-%20EAP.png)
 
 ## 8. Avaliação de Manutenção
-Para a avaliação da manutenção as métricas usadas serão as de "Quantidade de Manutenções Corretivas Aplicadas" e "Análise de Manutenibilidade Pós-Manutenção". Os pedidos de correção de funcionalidades serão realizados nas "Issues" do GitHub, separadas pela tag "bug"; a quantidade de Issues com a tag "bug" representarão a quantidade de manutenções corretivas finalizadas no produto. A medida que essas issues aumentarem no repositório, menor será o índice de qualidade do produto desenvolvido. Essa métrica auxiliará na noção de qualidade dos produtos que estão sofrendo manutenção. A segunda métrica ajudará a verificar se a complexidade do produto está crescendo conforme a manutenção é feita e deverá ser levantada a cada manutenção realizada: 
+Para a avaliação da manutenção as métricas usadas serão as de "Quantidade de Manutenções Corretivas Aplicadas" e "Análise de Manutenibilidade Pós-Manutenção". 
+
+Os pedidos de correção de funcionalidades serão realizados nas "Issues" do GitHub, separadas pela tag "solicitação de mudança"; a quantidade de Issues com a tag "solicitação de mudança" representarão a quantidade de manutenções corretivas finalizadas no produto.
+
+Métricas : 
+* A medida que essas issues aumentarem no repositório, menor será o índice de qualidade do produto desenvolvido. Essa métrica auxiliará na noção de qualidade dos produtos que estão sofrendo manutenção.
+* A segunda métrica ajudará a verificar se a complexidade do produto está crescendo conforme a manutenção é feita e deverá ser levantada a cada manutenção realizada: 
 **X= Sum(Tempo Modificação/Tamanho Modificação)/Qntd Modificações Realizadas**.
 Ou seja, X será a soma da divisão do tempo gasto pela implementação da modificação pelo tamanho dela, dividido pela quantidade de modificações totais realizadas(Fórmula retirada da ISO 9126-2).
 
