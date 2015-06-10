@@ -54,10 +54,10 @@
         * [Relatório de Resultados (Diagrama de Classes)](Relatório de Resultados (Diagrama de Classes))
         * [Documento de Procedimentos (Diagrama de Classes 2)](Documento de Procedimentos (Diagrama de Classes 2))
         * [Relatório de Resultados (Diagrama de Classes 2)](Relatório de Resultados (Diagrama de Classes 2))
-
     * ***Código fonte***
         * [Documento de Procedimentos (Código fonte)](Documento de Procedimentos (Código fonte))
         * [Relatório de Resultados (Código fonte)](Relatório de Resultados (Código fonte))
+        * [Documento de Procedimentos (Código fonte 3)](Documento de Procedimentos (Código fonte 3))
 
 ### Manutenção
  * **Planejamento**
