@@ -27,6 +27,7 @@
 ### Verificação e Validação (V&V)
  * **Planejamento**
     * [Plano de Verificação e Validação](Plano de Verificação e Validação)
+    * [Cronograma de atividades Ver e Val (Sprint 3)](Cronograma de atividades Ver e Val (Sprint 3))
  * **Procedimentos**
     * ***EOR***
         * [Documento de procedimentos (EOR 1)](Documento de procedimentos (EOR 1))
