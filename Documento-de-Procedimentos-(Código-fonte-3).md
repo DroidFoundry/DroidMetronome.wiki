@@ -15,11 +15,70 @@ Documento de Procedimentos (Código fonte 3)
 
 ## 2. Procedimentos
 
-* OBS: Os casos de teste obrigatoriamente não possuem valores inválidos, pelo fato de todos os valores aparecem ao usuário de forma que ele escolha uma das opções exibidas.
-
 Os casos de teste no DroidMetronome são possíveis entradas de usuário através da interface gráfica do aplicativo:
 
-**Procedimentos referentes a função "Definir Modo LED" - CSU11(caso de uso 11)**
+#### Caso de 
+**Casos de teste para andamento musical (função `Compasso.setFrequencia`)**
+
+* [ ] O sistema inicializa com o valor padrão de 120 BPMs;
+* [ ] O sistema executa as batidas sem oscilação dessas para uma determinada velocidade nas diferentes velocidas possíveis de BPMs;
+* [ ] O sistema executa as batidas sem oscilação dessas com todos os sons disponíveis;
+* [ ] É possível definir a velocidade do metrônomo dentro do intervalo de 1 a 300 bpms;
+
+| Caso de teste | Descrição  | Entrada | Saída Esperada |
+|---------------|----------------|-----|----------------|
+|       CT1     | BPM < 10       | 9   | Inválido       |
+|       CT2     | BPM = 10       | 10  | Válido         |
+|       CT3     | 10 < BPM < 300 | 11  | Válido         |
+|       CT4     | 10 < BPM < 300 | 299 | Válido         |
+|       CT5     | BPM = 300      | 300 | Válido         |
+|       CT6     | BPM > 300      | 301 | Inválido       |
+
+**Casos de teste para "numerador" do compasso (função `Compasso.setQuantidadeBatidas`)**
+
+* [ ] O usuário só pode selecinar os valores do numerador válidos e pré-determinados pelo [EOR](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Documento%20de%20Especificação%20de%20Objetivos%20e%20Requisitos%20(EOR));
+
+| Caso de teste | Descrição | Entrada | Saída Esperada |
+|---------------|---------------|----|-----------------|
+|       CT1     | beat < 1      | 0  | Inválido        |
+|       CT2     | beat = 1      | 1  | Válido          |
+|       CT3     | 1 < beat < 16 | 2  | Válido          |
+|       CT4     | 1 < beat < 16 | 3  | Válido          |
+|       CT5     | 1 < beat < 16 | 15 | Válido          |
+|       CT6     | beat = 16     | 16 | Válido          |
+|       CT7     | beat > 16     | 17 | Inválido        |
+
+**Casos de teste para "denominador" do compasso**
+
+* [ ] O usuário só pode selecinar os valores do denominador válidos e pré-determinados pelo [EOR](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Documento%20de%20Especificação%20de%20Objetivos%20e%20Requisitos%20(EOR));
+
+| Caso de teste | Descrição | Entrada | Saída Esperada |
+|---------------|-----------|---------|----------------|
+|       CT1     | den < 2      | 1  | Inválido         |
+|       CT2     | den = 2      | 2  | Válido           |
+|       CT3     | 2 < den < 32 | 4  | Válido           |
+|       CT4     | 2 < den < 32 | 16 | Válido           |
+|       CT5     | den = 32     | 32 | Válido           |
+|       CT6     | den > 32     | 33 | Inválido         |
+
+* OBS: O caso de teste obrigatoriamente atende o requisito de ser um número que tem como resposta a equação : 2^x, sendo x >= 1, pois as opções são fixas na interface de usuário, e portanto válidas.
+
+**Casos de teste de integração**
+
+| Caso de teste | Descrição | Entrada | Saída Esperada |
+|---------------|-----------|---------|----------------|
+|       CT1     | BPM = 10 && beat = 1 && den = 2  |    10,1,2    | Válido         |
+|       CT2     | (10 < BPM < 300) && (1 < beat < 16) && (1 < den < 32) | 20,2,4  | Válido         |
+|       CT3     | (10 < BPM < 300) && (1 < beat < 16) && (1 < den < 32) | 150,4,6  | Válido         |
+|       CT4     | (10 < BPM < 300) && (1 < beat < 16) && (1 < den < 32) | 290,2,32  | Válido         |
+|       CT5     | (10 < BPM < 300) && (1 < beat < 16) && (1 < den < 32) | 11,8,32  | Válido         |
+|       CT6     | (10 < BPM < 300) && (1 < beat < 16) && (1 < den < 32) | 13,16,2  | Válido         |
+|       CT7     | (10 < BPM < 300) && (1 < beat < 16) && (1 < den < 32) | 12,16,32  | Válido         |
+|       CT8     | (10 < BPM < 300) && (1 < beat < 16) && (1 < den < 32) | 299,2,2  | Válido         |
+|       CT9     | (10 < BPM < 300) && (1 < beat < 16) && (1 < den < 32) | 290,8,2  | Válido         |
+|       CT10    | BPM = 300 && beat = 16 && den = 32 |    300,16,32   | Válido         |
+
+**Procedimentos referentes a função "Definir Modo LED" - CSU11 (caso de uso 11)**
 
 * [ ] A aplicativo obrigatoriamente inicializa com o modo LED desativado.
 * [ ] A cada emissão de luz("piscada") deve possuir um delay quase imperceptível ao usuário em relação a emissão sonora.
