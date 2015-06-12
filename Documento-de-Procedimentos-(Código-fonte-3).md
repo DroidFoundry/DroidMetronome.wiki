@@ -17,7 +17,6 @@ Documento de Procedimentos (Código fonte 3)
 
 Os casos de teste no DroidMetronome são possíveis entradas de usuário através da interface gráfica do aplicativo:
 
-#### Caso de 
 **Casos de teste para andamento musical (função `Compasso.setFrequencia`)**
 
 * [ ] O sistema inicializa com o valor padrão de 120 BPMs;
