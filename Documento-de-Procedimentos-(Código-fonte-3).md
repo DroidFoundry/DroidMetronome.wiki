@@ -60,7 +60,8 @@ Os casos de teste no DroidMetronome são possíveis entradas de usuário atravé
 |       CT5     | den = 32     | 32 | Válido           |
 |       CT6     | den > 32     | 33 | Inválido         |
 
-* OBS: O caso de teste obrigatoriamente atende o requisito de ser um número que tem como resposta a equação : 2^x, sendo x >= 1, pois as opções são fixas na interface de usuário, e portanto válidas.
+* OBS: O caso de teste obrigatoriamente deverá ser um número válido que atenda a seguinte expressão: 2^x, sendo x >= 1, pois as opções são fixas na interface de usuário, e portanto válidas, logo: x pertende ao conjunto dos reais tal que x seja maior ou igual a 1.
+
 
 **Casos de teste de integração**
 
