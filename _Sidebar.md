@@ -10,6 +10,7 @@
     * [Relatório de Monitoramento](Relatório de Monitoramento)
     * [Relatório de Monitoramento 2](Relatório de Monitoramento 2)
     * [Relatório de Monitoramento 3](Relatório de Monitoramento 3)
+    * [Relatório de Monitoramento 4](Relatório de Monitoramento 4)
 
 ### Gerência de Configuração
  * **Planejamento**
