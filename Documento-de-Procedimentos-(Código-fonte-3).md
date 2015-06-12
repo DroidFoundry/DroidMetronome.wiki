@@ -78,8 +78,20 @@ Os casos de teste no DroidMetronome são possíveis entradas de usuário atravé
 |       CT9     | (10 < BPM < 300) && (1 < beat < 16) && (1 < den < 32) | 290,8,2  | Válido         |
 |       CT10    | BPM = 300 && beat = 16 && den = 32 |    300,16,32   | Válido         |
 
+**Procedimentos referentes a função "Escolher figura rítmica" - CSU7 (caso de uso 7)**
+
+(A implementar...)
+
+**Procedimentos referentes a função "Definir modo vibratório" - CSU10 (caso de uso 10)**
+
+* [ ] A aplicativo obrigatoriamente inicializa com o modo vibratório desativado.
+* [ ] A cada emissão de vibração("tremida") deve possuir um delay quase imperceptível ao usuário em relação a emissão sonora.
+* [ ] Todos os casos de teste realizados na seção "Casos de teste de integração" acima, deverão ser reexecutadas, com a diferença que todos esses casos de teste sejam executados com o modo vibratório ativado.
+* [ ] A saída esperada é igual aos casos de teste de integração.
+
 **Procedimentos referentes a função "Definir Modo LED" - CSU11 (caso de uso 11)**
 
 * [ ] A aplicativo obrigatoriamente inicializa com o modo LED desativado.
 * [ ] A cada emissão de luz("piscada") deve possuir um delay quase imperceptível ao usuário em relação a emissão sonora.
-
+* [ ] A função de emissão de luz deve ser realizada em uma thread diferente da thread utilizada para emitir os sinais sonoros.
+* [ ] Todos os casos de teste realizados na seção "Casos de teste de integração" acima, deverão ser reexecutadas, com a diferença que todos esses casos de teste sejam executados com o modo LED ativado.
