@@ -15,55 +15,106 @@ Documento de Procedimentos (Código fonte 3)
 
 ## 2. Procedimentos
 
-Os casos de teste no DroidMetronome são possíveis entradas de usuário através da interface gráfica do aplicativo:
+Os testes foram realizados de forma orientada a casos de uso e executados manualmente. Os casos de teste no DroidMetronome são possíveis entradas de usuário através da interface gráfica do aplicativo:
 
-**Casos de teste para andamento musical (função `Compasso.setFrequencia`)**
-
-* [ ] O sistema inicializa com o valor padrão de 120 BPMs;
-* [ ] O sistema executa as batidas sem oscilação dessas para uma determinada velocidade nas diferentes velocidas possíveis de BPMs;
-* [ ] O sistema executa as batidas sem oscilação dessas com todos os sons disponíveis;
-* [ ] É possível definir a velocidade do metrônomo dentro do intervalo de 1 a 300 bpms;
-
-| Caso de teste | Descrição  | Entrada | Saída Esperada |
-|---------------|----------------|-----|----------------|
-|       CT1     | BPM < 10       | 9   | Inválido       |
-|       CT2     | BPM = 10       | 10  | Válido         |
-|       CT3     | 10 < BPM < 300 | 11  | Válido         |
-|       CT4     | 10 < BPM < 300 | 299 | Válido         |
-|       CT5     | BPM = 300      | 300 | Válido         |
-|       CT6     | BPM > 300      | 301 | Inválido       |
-
-**Casos de teste para "numerador" do compasso (função `Compasso.setQuantidadeBatidas`)**
+**Casos de teste CSU3: Definir Compasso**
 
 * [ ] O usuário só pode selecinar os valores do numerador válidos e pré-determinados pelo [EOR](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Documento%20de%20Especificação%20de%20Objetivos%20e%20Requisitos%20(EOR));
 
-| Caso de teste | Descrição | Entrada | Saída Esperada |
-|---------------|---------------|----|-----------------|
-|       CT1     | beat < 1      | 0  | Inválido        |
-|       CT2     | beat = 1      | 1  | Válido          |
-|       CT3     | 1 < beat < 16 | 2  | Válido          |
-|       CT4     | 1 < beat < 16 | 3  | Válido          |
-|       CT5     | 1 < beat < 16 | 15 | Válido          |
-|       CT6     | beat = 16     | 16 | Válido          |
-|       CT7     | beat > 16     | 17 | Inválido        |
+| Caso de teste | Descrição | Entrada | Resultado Esperado |
+|---------------|-----------|---------|--------------------|
+|       CT1-3   | beat < 1      | 0  | Inválido        |
+|       CT2-3   | beat = 1      | 1  | Válido          |
+|       CT4-3   | 1 < beat < 16 | 8  | Válido          |
+|       CT6-3   | beat = 16     | 16 | Válido          |
+|       CT7-3   | beat > 16     | 17 | Inválido        |
 
-**Casos de teste para "denominador" do compasso**
+**Casos de teste CSU7: Escolher Figura Rítmica**
 
 * [ ] O usuário só pode selecinar os valores do denominador válidos e pré-determinados pelo [EOR](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Documento%20de%20Especificação%20de%20Objetivos%20e%20Requisitos%20(EOR));
 
+* OBS: O caso de teste obrigatoriamente deverá ser um número válido que atenda a seguinte expressão: 2^x, sendo x >= 1 e <=5 pois as opções são fixas na interface de usuário, e portanto válidas.
+
 | Caso de teste | Descrição | Entrada | Saída Esperada |
 |---------------|-----------|---------|----------------|
-|       CT1     | den < 2      | 1  | Inválido         |
-|       CT2     | den = 2      | 2  | Válido           |
-|       CT3     | 2 < den < 32 | 4  | Válido           |
-|       CT4     | 2 < den < 32 | 16 | Válido           |
-|       CT5     | den = 32     | 32 | Válido           |
-|       CT6     | den > 32     | 33 | Inválido         |
+|       CT1-7     | den < 2      | 1  | Inválido         |
+|       CT2-7     | den = 2      | 2  | Válido           |
+|       CT3-7     | 2 < den < 4 | 3  | Inválido         |
+|       CT4-7     |den = 4 | 4  | Válido           |
+|       CT5-7     | 4 < den < 8 | 6  | Inválido         |
+|       CT6-7     | den = 8 | 8  | Válido           |
+|       CT7-7     | 8 < den < 16 | 10  | Inválido         |
+|       CT8-7     | den = 16 | 16  | Válido           |
+|       CT9-7     | 16 < den < 32 | 20  | Inválido         |
+|       CT10-7     | den = 32 | 32 | Válido           |
+|       CT11-7     | den > 32     | 33 | Inválido         |
 
-* OBS: O caso de teste obrigatoriamente deverá ser um número válido que atenda a seguinte expressão: 2^x, sendo x >= 1, pois as opções são fixas na interface de usuário, e portanto válidas, logo: x pertende ao conjunto dos reais tal que x seja maior ou igual a 1.
+**Casos de teste CSU4: Definir Velocidade**
 
+* [ ] O sistema inicializa com o valor padrão de 120 BPMs;
+* [ ] O sistema executa as batidas sem oscilação dessas para uma determinada velocidade nas diferentes velocidas possíveis de BPMs;
+* [ ] É possível definir a velocidade do metrônomo dentro do intervalo de 10 a 300 bpms;
 
-**Casos de teste de integração**
+| Caso de teste | Descrição  | Entrada | Resultado Esperado |
+|---------------|----------------|-----|----------------|
+|       CT1-4     | BPM < 10       | 9   | Inválido       |
+|       CT2-4     | BPM = 10       | 10  | Válido         |
+|       CT3-4     | 10 < BPM < 300 | 100  | Válido        |
+|       CT5-4     | BPM = 300      | 300 | Válido         |
+|       CT6-4     | BPM > 300      | 301 | Inválido       |
+
+**Casos de teste CSU5: Definir Som**
+
+* [ ] O Som padrão é bit8;
+* [ ] Interface possibilita a troca dos sons;
+
+| Caso de teste | Nome  |  Resultado Esperado  |
+|---------------|-------|----------------------|
+|       CT1-5     | bit8      | Tocar bit8       |
+|       CT2-5     | hithats   | Tocar hithats    |
+|       CT3-5     | kick clap | Tocar kick clap  |
+|       CT5-5     | beep      | Tocar beep       |
+
+**Casos de teste CSU6: Definir Timer**
+
+* [ ] O tempo padrão é 1 min;
+* [ ] Há opção de não escolher timer(tempo infinito);
+* [ ] Interface permite a troca do timer;
+
+| Caso de teste | Descrição  | Entrada | Resultado Esperado |
+|---------------|----------------|-----|-----------------|
+|       CT1-6     | timer < 1       | 0   | Inválido       |
+|       CT2-6     | timer = 1       | 1  | Válido          |
+|       CT3-6     | 1 < timer < 15 | 10  | Válido          |
+|       CT5-6     | timer = 15      | 15 | Válido          |
+|       CT6-6     | timer > 15      | 30 | Inválido        |
+
+**Casos de teste CSU8: Abrir Configurações**
+* [ ] Interface permite abrir e fechar as configurações;
+* [ ] Abrir e fechar as configurações não interrompe a execução sonora do metrônomo;
+* [ ] Nas configurações é possível acessar os casos de uso CSU9, CSU10 e CSU11;
+
+**Casos de teste CSU9: Visualizar Informações**
+* [ ] É possivel ler informações sobre o aplicativo;
+* [ ] Abrir e fechar as informações não interrompe a execução sonora do metrônomo;
+
+**Casos de teste CSU10: Definir Modo Vibratório**
+* [ ] É possível habilitar e desabilitar o modo vibratório;
+* [ ] A vibração é sincronizada com as batidas do metronomo;
+* [ ] A aplicativo obrigatoriamente inicializa com o modo vibratório desativado;
+* [ ] O delay deverá ser quase imperceptível ao usuário em relação a emissão sonora;
+
+**Casos de teste CSU11: Definir Modo LED**
+* [ ] É possível habilitar e desabilitar o modo LED;
+* [ ] A luz pisca de forma sincronizada com as batidas do metronomo;
+* [ ] A aplicativo obrigatoriamente inicializa com o modo LED desativado;
+* [ ] O delay deverá ser quase imperceptível ao usuário em relação a emissão sonora;
+* [ ] A função de emissão de luz deve ser realizada em uma thread diferente da thread utilizada para emitir os sinais sonoros.
+
+**Casos de teste CSU1: Executar Metrônomo(testes de integrações)**
+Os testes realizados para o CS1 é equivalente aos **testes de integrações** realizados, pois seu resultado é dependente das configurações dos outros casos de uso.
+
+* [ ] O sistema executa as batidas sem latência dessas com todos os sons disponíveis;
 
 | Caso de teste | Descrição | Entrada | Saída Esperada |
 |---------------|-----------|---------|----------------|
@@ -78,20 +129,6 @@ Os casos de teste no DroidMetronome são possíveis entradas de usuário atravé
 |       CT9     | (10 < BPM < 300) && (1 < beat < 16) && (1 < den < 32) | 290,8,2  | Válido         |
 |       CT10    | BPM = 300 && beat = 16 && den = 32 |    300,16,32   | Válido         |
 
-**Procedimentos referentes a função "Escolher figura rítmica" - CSU7 (caso de uso 7)**
 
-(A implementar...)
+**Casos de teste - CSU2**
 
-**Procedimentos referentes a função "Definir modo vibratório" - CSU10 (caso de uso 10)**
-
-* [ ] A aplicativo obrigatoriamente inicializa com o modo vibratório desativado.
-* [ ] A cada emissão de vibração("tremida") deve possuir um delay quase imperceptível ao usuário em relação a emissão sonora.
-* [ ] Todos os casos de teste realizados na seção "Casos de teste de integração" acima, deverão ser reexecutadas, com a diferença que todos esses casos de teste sejam executados com o modo vibratório ativado.
-* [ ] A saída esperada é igual aos casos de teste de integração.
-
-**Procedimentos referentes a função "Definir Modo LED" - CSU11 (caso de uso 11)**
-
-* [ ] A aplicativo obrigatoriamente inicializa com o modo LED desativado.
-* [ ] A cada emissão de luz("piscada") deve possuir um delay quase imperceptível ao usuário em relação a emissão sonora.
-* [ ] A função de emissão de luz deve ser realizada em uma thread diferente da thread utilizada para emitir os sinais sonoros.
-* [ ] Todos os casos de teste realizados na seção "Casos de teste de integração" acima, deverão ser reexecutadas, com a diferença que todos esses casos de teste sejam executados com o modo LED ativado.
