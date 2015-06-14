@@ -24,9 +24,9 @@ Os testes foram realizados de forma orientada a casos de uso e executados manual
 | Caso de teste | Descrição | Entrada | Resultado Esperado |
 |---------------|-----------|---------|--------------------|
 |       CT1-3   | beat < 1      | 0  | Inválido        |
-|       CT2-3   | beat = 1      | 1  | Válido          |
-|       CT4-3   | 1 < beat < 16 | 8  | Válido          |
-|       CT6-3   | beat = 16     | 16 | Válido          |
+|       CT2-3   | beat = 1      | 1  |álido          |
+|       CT4-3   | 1 < beat < 16 | 8  |álido          |
+|       CT6-3   | beat = 16     | 16 |álido          |
 |       CT7-3   | beat > 16     | 17 | Inválido        |
 
 **Casos de teste CSU7: Escolher Figura Rítmica**
@@ -38,15 +38,15 @@ Os testes foram realizados de forma orientada a casos de uso e executados manual
 | Caso de teste | Descrição | Entrada | Saída Esperada |
 |---------------|-----------|---------|----------------|
 |       CT1-7     | den < 2      | 1  | Inválido         |
-|       CT2-7     | den = 2      | 2  | Válido           |
+|       CT2-7     | den = 2      | 2  |álido           |
 |       CT3-7     | 2 < den < 4 | 3  | Inválido         |
-|       CT4-7     |den = 4 | 4  | Válido           |
+|       CT4-7     |den = 4 | 4  |álido           |
 |       CT5-7     | 4 < den < 8 | 6  | Inválido         |
-|       CT6-7     | den = 8 | 8  | Válido           |
+|       CT6-7     | den = 8 | 8  |álido           |
 |       CT7-7     | 8 < den < 16 | 10  | Inválido         |
-|       CT8-7     | den = 16 | 16  | Válido           |
+|       CT8-7     | den = 16 | 16  |álido           |
 |       CT9-7     | 16 < den < 32 | 20  | Inválido         |
-|       CT10-7     | den = 32 | 32 | Válido           |
+|       CT10-7     | den = 32 | 32 |álido           |
 |       CT11-7     | den > 32     | 33 | Inválido         |
 
 **Casos de teste CSU4: Definir Velocidade**
@@ -58,9 +58,9 @@ Os testes foram realizados de forma orientada a casos de uso e executados manual
 | Caso de teste | Descrição  | Entrada | Resultado Esperado |
 |---------------|----------------|-----|----------------|
 |       CT1-4     | BPM < 10       | 9   | Inválido       |
-|       CT2-4     | BPM = 10       | 10  | Válido         |
-|       CT3-4     | 10 < BPM < 300 | 100  | Válido        |
-|       CT5-4     | BPM = 300      | 300 | Válido         |
+|       CT2-4     | BPM = 10       | 10  |álido         |
+|       CT3-4     | 10 < BPM < 300 | 100  |álido        |
+|       CT5-4     | BPM = 300      | 300 |álido         |
 |       CT6-4     | BPM > 300      | 301 | Inválido       |
 
 **Casos de teste CSU5: Definir Som**
@@ -84,9 +84,9 @@ Os testes foram realizados de forma orientada a casos de uso e executados manual
 | Caso de teste | Descrição  | Entrada | Resultado Esperado |
 |---------------|----------------|-----|-----------------|
 |       CT1-6     | timer < 1       | 0   | Inválido       |
-|       CT2-6     | timer = 1       | 1  | Válido          |
-|       CT3-6     | 1 < timer < 15 | 10  | Válido          |
-|       CT5-6     | timer = 15      | 15 | Válido          |
+|       CT2-6     | timer = 1       | 1  |álido          |
+|       CT3-6     | 1 < timer < 15 | 10  |álido          |
+|       CT5-6     | timer = 15      | 15 |álido          |
 |       CT6-6     | timer > 15      | 30 | Inválido        |
 
 **Casos de teste CSU8: Abrir Configurações**
@@ -111,24 +111,22 @@ Os testes foram realizados de forma orientada a casos de uso e executados manual
 * [ ] O delay deverá ser quase imperceptível ao usuário em relação a emissão sonora;
 * [ ] A função de emissão de luz deve ser realizada em uma thread diferente da thread utilizada para emitir os sinais sonoros.
 
-**Casos de teste CSU1: Executar Metrônomo(testes de integrações)**
-Os testes realizados para o CS1 é equivalente aos **testes de integrações** realizados, pois seu resultado é dependente das configurações dos outros casos de uso.
+**Casos de teste CSU2: Reproduzir Compasso (testes de integração)**
 
-* [ ] O sistema executa as batidas sem latência dessas com todos os sons disponíveis;
+Os testes realizados para o CSU2 é equivalente aos **testes de integração** realizados, pois seu resultado é dependente das configurações dos outros casos de uso.
 
-| Caso de teste | Descrição | Entrada | Saída Esperada |
-|---------------|-----------|---------|----------------|
-|       CT1     | BPM = 10 && beat = 1 && den = 2  |    10,1,2    | Válido         |
-|       CT2     | (10 < BPM < 300) && (1 < beat < 16) && (1 < den < 32) | 20,2,4  | Válido         |
-|       CT3     | (10 < BPM < 300) && (1 < beat < 16) && (1 < den < 32) | 150,4,6  | Válido         |
-|       CT4     | (10 < BPM < 300) && (1 < beat < 16) && (1 < den < 32) | 290,2,32  | Válido         |
-|       CT5     | (10 < BPM < 300) && (1 < beat < 16) && (1 < den < 32) | 11,8,32  | Válido         |
-|       CT6     | (10 < BPM < 300) && (1 < beat < 16) && (1 < den < 32) | 13,16,2  | Válido         |
-|       CT7     | (10 < BPM < 300) && (1 < beat < 16) && (1 < den < 32) | 12,16,32  | Válido         |
-|       CT8     | (10 < BPM < 300) && (1 < beat < 16) && (1 < den < 32) | 299,2,2  | Válido         |
-|       CT9     | (10 < BPM < 300) && (1 < beat < 16) && (1 < den < 32) | 290,8,2  | Válido         |
-|       CT10    | BPM = 300 && beat = 16 && den = 32 |    300,16,32   | Válido         |
+* [ ] O sistema executa as batidas com baixa latência com todos os sons disponíveis;
 
+| Caso de teste | `10 <= BPM <= 300` | `1 < beat <= 16` | `(2 <= den <= 32) && (den = 2^x)` | Resultado Esperado
+|---------------|:------------------:|:-----------------:|:---------------------------------:|-------------------|
+|      CT1-2    | 100 | 5  | 8 | Válido   |
+|      CT2-2    | 100 | 5  | 3 | Inválido |
+|      CT3-2    | 100 | 20 | 8 | Inválido |
+|      CT4-2    | 100 | 20 | 3 | Inválido |
+|      CT5-2    | 1   | 5  | 8 | Inválido |
+|      CT6-2    | 1   | 5  | 3 | Inválido |
+|      CT7-2    | 1   | 20 | 8 | Inválido |
+|      CT8-2    | 1   | 20 | 3 | Inválido |
 
-**Casos de teste - CSU2**
+**Casos de teste CSU1: Executar Metrônomo (testes de sistema)**
 
