@@ -130,3 +130,36 @@ Os testes realizados para o CSU2 é equivalente aos **testes de integração** r
 
 **Casos de teste CSU1: Executar Metrônomo (testes de sistema)**
 
+###Procedimentos referentes à qualidade das funções do app
+Estes procedimentos asseguram que o app entrega a funcionalidade esperada ao usuário
+
+**Procedimentos de design padrão**
+
+* [ ] O app não redefine uma função esperada de um ícone de sistema
+* [ ] Se o app oferece uma versão customizada da padrão do sistema, este ícone lembra fortemente o ícone de sistema que executa a mesma funcionalidade
+* [ ] O app não redefine os padrões de interface gráfica do android, como ícones ou comportamentos que possam confundir ou atrapalhar os usuários.
+
+**Procedimentos de navegação**
+
+* [ ] O app suporta o design padrão do Android, e não faz nenhuma modificação nas teclas de navegação do sistema operacional
+* [ ] Pressionando o botão home em qualquer tela do app, irá levar o usuário à tela principal do Android
+
+**Procedimentos de áudio**
+
+* [ ] Áudio não toca quando a tela está desligada, a menos que seja uma característica fundamental
+* [ ] Áudio não toca quando a tela está bloqueada, a menos que seja uma característica fundamental
+* [ ] Áudio não toca quando está na tela principal do Android, ou por cima de outro app, a menos que seja uma característica fundamental
+* [ ] Caso o app seja parado por outra função mais importante do celular, ele retorna a executar quando o app for prioridade novamente, ou então indica pro usuário que o som foi pausado.
+
+**Procedimentos de estabilidade**
+
+* [ ] O app não para de funcionar, força o fechamento, congela ou alguma outra função anormal em qualquer aparelho que tenha os requisitos para rodar
+
+**Procedimentos de performance**
+
+* [ ] O app carrega rápido ou da um feedback para o usuário na tela se o app demorar mais de 2 segundos para carregar 
+
+**Procedimentos de mídia**
+
+* [ ] A reprodução de som ou vídeo é fluída, sem travamentos ou delays
+
