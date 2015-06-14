@@ -58,7 +58,44 @@ Os testes foram realizados de forma orientada a casos de uso e executados manual
 |    CT10-7     | 32 | Válido   | ***Inválido*** | Não é possível selecionar esse valor na interface gráfica.
 |    CT11-7     | 33 | Inválido | Inválido | Não é possível selecionar esse valor na interface gráfica.
 
+### Casos de teste CSU2: Reproduzir Compasso (testes de integração)
 
+| Caso de teste | Entradas: `10 <= BPM <= 300` | `1 < beat <= 16` | `(2 <= den <= 32) && (den = 2^x)` | Saída esperada | Resultado | Comentário |
+|---------------|---------|----------------|-----------|------------|----------|-----------|
+|      CT1-2    | 100 | 5  | 8 | Válido   | Válido   | ---   |
+|      CT2-2    | 100 | 5  | 3 | Inválido | Inválido | O valor de `den` é inválido (apenas *exponencial de 2*) |
+|      CT3-2    | 100 | 20 | 8 | Inválido | Inválido | O valor de `beat` é inválido (o máximo é **16**) |
+|      CT4-2    | 100 | 20 | 3 | Inválido | Inválido | O valor de `beat` e `den` são inválidos |
+|      CT5-2    | 1   | 5  | 8 | Inválido | Inválido | O valor de `BPM` é inválido (mínimo 10 BPM) |
+|      CT6-2    | 1   | 5  | 3 | Inválido | Inválido | O valor de `BPM` e `den` são inválidos |
+|      CT7-2    | 1   | 20 | 8 | Inválido | Inválido | O valor de `BPM` e `beat` são inválidos |
+|      CT8-2    | 1   | 20 | 3 | Inválido | Inválido | Todos os valores são inválidos |
+
+### Procedimentos de testes de sistema (CSU1: Executar Metrônomo)
+
+Estes procedimentos asseguram que o app entrega as funcionalidades esperadas ao usuário.
+
+| Procedimentos de design padrão e navegação | Resultado | Comentário |
+|-------------|-----------|------------|
+| O app implementa os guidelines de design da Google (*Material Design*) | Aprovado | Algumas partes da interface foram elaboradas sem usar a [biblioteca de suporte de design da Google](http://android-developers.blogspot.com/2015/05/android-design-support-library.html)
+| O app não redefine uma função (*affordance*) esperada de um ícone de sistema | Aprovado | --- |
+| Se o app oferece uma versão customizada da padrão do sistema, este ícone lembra fortemente o ícone de sistema que executa a mesma funcionalidade | Aprovado | O ***DroidMetronome*** não é um aplicativo que poderá vir a ser pré-instalado em sistema Android. |
+| O app não redefine os padrões de interface gráfica do android, como ícones ou comportamentos que possam confundir ou atrapalhar os usuários. | Aprovado | --- |
+| O app suporta o design padrão do Android, e não faz nenhuma modificação nas teclas de navegação do sistema operacional | Aprovado | --- |
+| Pressionando o botão home em qualquer tela do app, irá levar o usuário à tela principal do Android | Aprovado | Caso o metrônomo esteja tocando e o usuário aperte o botão *home*, o metrônomo continuará tocando em *background*.
+
+| Procedimentos de áudio | Resultado | Comentário |
+|-------------|-----------|------------|
+| Caso um outro app execute áudio junto com o metrônomo, este deve continuar a tocar sem interromper e sem ser interrompido ou mudar o volume | Aprovado | Ambos os aplicativos tocam o som concorrentemente sem alterações. |
+
+| Procedimentos de estabilidade | Resultado | Comentário |
+|-------------|-----------|------------|
+| O app não para de funcionar, força o fechamento, congela ou alguma outra função anormal em qualquer aparelho que tenha os requisitos para rodá-lo. | Aprovado | Qualquer aparelho com Android 4.0+ e CPU dual-core de 1GHz+ e memória RAM de 512MB+ pode executar satisfatoriamente o ***DroidMetronome***. |
+
+| Procedimentos de performance | Resultado | Comentário |
+|-------------|-----------|------------|
+| O app carrega rápido ou dá um feedback para o usuário na tela se o app demorar mais de 2 segundos para carregar | Aprovado | Não existe retorno de *feedback* por parte do app para avisar o usuário do carregamento de algo no mesmo. No entanto, não há necessidade disso, pois o app não demora para carregar. |
+| O app executa as batidas com baixa latência (imperceptível para ouvidos humanos) para todos os sons disponíveis. | Aprovado | --- |
 
 ## 3. Comentários adicionais
 
