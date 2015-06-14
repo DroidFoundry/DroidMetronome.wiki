@@ -58,6 +58,85 @@ Os testes foram realizados de forma orientada a casos de uso e executados manual
 |    CT10-7     | 32 | Válido   | ***Inválido*** | Não é possível selecionar esse valor na interface gráfica.
 |    CT11-7     | 33 | Inválido | Inválido | Não é possível selecionar esse valor na interface gráfica.
 
+### Casos de teste CSU4: Definir Velocidade
+
+| Procedimentos | Resultado | Comentário |
+|-------------|-----------|------------|
+| O sistema inicializa com o valor padrão de 120 BPMs; | Aprovado | ---
+| O sistema executa as batidas sem oscilação dessas para uma determinada velocidade nas diferentes velocidas possíveis de BPMs; | Aprovado | ---
+| É possível definir a velocidade do metrônomo dentro do intervalo de 10 a 300 bpms; | Aprovado | ---
+
+| Caso de teste | Descrição  | Entrada | Resultado Esperado | Resultado | Comentário |
+|---------------|----------------|-----|--------------------|-----------|------------|
+|       CT1-4     | BPM < 10       | 9   | Inválido       | Inválido | --
+|       CT2-4     | BPM = 10       | 10  | Válido         | Válido | --
+|       CT3-4     | 10 < BPM < 300 | 100  | Válido        | Válido | --
+|       CT5-4     | BPM = 300      | 300 | Válido         | Válido | --
+|       CT6-4     | BPM > 300      | 301 | Inválido       | Inválido | --
+
+### Casos de teste CSU5: Definir Som
+
+| Procedimentos | Resultado | Comentário |
+|-------------|-----------|------------|
+| O Som padrão é bit8; | Aprovado | ---
+| Interface possibilita a troca dos sons; | Aprovado | ---
+
+| Caso de teste | Nome  |  Resultado Esperado  | Resultado | Comentário |
+|---------------|-------|----------------------|-----------|------------|
+|       CT1-5     | bit8      | Tocar bit8     | Aprovado | -- 
+|       CT2-5     | hithats   | Tocar hithats  | Aprovado |-- 
+|       CT3-5     | kick clap | Tocar kick clap | Aprovado | --
+|       CT5-5     | beep      | Tocar beep     | Aprovado | --
+
+### Casos de teste CSU6: Definir Timer
+
+| Procedimentos | Resultado | Comentário |
+|-------------|-----------|------------|
+| O tempo padrão é 1 min; | Aprovado | ---
+| Há opção de não escolher timer(tempo infinito); | Aprovado | ---
+| Interface permite a troca do timer; | Aprovado | ---
+
+| Caso de teste | Descrição  | Entrada | Resultado Esperado | Resultado | Comentário |
+|---------------|----------------|-----|-------------------|------------|------------|
+|       CT1-6     | timer < 1       | 0   | Inválido       | Inválido | --
+|       CT2-6     | timer = 1       | 1  | Válido          | Inválido | Apesar da entrada ser aceita, o timer não dura o tempo estimulado pela entrada 
+|       CT3-6     | 1 < timer < 15 | 10  | Válido          | Inválido | Apesar da entrada ser aceita, o timer não dura o tempo estimulado pela entrada 
+|       CT5-6     | timer = 15      | 15 | Válido          | Inválido | Apesar da entrada ser aceita, o timer não dura o tempo estimulado pela entrada 
+|       CT6-6     | timer > 15      | 30 | Inválido        | Inválido | --
+
+### Casos de teste CSU8: Abrir Configurações
+
+| Procedimentos | Resultado | Comentário |
+|-------------|-----------|------------|
+| Interface permite abrir e fechar as configurações; | Aprovado | ---
+| Abrir e fechar as configurações não interrompe a execução sonora do metrônomo; | Aprovado | ---
+| Nas configurações é possível acessar os casos de uso CSU9, CSU10 e CSU11; | Aprovado | ---
+
+### Casos de teste CSU9: Visualizar Informações
+
+| Procedimentos | Resultado | Comentário |
+|-------------|-----------|------------|
+| É possível ler informações sobre o aplicativo; | Aprovado | ---
+| Abrir e fechar as informações não interrompe a execução sonora do metrônomo; | Aprovado | ---
+
+### Casos de teste CSU10: Definir Modo Vibratório
+
+| Procedimentos | Resultado | Comentário |
+|-------------|-----------|------------|
+| É possível habilitar e desabilitar o modo vibratório; | Aprovado | ---
+| A vibração é sincronizada com as batidas do metronomo; | Aprovado | ---
+| A aplicativo obrigatoriamente inicializa com o modo vibratório desativado; | Aprovado | ---
+
+### Casos de teste CSU11: Definir Modo LED
+
+| Procedimentos | Resultado | Comentário |
+|-------------|-----------|------------|
+| É possível habilitar e desabilitar o modo LED; | Aprovado | ---
+| A luz pisca de forma sincronizada com as batidas do metrônomo; | Reprovado | A luz pisca quando o modo LED é ativado, porém apresenta um atraso significativo no tempo das batidas quando o LED é ligado
+| O aplicativo obrigatoriamente inicializa com o modo LED desativado; | Aprovado | ---
+| A função de emissão de luz deve ser realizada em uma thread diferente da thread utilizada para emitir os sinais sonoros | Reprovado | As ações são realizadas na mesma thread
+
+
 ### Casos de teste CSU2: Reproduzir Compasso (testes de integração)
 
 | Caso de teste | Entradas: `10 <= BPM <= 300` | `1 < beat <= 16` | `(2 <= den <= 32) && (den = 2^x)` | Saída esperada | Resultado | Comentário |
