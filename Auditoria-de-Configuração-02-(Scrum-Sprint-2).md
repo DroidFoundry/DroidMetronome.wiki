@@ -73,8 +73,8 @@ Abaixo segue a relação de todos os artefatos e os resultados da auditoria para
 |V&V no código fonte (Relatório de Resultados - Teste de sistema)|***Ausente***|---|Vide [item 3.1](#3-comentários-adicionais) do documento.
 |Plano de Manutenção|Presente|Arquivo ["Plano-de-Manutenção.md"](Plano de Manutenção)|---
 |Plano de Garantia da Qualidade|Presente|Arquivo ["Plano-de-Garantia-da-Qualidade.md"](Plano de Garantia da Qualidade)|---
-|Relatório de Não Conformidades|***Ausente***|---|Vide [item 3.2](#3-comentários-adicionais) do documento.
-|Relatório de Avaliação|***Ausente***|---|Vide [item 3.2](#3-comentários-adicionais) do documento.
+|Relatório de Não Conformidades|Presente|Arquivos ["Relação-de-não-conformidades-(Gerência-de-Projeto).md"](Relação de não conformidades (Gerência de Projeto)), ["Relação-de-não-conformidades-(Gerência-de-Configuração).md"](Relação de não conformidades (Gerência de Configuração)), ["Relação-de-não-conformidades-(Verificação-&-Validação).md"](Relação de não conformidades (Verificação & Validação)), ["Relação-de-não-conformidades-(Plano-de-Manutenção).md"](Relação de não conformidades (Plano de Manutenção))|---
+|Relatório de Avaliação|Presente|Arquivos ["Relatório-de-Avaliação-(Gerência-de-Projeto).md"](Relatório de Avaliação (Gerência de Projeto)), ["Relatório-de-Avaliação-(Gerência-de-Configuração).md"](Relatório de Avaliação (Gerência de Configuração)), ["Relatório-de-Avaliação-(Verificação-&-Validação).md"](Relatório de Avaliação (Verificação & Validação)), ["Relatório-de-Avaliação-(Plano-de-Manutenção).md"](Relatório de Avaliação (Plano de Manutenção))|---
 |Templates da Gerência de Projeto|Presente|Arquivos ["TEMPLATE-Plano-de-Projeto-(SCRUM).md"](TEMPLATE Plano de Projeto (SCRUM)), ["TEMPLATE-Relatório-de-Monitoramento.md"](TEMPLATE Relatório de Monitoramento), ["TEMPLATE-Agenda-de-Reunião.md"](TEMPLATE Agenda de Reunião), ["TEMPLATE-Ata-de-Reunião.md"](TEMPLATE Ata de Reunião)|---
 |Templates da Gerência de Configuração|Presente|Arquivos ["TEMPLATE-Plano-de-Gerenciamento-de-Configuração.md"](TEMPLATE Plano de Gerenciamento de Configuração), ["TEMPLATE-Auditoria-de-Configuração.md"](TEMPLATE Auditoria de Configuração)|---
 |Templates da Engenharia de Requisitos e Arquitetura|Presente|Arquivos ["TEMPLATE-Documento-de-Especificação-de-Objetivos-e-Requisitos-(EOR).md"](TEMPLATE Documento de Especificação de Objetivos e Requisitos (EOR)), ["TEMPLATE-Documento-de-Arquitetura-de-Software.md"](TEMPLATE Documento de Arquitetura de Software)|---
@@ -88,12 +88,8 @@ Abaixo segue a relação de todos os artefatos e os resultados da auditoria para
 |----------|-----------|-------------|------------|
 |*Product Backlog*|Presente|*Label* ["product backlog"](https://github.com/gabrielaimeeg/DroidMetronome/labels/product backlog)|Contém as histórias de usuário (Caso de Uso) do sistema para a Sprint 1.
 |*Sprint Backlog*|Presente|*Label* ["sprint backlog"](https://github.com/gabrielaimeeg/DroidMetronome/labels/sprint backlog)|Contém as tarefas (*tasks*) definidas para a *Sprint*.
-|Solicitações de Mudança e Análises de mudança|***Ausente***|---|Vide [item 3.3](#3-comentários-adicionais) do documento.
+|Solicitações de Mudança e Análises de mudança|Presente|*Label* ["solicitação de mudança"](https://github.com/gabrielaimeeg/DroidMetronome/labels/solicitação de mudança)|Contém o registro das atividades de Manutenção de software no projeto.
 
 3. Comentários Adicionais
 -------------------------
 3.1. Não existem relatórios de resultados para Testes de Software em "V&V no código fonte" pelo fato que foram feitos apenas testes manuais no aplicativo. O responsável pela Verificação & Validação alegou ter dificuldades em Testes em aplicativos Android e falta de tempo para executá-los.
-
-3.2. Não foram realizadas atividades de Garantia da Qualidade (GQA) por falta de tempo.
-
-3.3. Não foram realizadas atividades de Manutenção pois foi definido no Plano de Manutenção que elas seriam realizadas após o lançamento da primeira versão do *software* (primeira *baseline*).
