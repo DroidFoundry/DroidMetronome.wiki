@@ -18,6 +18,7 @@
  * **Procedimentos**
     * [Auditoria de Configuração 01 (Scrum Sprint 1)](Auditoria de Configuração 01 (Scrum Sprint 1))
     * [Auditoria de Configuração 02 (Scrum Sprint 2)](Auditoria de Configuração 02 (Scrum Sprint 2))
+    * [Auditoria de Configuração 03 (Scrum Sprint 3)](Auditoria de Configuração 03 (Scrum Sprint 3))
 
 ### Engenharia de Requisitos e Arquitetura
  * **Planejamento**
