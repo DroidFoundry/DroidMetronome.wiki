@@ -1,4 +1,7 @@
 <!-- Template de Documento de controle e correção versão em Markdown-->
+Este template foi DESCONTINUADO a partir do dia 16 de junho de 2015.
+===============
+
 \<Nome do Projeto\>
 ===================
 
