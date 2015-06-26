@@ -114,7 +114,7 @@ As atividades de manutenção terão início assim que as primeiras funcionalida
 
 Alterações em funcionalidade já feitas devem ser acionadas pelo Documento de Solicitação de Mudança, iniciando a manutenção; seu término só poderá ser medido após a análise do pedido e a estimativa de duração for determinada.
 
-As primeiras funcionalidades serão entregues no dia 18/05, final da primeira sprint e, consequentemente, o início da manutenção.
+As datas de entregas de cada mudança são determinadas na etapa de planejamento da mudança, uma vez que depende do tipo, tempo, custo, equipe e tamanho da mudança.
 
 ## 6. Descrição das Atividades
 
@@ -130,7 +130,7 @@ A manutenção em conjunto com a Gerência de Configuração e a Gerência de Pr
 Tais decisões são realizadas com reuniões entre os integrantes do comitê e todos os integrantes da equipe devem ser avisados caso a decisão de não implementação seja feita. Após o fim desta atividade poderão ocorrer duas possíveis atividades: Planejar Mudança ou Registro de Inviabilidade.
 
 ### 6.2.1 Planejar Mudança
-O objetivo desta atividade é elaborada com base em como será implementada a mudança solicitada, ela deverá ser analisada para extrair quais os artefatos referentes a modificação, além disso deverão ser analisados os riscos, impactos, custos e viabilidade das mudanças a serem implementadas.
+O objetivo desta atividade é elaborada com base em como será implementada a mudança solicitada, ela definirá os responsáveis pela mudança e suas tarefas, sendo definido o papel de cada integrante e qual ou quais artefatos fica(m) responsável(veis) por cada integrante. A fase de planejamento também define as datas de entrega das tarefas e dos artefatos.
 
 ### 6.2.2 Registro de Inviabilidade
 Existem dois possíveis cenários para uma mudança ser considerada inviável:
