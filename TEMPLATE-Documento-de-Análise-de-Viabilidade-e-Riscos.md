@@ -24,103 +24,74 @@ Documento de Viabilidade e Riscos
 
 ## 1. Introdução
 
-*[A introdução do Plano de Gerenciamento de Configuração  oferece uma visão geral de todo o documento. Ela inclui a finalidade, o escopo, as definições, os acrônimos, as abreviações, as referências e uma visão geral deste Plano de Gerenciamento de Configuração.]*
+*[Uma análise de viabilidade e riscos oferece uma visão geral de um problema reportado. Ela inclui a forma utilizada na avaliação bem como as técnicas e etapas utilizadas para a sua correção.]*
 
-### 1.1 Finalidade
+## 2. Análise de viabilidade e riscos
 
-*[Especifique a finalidade deste Plano de Gerenciamento de Configuração.]*
+### 2.1 Análise para código fonte
 
-### 1.2 Escopo
+*[A classificação de viabilidade verifica a viabilidade de uma mudança com base em atributos previamente estabelecidos, cada atributo possui um critério de avaliação que é utilizado para a adequação, o valor estipulado para a realização da mudança definido no waffle.io é obtido com uma métrica aonde no final o produto entre os atributos será definido como Viável, parcialmente viável, inviável ou atrasado.]*
 
-*[Uma breve descrição do escopo deste Plano de Gerenciamento de Configuração; o modelo ao qual ele está associado e tudo o que é afetado ou influenciado por este documento.]*
+*[Não é necessário realizar o resto da analise de viabilidade caso a mudança requerida seja classificada como OPCIONAL pois ela já será considerada VIÁVEL.]*
 
-### 1.3 Definições, Acrônimos e Abreviações
+| Atributo quanto ao risco no produto          | Definição |Valor   |
+|----------------------------------------|------|--------|
+|    Mudança em funções **essenciais**   | Função cuja existência é de vital importância para o produto     |   3    |
+|    Mudança em funções **secundárias**  | Função cuja existência é importante para o produto porém a sua falta não afeta a qualidade do sistema      |   2    |
+|    Mudança em funções **opcionais**    | Uma modificação que afeta áreas triviais no produto     |   2    |
 
-*[Esta subseção apresenta as definições de todos os termos, acrônimos e abreviações necessários para a correta interpretação do Plano de Gerenciamento de Configuração.  Essas informações podem ser fornecidas mediante referência ao Glossário do projeto.]*
+Resultado do atributo "Risco no produto" : *[O número que corresponde ao tipo da funcionalidade a ser modificada.]*
 
-### 1.4 Referências
+| Atributo quanto ao tempo necessário | Critério de avaliação | Valor da medida |
+|--------------------------|------------|---------|
+|    Curto                 | Entre 1 e 3 horas |  4   |
+|    Médio                 | Entre 4 e 7 horas |   3    |
+|    Longo                 | Acima de 7 horas |   2    |
+|    Atrasado              | Tempo expirado | 1 |
 
-*[Esta subseção apresenta uma lista completa de todos os documentos mencionados no Plano de Gerenciamento de Configuração. Identifique os documentos por título, número de relatório (se aplicável), data e organização responsável pela publicação. Especifique as fontes a partir das quais as referências podem ser obtidas. Essas informações podem ser fornecidas por um anexo ou outro documento.]*
+Resultado estipulado ao atributo "Tempo necessário" : *[O número que corresponde ao tempo gasto para a modificação.]*
 
-### 1.5 Visão Geral
-
-*[Esta subseção descreve o conteúdo restante do Plano de Gerenciamento de Configuração e explica como o documento está organizado.]*
-
-## 2. Gerenciamento de Configuração de Software
-
-### 2.1 Tipos de classificações
-
-#### 2.1.1 Quanto a viabilidade
-
-Classificação de viabilidade, cada atributo possui um valor aonde no final será definido como Viável, Parcialmente viável e inviável.
-
-| Atributo quanto ao tempo | Valor   |
-|--------------------------|---------|
-|    Longo                 |    4    |
-|    Médio                 |    3    |
-|    Curto                 |    1    |
-|    Atrasado              |   0.5   |
-
-Resultado do Atributo "Tempo" : 
-
-| Atributo quanto ao tipo de modificação | Valor   |
+| Atributo quanto ao tipo de modificação | Valor da medida |
 |----------------------------------------|---------|
-|    Corrigir funcionalidades            |    3    |
-|    Melhorar funcionalidades            |    2    |
-|    Acrescentar funcionalidade          |    1    |
+|    Correção (A funcionalidade não funciona conforme o esperado) |   3    |
+|    Melhoria (A funcionalidade será otimizada)  |   2    |
+|    Acréscimo (Uma nova funcionalidade será implementada) |   1    |
 
-Resultado do atributo "Tipo de modificação : 
+Resultado do atributo "Tipo de mudança : *[O número que corresponde ao tipo da mudança.]*
 
-| Atributo quanto ao risco               | Valor   |
-|----------------------------------------|---------|
-|    Modificação em funções essenciais   |    3    |
-|    Modificação em funções secundárias  |    2    |
-|    Modificação em funções opcionais    |    1    |
+|    Custo financeiro da mudança  | Critério de avaliação | Valor total |
+|----------------------------------|------|-------------|
+|    Sem custo                     |   0 R$   | 4 |
+|    Baixo custo                   | Abaixo de 1000 R$     |     3       |
+|    Médio custo                   | Entre de 1000 R$ e 1500 R$    |   2     |
+|    Alto custo                    | Entre de 1500 R$ e 20% do custo do projeto     |   1    |
+|    Altíssimo custo               | Acima de 20% do custo do projeto | 0 |
 
-Resultado do atributo "Risco" : 
+Resultado de "custo financeiro da mudança" :
 
-A classificação final é dada pelo produto dos resultados obtidos nos atributos acima.
+A classificação final é dada pelo produto dos resultados obtidos nos atributos acima, conforme a tabela abaixo:
 
 | Tipo de viabilidade                    | Valor total |
 |----------------------------------------|-------------|
-|    Viável                              |   9 - 36    |
-|    Parcialmente Viável                 |   2 - 8     |
-|    Inviável                            | abaixo de 2 |  
+|    Viável                              |   81 - 144    |
+|    Parcialmente Viável                 |   48 - 80     |
+|    Dificilmente Viável                 |   24 - 47    |
+|    Inviável                            | abaixo de 24 |  
 
-Resultado de viabilidade: 
+Resultado de viabilidade: *[Resultado final obtido pelo produto das medidas anteriores]*
 
-#### 2.1.2 Quanto aos custos
+### 2.2 Análise para documentação
 
-| Atributo quanto ao tipo de modificação | Valor |
-|----------------------------------------|-------|
-|    Corrigir funcionalidades            |  3    |
-|    Melhorar funcionalidades            |  2    |
-|    Acrescentar funcionalidade          |  1    |
+## 3. Análise de impacto
 
-Resultado do atributo "Tipo de modificação : 
+### Descrição da manutenção: 
 
-| Atributo quanto ao risco               | Valor   |
-|----------------------------------------|---------|
-|    Modificação em funções essenciais   |    3    |
-|    Modificação em funções secundárias  |    2    |
-|    Modificação em funções opcionais    |    1    |
+*[Mudanças que deverão ser realizadas para solucionar a mudança solicitada.]*
 
-Resultado do atributo "Risco" : 
+### Áreas modificadas: 
 
-A classificação final é dada pelo produto dos resultados obtidos nos atributos acima.
+*[Áreas que serão afetadas diretamente pela mudança.]*
 
-|    Tipo de custo                       | Valor total |
-|----------------------------------------|-------------|
-|    Alto custo                          |   9 - 4     |
-|    Médio custo                         |   2 - 3     |
-|    Baixo custo                         |     1       |
+### Outras áreas afetadas: 
 
-Resultado de custo :
-
-Manutenções com alto e médio custo devem implementar níveis de testes maiores, enquanto que manutenções de baixo custo devem implementar testes mais simples, voltado para as funções principais do teste, pois Manutenções com alto custo também necessitarão um intervalo de tempo maior.
-
-### 2.2 Análise de impacto
-
-* Descrição da manutenção: 
-* Áreas modificadas:
-* Outras áreas afetadas: [áreas que fazem referência as áreas modificadas]  
+*[Áreas que fazem referência as áreas modificadas.]*  
