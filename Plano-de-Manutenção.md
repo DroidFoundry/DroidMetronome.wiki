@@ -22,15 +22,16 @@ DroidMetronome
     * 6.5 [Revisão e aprovação](#65-revisão-e-aprovação)
 * 7. [Estrutura Analítica de Projeto](#7-estrutura-analítica-de-projeto)
 * 8. [Avaliação da Manutenção](#8-avaliação-da-manutenção)
-* 9. [Requisitos de Transição](#9-requisitos-de-transição)
-* 10. [Marcos de Transição](#10-marcos-de-transição)
+* 9. [Transição](#9-transição)
+    * 9.1 [Transição interna](#91-transição-interna)
+    * 9.2 [Transição externa](#92-transição-externa)
 
 Plano de Manutenção
 ------------------------------------
 
 ## 1. Introdução
 O plano de manutenção tem por objetivo controlaras mudanças realizadas de forma a gerar um produto com a máxima qualidade por meio de análise de viabilidade e riscos.
-Este plano foi desenvolvido com base nas normas de manutenção de software : ISO 1044, ISO 15504 e ISO 12207 (manutenção no ciclo de vida).
+Este plano foi desenvolvido com base nas normas de manutenção de software : ISO 15504 e ISO 12207 (manutenção no ciclo de vida).
 
 ### 1.1 Finalidade
 O objetivo do processo de manutenção é gerenciar as modificações no projeto ,de forma a garantir a máxima qualidade do produto.
@@ -46,14 +47,13 @@ Deverá ser possível definir tipos diferentes de compassos, definir velocidade 
 * Erro e engano: Uma definição incorreta de passo, processo ou dado de ocorrência humana.
 * Defeito:  Uma definição incorreta de passo, processo ou dado em um programa.
 * Falha:  Incapacidade de um produto realizar uma função, ou de desempenhá-la dento de limites predefinidos.
-* Manutenção: Modificação no produto ,software, podendo ser desde a correção de um defeito á implementação de novas funcionalidades.
+* Manutenção: Modificações no geral, sejam elas em software ou artefatos de processo, podendo ser desde a correção de um defeito, implementação de novas funcionalidades, entrada de um novo membro ou mudanças em planos de processo.
 * Release: Descrição simples de todas as modificações realizadas durante uma etapa de manutenção.
 
 ### 1.4 Referências
 Templates dos documentos utilizados e gerados:
 * [Template - Plano de manutenção](https://github.com/gabrielaimeeg/DroidMetronome/wiki/TEMPLATE%20Plano%20de%20Manuten%C3%A7%C3%A3o)
 * [Template - Documento de solicitação de mudança](https://github.com/gabrielaimeeg/DroidMetronome/wiki/TEMPLATE%20Documento%20de%20Solicita%C3%A7%C3%A3o%20de%20Mudan%C3%A7a)
-* [Template - Documento de controle e correção](https://github.com/gabrielaimeeg/DroidMetronome/wiki/TEMPLATE%20Documento%20de%20Controle%20e%20Corre%C3%A7%C3%A3o)
 * [Template - Documento de análise de viabilidade e riscos](https://github.com/gabrielaimeeg/DroidMetronome/wiki/TEMPLATE%20Documento%20de%20An%C3%A1lise%20de%20Viabilidade%20e%20Riscos)
 * [Template - Notas de release](https://github.com/gabrielaimeeg/DroidMetronome/wiki/TEMPLATE%20Notas%20de%20Release)
 * [Template - Documento de migração](https://github.com/gabrielaimeeg/DroidMetronome/wiki/TEMPLATE%20Documento%20de%20Migra%C3%A7%C3%A3o )
@@ -61,8 +61,7 @@ Templates dos documentos utilizados e gerados:
 ### 1.5 Visão Geral da Manutenção
 A manutenção inicia com o preenchimento do Documento de Solicitação de Mudanças.
 
-A viabilidade da mudança pedida será avaliada e seus riscos levantados, todos registrados no Documento de Análise 
-de Viabilidade e Riscos em que ,caso esta seja reprovada, uma nota é gerada avisando os interessados de que não será possível a realização do pedido. Em caso de aprovação, inicia-se a etapa do planejamento, em que os efeitos colaterais da mudança são avaliados e sua realização é elaborada.
+A viabilidade da mudança pedida será avaliada e seus riscos levantados, todos registrados no Documento de Análise de Viabilidade e Riscos em que ,caso esta seja reprovada, uma nota é gerada avisando os interessados de que não será possível a realização do pedido. Em caso de aprovação, inicia-se a etapa do planejamento, em que os efeitos colaterais da mudança são avaliados e sua realização é elaborada.
 
 Após a etapa de planejamento, a mudança é implementada no produto. 
 
@@ -97,7 +96,6 @@ Papéis:
 * Implementar modificações. 
 * Documentar alterações feitas para a criação das notas de release.
 
-
 ## 3. Estimativas e Análise de Recursos
 Para a implementação do processo de manutenção ,serão necessárias o uso de ferramentas para auxiliar os envolvidos no desenvolvimento da atividade ,tais como: 
 
@@ -112,9 +110,9 @@ Para a implementação do processo de manutenção ,serão necessárias o uso de
 Além do comprometimento e interesse de toda a equipe envolvida.
 
 ## 4. Componentes do Processo
-* Identificar e analisar todos os problemas e as manutenções necessárias ao sistema
-* Executar modificação planejada no sistema
-* Realizar testes com o objetivo de revisar e aprovar a manutenção.
+* Identificar e analisar todos os problemas e as mudanças necessárias para a sua solução no processo/produto.
+* Executar mudanças planejadas no processo/produto.
+* Realizar testes no produto, no caso de código-fonte, com o objetivo de revisar e concluir a manutenção.
 
 ## 5. Cronograma, Datas e Prazos
 As atividades de manutenção terão início assim que as primeiras funcionalidades forem entregues, ou seja, primeira versão do produto concluída.
@@ -128,7 +126,7 @@ As primeiras funcionalidades serão entregues no dia 18/05, final da primeira sp
 ### 6.1. Criar Plano de Manutenção
 O objetivo desta atividade é gerar uma estrutura que servirá de guia para o desenvolvimento da manutenção, o Plano de Manutenção.
 
-O Plano de Manutenção consiste em um documento que deverá especificar todas as etapas que deverão ser feitas durante o projeto, este artefatos será gerado pelo Gerente de Manutenção e será apresentado a todos os envolvidos, conforme o especificado no [Plano de Gerencia de Configuração](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Ger%C3%AAncia%20de%20Configura%C3%A7%C3%A3o).
+O Plano de Manutenção consiste em um documento que deverá especificar todas as etapas que deverão ser feitas no projeto durante a etapa de manutenção, estes artefatos serão gerados pelo Gerente de Manutenção e serão apresentados a todos os envolvidos, conforme o especificado no [Plano de Gerencia de Configuração](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Ger%C3%AAncia%20de%20Configura%C3%A7%C3%A3o).
 
 ### 6.2 Aprovar Mudança
 O inicio desta atividade ocorrerá quando uma mudança for solicitada por meio de Issues do gitHub.
@@ -137,9 +135,13 @@ A manutenção em conjunto com a gerencia de configuração formam o [comitê de
 Tais decisões são realizadas com reuniões entre os stakeholders e o cliente deve ser avisado caso a decisão de não implementação seja feita. Após o fim desta atividade poderão ocorrer duas possíveis atividades: Planejar Mudança ou Registro de Inviabilidade.
 
 ### 6.2.1 Planejar Mudança
-O objetivo desta atividade é elaborada como será implementada a mudança solicitada, a mudança deverá ser analisada para extrair quais as funcionalidades referentes a modificação, além disso deverão ser analisados os riscos, impactos, custos e viabilidade de cada funcionalidade a ser implementada.
+O objetivo desta atividade é elaborada com base em como será implementada a mudança solicitada, ela deverá ser analisada para extrair quais os artefatos referentes a modificação, além disso deverão ser analisados os riscos, impactos, custos e viabilidade das mudanças a serem implementadas.
 
 ### 6.2.2 Registro de Inviabilidade
+Existem dois possíveis cenários para uma mudança ser considerada inviável:
+* Não foi possível compreender a mudança solicitada.
+* A mudança solicitada foi analisada e considerada inviável.
+
 Caso uma mudança solicitada seja considerada inviável o solicitante deverá ser notificado e a solicitação armazenada para fins de controle.
 
 ### 6.3 Executar Mudança
@@ -152,7 +154,7 @@ O objetivo desta atividade é analisar o resultado da modificação e garantir q
 Após o término e aprovação da implementação, a modificação é revisada e armazenada para fins de controle.
 
 ## 7. Estrutura Analítica de Projeto(EAP)
-A estrutura análitica do projeto para a manutenção está dentro da EAD geral no tópico 8.![EAP geral](https://raw.githubusercontent.com/gabrielaimeeg/DroidMetronome/master/Projeto/anexos/DroidMetronome_Estrutura%20anal%C3%ADtica%20do%20projeto%20-%20EAP.png)
+A estrutura análitica do projeto para a manutenção está dentro da EAP geral no tópico 8.![EAP geral](https://raw.githubusercontent.com/gabrielaimeeg/DroidMetronome/master/Projeto/anexos/DroidMetronome_Estrutura%20anal%C3%ADtica%20do%20projeto%20-%20EAP.png)
 
 ## 8. Avaliação de Manutenção
 Para a avaliação da manutenção as métricas usadas serão as de "Quantidade de Manutenções Corretivas Aplicadas" e "Análise de Manutenibilidade Pós-Manutenção". 
@@ -165,10 +167,10 @@ Métricas :
 **X= Sum(Tempo Modificação/Tamanho Modificação)/Qntd Modificações Realizadas**.
 Ou seja, X será a soma da divisão do tempo gasto pela implementação da modificação pelo tamanho dela, dividido pela quantidade de modificações totais realizadas(Fórmula retirada da ISO 9126-2).
 
-## 9. Requisitos de Transição
-Para uma transição ocorrer, ela deve satisfazer os requisitos abaixo:
-* Uma mudança implementada e avaliada em ambiente de desenvolvimento.
-* Uma baseline do projeto após a implementação da mudança.
+## 9. Transição
 
-## 10. Marcos de Transição
-Os marcos da manutenção serão representados por baselines, que serão criadas no final da implementação de cada manutenção; independente do tipo de mudança que foi implementado. As baselines deverão estar armazenadas no GitHub e acessível a todos envolvidos.
+### 9.1 Transição interna
+Uma transição interna ocorre durante todo o ciclo de vida do projeto. São ciclos de manutenção que podem ocorrer semanalmente a medida que novas mudanças são solicitadas, como definido no CCB presente dentro do [!plano de gerência de configuração](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Ger%C3%AAncia%20de%20Configura%C3%A7%C3%A3o#322-comit%C3%AA-de-controle-de-mudan%C3%A7a-ccb).
+
+### 9.2. Transição externa
+A transição externa é uma fase do ciclo de vida do produto que começa após a criação da baseline da primeira versão estável do produto (DroidMetronome 1.0.0).
