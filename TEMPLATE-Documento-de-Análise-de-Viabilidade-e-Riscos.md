@@ -62,7 +62,7 @@ Resultado do atributo "Tipo de mudança : *[O número que corresponde ao tipo da
 |    Custo financeiro da mudança  | Critério de avaliação | Valor total |
 |----------------------------------|------|-------------|
 |    Sem custo                     |   0 R$   | 4 |
-|    Baixo custo                   | Abaixo de 1000 R$     |     3       |
+|    Baixo custo                   | Entre de 1 R$ e 1000 R$     |     3       |
 |    Médio custo                   | Entre de 1000 R$ e 1500 R$    |   2     |
 |    Alto custo                    | Entre de 1500 R$ e 20% do custo do projeto     |   1    |
 |    Altíssimo custo               | Acima de 20% do custo do projeto | 0 |
@@ -118,6 +118,11 @@ A classificação final é dada pelo produto dos resultados obtidos nos atributo
 
 Resultado de viabilidade: *[Resultado final obtido pelo produto das medidas anteriores]*
 
+### 2.3 Análise para questões de projeto
+
+*[Esta análise será feita para assuntos recorrentes ao projeto, entretanto que não possuam ligações diretas com artefatos produzidos no processo e/ou produto. Como por exemplo a entrada ou saída de um membro na equipe.]*
+
+*[Será feita uma breve análise a respeito das áreas e artefatos que serão afetados. Em seguida essa análise será descrita juntamente com o tópico "Descrição da manutenção" presente na seção 3 "Análise de impacto".]*
 
 ## 3. Análise de impacto
 
