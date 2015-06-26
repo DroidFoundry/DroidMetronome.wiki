@@ -111,7 +111,9 @@ A classificação final da Análise de Viabilidade e Riscos é dada pelo produto
 | Correção (O artefato não está de acordo com normas e/ou PDS, ou apresenta erros graves) |   2    |
 | Otimização (O artefato será melhorado)  |   1    |
 
-Resultado do atributo "Tipo de retificação : *[O número que corresponde ao tipo da mudança.]*
+##### Resultado do atributo "Tipo de retificação : *[O número que corresponde ao tipo da mudança.]*
+
+#### Atributo 3: Tempo necessário
 
 | Atributo quanto ao tempo necessário | Critério de avaliação | Valor da medida |
 |--------------------------|------------|---------|
@@ -120,7 +122,9 @@ Resultado do atributo "Tipo de retificação : *[O número que corresponde ao ti
 |    Longo                 | Acima de 7 horas |   2    |
 |    Atrasado              | Tempo expirado | 1 |
 
-Resultado estipulado ao atributo "Tempo necessário" : *[O número que corresponde ao tempo gasto para a modificação.]*
+##### Resultado estipulado ao atributo "Tempo necessário" : *[O número que corresponde ao tempo gasto para a modificação.]*
+
+#### Classificação final
 
 A classificação final é dada pelo produto dos resultados obtidos nos atributos acima, conforme a tabela abaixo:
 
@@ -130,7 +134,7 @@ A classificação final é dada pelo produto dos resultados obtidos nos atributo
 |    Parcialmente Viável                 |   4 - 11     |
 |    Inviável                            | abaixo de 4 |  
 
-Resultado de viabilidade: *[Resultado final obtido pelo produto das medidas anteriores]*
+##### Resultado de viabilidade: *[Resultado final obtido pelo produto das medidas anteriores]*
 
 ### 2.3. Análise para questões de projeto
 
