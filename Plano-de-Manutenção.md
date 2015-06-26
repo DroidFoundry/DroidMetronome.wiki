@@ -169,8 +169,10 @@ Ou seja, X será a soma da divisão do tempo gasto pela implementação da modif
 
 ## 9. Transição
 
+A transição dentro do processo de manutenção pode ser classificada de duas formas:
+
 ### 9.1 Transição interna
-Uma transição interna ocorre durante todo o ciclo de vida do projeto. São ciclos de manutenção que podem ocorrer semanalmente a medida que novas mudanças são solicitadas, como definido no CCB presente dentro do [!plano de gerência de configuração](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Ger%C3%AAncia%20de%20Configura%C3%A7%C3%A3o#322-comit%C3%AA-de-controle-de-mudan%C3%A7a-ccb).
+Uma transição interna ocorre durante todo o ciclo de vida do projeto. São ciclos de manutenção que podem ocorrer semanalmente a medida que novas mudanças são solicitadas, como definido no CCB presente dentro do [plano de gerência de configuração](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Ger%C3%AAncia%20de%20Configura%C3%A7%C3%A3o#322-comit%C3%AA-de-controle-de-mudan%C3%A7a-ccb). As atividades de manutenção, tais como manutenções corretivas e perfectivas em artefatos de software, podem ser realizadas logo após o autor do determinado artefato terminar de elaborar todo ou parte deste.
 
 ### 9.2. Transição externa
 A transição externa é uma fase do ciclo de vida do produto que começa após a criação da baseline da primeira versão estável do produto (DroidMetronome 1.0.0).
