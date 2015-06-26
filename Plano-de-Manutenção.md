@@ -9,7 +9,7 @@ DroidMetronome
     * 1.4 [Referências](#14-referências)
     * 1.5 [Visão Geral da Manutenção](#15-visão-geral-da-manutenção)
 * 2. [Equipe e Papéis](#2-equipe-e-papéis)
-* 3. [Estimativas e Análise de Recursos](#3-estimativas e análise de recursos)
+* 3. [Ferramentas e recursos](#3-ferramentas-e-recursos)
 * 4. [Componentes do Processo](#4-componentes-do-processo)
 * 5. [Cronograma, Datas e Prazos](#5-cronograma,-datas-e-prazos)
 * 6. [Descrição das Atividades](#6-descrição-das-atividades)
@@ -91,7 +91,7 @@ Papéis:
 * Implementar modificações.
 * Documentar alterações feitas para a criação das notas de release.
 
-## 3. Estimativas e Análise de Recursos
+## 3. Ferramentas e Recursos
 Para a implementação do processo de manutenção ,serão necessárias o uso de ferramentas para auxiliar os envolvidos no desenvolvimento da atividade ,tais como:
 
 | Nome da ferramenta | Utilidade |
