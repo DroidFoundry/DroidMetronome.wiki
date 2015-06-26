@@ -171,4 +171,5 @@ Uma transição interna ocorre durante todo o ciclo de vida do projeto. São cic
 A transição externa é uma fase do ciclo de vida do produto que começa após a criação da baseline da primeira versão estável do produto (DroidMetronome 1.0.0). São pequenas iterações do processo de desenvolvimento de software inteiro que acontecem para atender possíveis novas solicitações de mudança, podendo ser mudanças corretivas ou perfectivas.
 
 ## 10. Marcos de Transição
-*[Definir de forma explícita quais e quando serão feitos os marcos da trasição.]*
+Os marcos de transição interna são os commits que implementam mudanças (commit que referencia uma issue). 
+O marco de transição externa é o lançamento de uma nova versão de patch do produto de software.
