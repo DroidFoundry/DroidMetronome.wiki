@@ -30,11 +30,11 @@ Plano de Manutenção
 ------------------------------------
 
 ## 1. Introdução
-O plano de manutenção tem por objetivo controlaras mudanças realizadas de forma a gerar um produto com a máxima qualidade por meio de análise de viabilidade e riscos.
+O plano de manutenção tem por objetivo controlar as mudanças realizadas de forma a gerar um produto com a máxima qualidade por meio de análise de viabilidade e riscos.
 Este plano foi desenvolvido com base nas normas de manutenção de software : ISO 15504 e ISO 12207 (manutenção no ciclo de vida).
 
 ### 1.1 Finalidade
-O objetivo do processo de manutenção é gerenciar as modificações no projeto ,de forma a garantir a máxima qualidade do produto.
+O objetivo do processo de manutenção é fornecer suporte de baixo custo para o software e seus entregáveis.
 
 ### 1.2 Escopo
 Um metrônomo é um relógio que mede o tempo andamento musical produzindo pulsos de duração regular, ele pode ser utilizado para fins de estudo ou interpretação musical. O projeto visa a produção de um metrônomo eletrônico em formato de aplicativo para celulares Android. Produto direcionado para músicos, cujo o problema é solucionar o treinamento, aprendizado e execução de músicas com um padrão desejável.
