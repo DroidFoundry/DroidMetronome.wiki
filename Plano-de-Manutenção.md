@@ -124,10 +124,10 @@ O objetivo desta atividade é gerar uma estrutura que servirá de guia para o de
 O Plano de Manutenção consiste em um documento que deverá especificar todas as etapas que deverão ser feitas no projeto durante a etapa de manutenção, estes artefatos serão gerados pelo Gerente de Manutenção e serão apresentados a todos os envolvidos, conforme o especificado no [Plano de Gerencia de Configuração](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Ger%C3%AAncia%20de%20Configura%C3%A7%C3%A3o).
 
 ### 6.2 Aprovar Mudança
-O inicio desta atividade ocorrerá quando uma mudança for solicitada por meio de *issues* do GitHub.
-A manutenção em conjunto com a gerencia de configuração formam o [comitê de controle de mudança (CCB)](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Ger%C3%AAncia%20de%20Configura%C3%A7%C3%A3o#322-comit%C3%AA-de-controle-de-mudan%C3%A7a-ccb) que tem por objetivo, analisar e decidir, com base na viabilidade na realização da mudança, se esta será ou não implementada.
+O inicio desta atividade ocorrerá quando uma mudança for solicitada por meio de uma nova *issue* no repositório do projeto no [GitHub](https://github.com/gabrielaimeeg/DroidMetronome/issues).
+A manutenção em conjunto com a Gerência de Configuração e a Gerência de Projeto formam o [Comitê de Controle de Mudança (CCB)](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Ger%C3%AAncia%20de%20Configura%C3%A7%C3%A3o#322-comit%C3%AA-de-controle-de-mudan%C3%A7a-ccb) que tem por objetivo, analisar e decidir, com base na viabilidade na realização da mudança, se esta será ou não implementada.
 
-Tais decisões são realizadas com reuniões entre os stakeholders e o cliente deve ser avisado caso a decisão de não implementação seja feita. Após o fim desta atividade poderão ocorrer duas possíveis atividades: Planejar Mudança ou Registro de Inviabilidade.
+Tais decisões são realizadas com reuniões entre os integrantes do comitê e todos os integrantes da equipe devem ser avisados caso a decisão de não implementação seja feita. Após o fim desta atividade poderão ocorrer duas possíveis atividades: Planejar Mudança ou Registro de Inviabilidade.
 
 ### 6.2.1 Planejar Mudança
 O objetivo desta atividade é elaborada com base em como será implementada a mudança solicitada, ela deverá ser analisada para extrair quais os artefatos referentes a modificação, além disso deverão ser analisados os riscos, impactos, custos e viabilidade das mudanças a serem implementadas.
@@ -135,9 +135,9 @@ O objetivo desta atividade é elaborada com base em como será implementada a mu
 ### 6.2.2 Registro de Inviabilidade
 Existem dois possíveis cenários para uma mudança ser considerada inviável:
 * Não foi possível compreender a mudança solicitada.
-* A mudança solicitada foi analisada e considerada inviável.
+* A mudança solicitada foi analisada e considerada **inviável**.
 
-Caso uma mudança solicitada seja considerada inviável o solicitante deverá ser notificado e a solicitação armazenada para fins de controle.
+Caso uma mudança solicitada seja considerada inviável o solicitante deverá ser notificado e a solicitação armazenada para fins de controle (*issue* fechada).
 
 ### 6.3 Executar Mudança
 Está atividade é responsável pela implementação da modificação solicitada, é nela em que se realiza atividade "Monitoramento" paralelamente, de forma que desvios localizados na implementação sejam corrigidos.
@@ -146,7 +146,7 @@ Está atividade é responsável pela implementação da modificação solicitada
 O objetivo desta atividade é analisar o resultado da modificação e garantir que está está sendo executada como planejado.
 
 ### 6.5 Revisão e Aprovação
-Após o término e aprovação da implementação, a modificação é revisada e armazenada para fins de controle.
+Após o término e aprovação da implementação, a modificação é revisada e armazenada para fins de controle (a *issue* de solicitação de mudança correspondente à mudança é "fechada").
 
 ## 7. Estrutura Analítica de Projeto(EAP)
 A estrutura análitica do projeto para a manutenção está dentro da EAP geral no tópico 8.![EAP geral](https://raw.githubusercontent.com/gabrielaimeeg/DroidMetronome/master/Projeto/anexos/DroidMetronome_Estrutura%20anal%C3%ADtica%20do%20projeto%20-%20EAP.png)
@@ -160,7 +160,7 @@ Métricas :
 * A medida que essas *issues* aumentarem no repositório, menor será o índice de qualidade do produto desenvolvido. Essa métrica auxiliará na noção de qualidade dos produtos que estão sofrendo manutenção.
 * A segunda métrica ajudará a verificar se a complexidade do produto está crescendo conforme a manutenção é feita e deverá ser levantada a cada manutenção realizada:
 **X= Sum(Tempo Modificação/Tamanho Modificação)/Qntd Modificações Realizadas**.
-Ou seja, X será a soma da divisão do tempo gasto pela implementação da modificação pelo tamanho dela, dividido pela quantidade de modificações totais realizadas(Fórmula retirada da ISO 9126-2).
+Ou seja, X será a soma da divisão do tempo gasto pela implementação da modificação pelo tamanho dela, dividido pela quantidade de modificações totais realizadas (Fórmula retirada da ISO 9126-2).
 
 ## 9. Transição
 
