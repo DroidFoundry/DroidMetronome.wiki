@@ -45,7 +45,8 @@ O objetivo do processo de manutenção é fornecer suporte de baixo custo para o
 * Defeito:  Uma definição incorreta de passo, processo ou dado em um programa.
 * Falha:  Incapacidade de um produto realizar uma função, ou de desempenhá-la dento de limites predefinidos.
 * Manutenção: Modificações no geral, sejam elas em software ou artefatos de processo, podendo ser desde a correção de um defeito, implementação de novas funcionalidades, entrada de um novo membro ou mudanças em planos de processo.
-* Release: Descrição simples de todas as modificações realizadas durante uma etapa de manutenção.
+* *Issues*: *issues* são uma ótima maneira de manter o controle de tarefas, melhorias e bugs em projetos de software. Eles são uma espécie de e-mail, exceto que eles podem ser compartilhados e discutidos com o resto da equipe. No nosso projeto, *issues* são usadas como *Documentos de Solicitação de Mudança*.
+* Notas de release: Descrição simples de todas as modificações realizadas durante uma etapa de desenvolvimento/manutenção do produto de software.
 
 ### 1.4 Referências
 Templates dos documentos utilizados e gerados:
@@ -57,15 +58,15 @@ Templates dos documentos utilizados e gerados:
 
 
 ### 1.5 Visão Geral da Manutenção
-A manutenção inicia com o preenchimento do Documento de Solicitação de Mudanças.
+A manutenção inicia com o recebimento de uma *issue* de Solicitação de Mudanças.
 
-A viabilidade da mudança pedida será avaliada e seus riscos levantados, todos registrados no Documento de Análise de Viabilidade e Riscos em que ,caso esta seja reprovada, uma nota é gerada avisando os interessados de que não será possível a realização do pedido. Em caso de aprovação, inicia-se a etapa do planejamento, em que os efeitos colaterais da mudança são avaliados e sua realização é elaborada.
+A viabilidade da mudança pedida será avaliada e seus riscos levantados, todos registrados no Documento de Análise de Viabilidade e Riscos (como um comentário da *issue*) em que, caso esta seja reprovada, uma nota é gerada avisando os interessados de que não será possível a realização do pedido. Em caso de aprovação, inicia-se a etapa do planejamento da mudança, em que os efeitos colaterais da mudança são avaliados e sua realização é elaborada.
 
 Após a etapa de planejamento, a mudança é implementada no produto.
 
-Deverão ser feitos testes unitários, de integração e de sistema no software após a implementação das mudanças e seus resultados documentados nos documentos de Verificação e Validação.
+Deverão ser feitos testes unitários, de integração, de sistema e de regressão no software após a implementação das mudanças e seus resultados documentados nos documentos de Verificação e Validação.
 
-Ao final, as notas de release deverão ser feitas e entregues ao usuário.
+Ao final, juntamente com a Gerência de Configuração, as notas de release deverão ser feitas e lançadas em uma nova *release* ao usuário.
 
 ## 2. Equipe e Papéis
 Gerente de Manutenção (GMN) :
@@ -73,22 +74,18 @@ Gerente de Manutenção (GMN) :
 
 Papéis:
 * Definir o plano de Manutenção.
-* Implementar modificações.
+* Analisar e implementar modificações.
 * Controlar o ambiente de desenvolvimento.
 * Divulgar notas de release.
 * Assegurar que os demais integrantes da equipe de manutenção não se desviem das políticas e dos procedimentos de manutenção.
 
 Mantenedores (MNT) :
 
-|            Nome             |            Email             |
-|-----------------------------|------------------------------|
-| Paulo de Oliveira Neto      | pauloesgyn@gmail.com         |
-| Pedro Henrique Silva Farias | pedrohenriquedrim@gmail.com  |
-| Gabriela Aimée Guimarães    | gabrielaimeeg@hotmail.com    |
-| Gustavo Moraes dos Santos   | gustavo_moraiss@hotmail.com  |
-| Hiago Augusto Koziel Rahmig | hiagokoziel100@gmail.com     |
-| Renan Ofugi Mikami          | renangyn2010@hotmail.com     |
-| Julliany Alves da Silva     | julianny.alves@hotmail.com   |
+|            Nome             |             Email             |
+|-----------------------------|-------------------------------|
+| Pedro Henrique Silva Farias | <pedrohenriquedrim@gmail.com> |
+| Gabriela Aimée Guimarães    | <gabrielaimeeg@hotmail.com>   |
+| Gustavo Moraes dos Santos   | <gustavo_moraiss@hotmail.com> |
 
 Papéis:
 * Implementar modificações.
@@ -99,11 +96,11 @@ Para a implementação do processo de manutenção ,serão necessárias o uso de
 
 | Nome da ferramenta | Utilidade |
 |--------------------|-----------|
-| Skype             | Comunicação|
-| Raidcall          | Comunicação|
-| Hangout           | Comunicação|
-| Android Studio    | Desenvolvimento|
-| Github            | Gerenciamento |
+| Skype              | Comunicação|
+| Hangout            | Comunicação|
+| Android Studio     | Desenvolvimento|
+| Github             | Gerenciamento de Configuração e de Projeto |
+| waffle.io          | Gerenciamento de Projeto |
 
 Além do comprometimento e interesse de toda a equipe envolvida.
 
@@ -127,7 +124,7 @@ O objetivo desta atividade é gerar uma estrutura que servirá de guia para o de
 O Plano de Manutenção consiste em um documento que deverá especificar todas as etapas que deverão ser feitas no projeto durante a etapa de manutenção, estes artefatos serão gerados pelo Gerente de Manutenção e serão apresentados a todos os envolvidos, conforme o especificado no [Plano de Gerencia de Configuração](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Ger%C3%AAncia%20de%20Configura%C3%A7%C3%A3o).
 
 ### 6.2 Aprovar Mudança
-O inicio desta atividade ocorrerá quando uma mudança for solicitada por meio de Issues do gitHub.
+O inicio desta atividade ocorrerá quando uma mudança for solicitada por meio de *issues* do GitHub.
 A manutenção em conjunto com a gerencia de configuração formam o [comitê de controle de mudança (CCB)](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Ger%C3%AAncia%20de%20Configura%C3%A7%C3%A3o#322-comit%C3%AA-de-controle-de-mudan%C3%A7a-ccb) que tem por objetivo, analisar e decidir, com base na viabilidade na realização da mudança, se esta será ou não implementada.
 
 Tais decisões são realizadas com reuniões entre os stakeholders e o cliente deve ser avisado caso a decisão de não implementação seja feita. Após o fim desta atividade poderão ocorrer duas possíveis atividades: Planejar Mudança ou Registro de Inviabilidade.
@@ -157,10 +154,10 @@ A estrutura análitica do projeto para a manutenção está dentro da EAP geral 
 ## 8. Avaliação de Manutenção
 Para a avaliação da manutenção as métricas usadas serão as de "Quantidade de Manutenções Corretivas Aplicadas" e "Análise de Manutenibilidade Pós-Manutenção".
 
-Os pedidos de correção de funcionalidades serão realizados nas "Issues" do GitHub, separadas pela tag "solicitação de mudança"; a quantidade de Issues com a tag "solicitação de mudança" representarão a quantidade de manutenções corretivas finalizadas no produto.
+Os pedidos de correção de funcionalidades serão realizados nas "*issues*" do GitHub, separadas pela tag "***solicitação de mudança***"; a quantidade de *issues* com a tag "solicitação de mudança" representarão a quantidade de manutenções corretivas finalizadas no produto.
 
 Métricas :
-* A medida que essas issues aumentarem no repositório, menor será o índice de qualidade do produto desenvolvido. Essa métrica auxiliará na noção de qualidade dos produtos que estão sofrendo manutenção.
+* A medida que essas *issues* aumentarem no repositório, menor será o índice de qualidade do produto desenvolvido. Essa métrica auxiliará na noção de qualidade dos produtos que estão sofrendo manutenção.
 * A segunda métrica ajudará a verificar se a complexidade do produto está crescendo conforme a manutenção é feita e deverá ser levantada a cada manutenção realizada:
 **X= Sum(Tempo Modificação/Tamanho Modificação)/Qntd Modificações Realizadas**.
 Ou seja, X será a soma da divisão do tempo gasto pela implementação da modificação pelo tamanho dela, dividido pela quantidade de modificações totais realizadas(Fórmula retirada da ISO 9126-2).
@@ -170,10 +167,10 @@ Ou seja, X será a soma da divisão do tempo gasto pela implementação da modif
 A transição dentro do processo de manutenção pode ser classificada de duas formas:
 
 ### 9.1 Transição interna
-Uma transição interna ocorre durante todo o ciclo de vida do projeto. São ciclos de manutenção que podem ocorrer semanalmente a medida que novas mudanças são solicitadas, como definido no CCB presente dentro do [plano de gerência de configuração](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Ger%C3%AAncia%20de%20Configura%C3%A7%C3%A3o#322-comit%C3%AA-de-controle-de-mudan%C3%A7a-ccb). As atividades de manutenção, tais como manutenções corretivas e perfectivas em artefatos de software, podem ser realizadas logo após o autor do determinado artefato terminar de elaborar todo ou parte deste.
+Uma transição interna ocorre durante todo o ciclo de vida do projeto. São ciclos de manutenção que podem ocorrer semanalmente a medida que novas mudanças são solicitadas no **CCB** (Comitê de Controle de Mudanças), definido dentro do [Plano de Gerência de Configuração](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Ger%C3%AAncia%20de%20Configura%C3%A7%C3%A3o#322-comit%C3%AA-de-controle-de-mudan%C3%A7a-ccb). As atividades de manutenção, tais como manutenções corretivas e perfectivas em artefatos de software, podem ser realizadas logo após o autor do determinado artefato terminar de elaborar todo ou parte deste.
 
 ### 9.2. Transição externa
-A transição externa é uma fase do ciclo de vida do produto que começa após a criação da baseline da primeira versão estável do produto (DroidMetronome 1.0.0).
+A transição externa é uma fase do ciclo de vida do produto que começa após a criação da baseline da primeira versão estável do produto (DroidMetronome 1.0.0). São pequenas iterações do processo de desenvolvimento de software inteiro que acontecem para atender possíveis novas solicitações de mudança, podendo ser mudanças corretivas ou perfectivas.
 
 ## 10. Marcos de Transição
 *[Definir de forma explícita quais e quando serão feitos os marcos da trasição.]*
