@@ -157,10 +157,8 @@ Para a avaliação da manutenção as métricas usadas serão as de "Quantidade 
 Os pedidos de correção de funcionalidades serão realizados nas "*issues*" do GitHub, separadas pela tag "***solicitação de mudança***"; a quantidade de *issues* com a tag "solicitação de mudança" representarão a quantidade de manutenções corretivas finalizadas no produto.
 
 Métricas :
-* A medida que essas *issues* aumentarem no repositório, menor será o índice de qualidade do produto desenvolvido. Essa métrica auxiliará na noção de qualidade dos produtos que estão sofrendo manutenção.
-* A segunda métrica ajudará a verificar se a complexidade do produto está crescendo conforme a manutenção é feita e deverá ser levantada a cada manutenção realizada:
-**X= Sum(Tempo Modificação/Tamanho Modificação)/Qntd Modificações Realizadas**.
-Ou seja, X será a soma da divisão do tempo gasto pela implementação da modificação pelo tamanho dela, dividido pela quantidade de modificações totais realizadas (Fórmula retirada da ISO 9126-2).
+*[A classificação de viabilidade verifica a viabilidade de uma mudança com base em atributos previamente estabelecidos, cada atributo possui um critério de avaliação que é utilizado para a adequação, o valor estipulado para a realização da mudança definido no [waffle.io](http://waffle.io/gabrielaimeeg/DroidMetronome) (parâmetro "Size") é obtido com uma métrica aonde no final o ****produto**** entre os atributos será definido como ****viável****, ****parcialmente viável****, ****Dificilmente viável**** e ****inviável****.]*
+As métricas estão estabelecidas no [Template de análise de riscos e viabilidade](https://github.com/gabrielaimeeg/DroidMetronome/wiki/TEMPLATE-Documento-de-An%C3%A1lise-de-Viabilidade-e-Riscos)
 
 ## 9. Transição
 
