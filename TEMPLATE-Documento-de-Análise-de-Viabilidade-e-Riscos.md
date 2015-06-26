@@ -2,22 +2,16 @@
 \<Nome do Projeto\>
 ===================
 
-*[Observação: O template a seguir é fornecido para uso com o Rational Unified Process (RUP). O texto exibido entre colchetes e em itálico foi incluído para orientar o autor e deve ser excluído antes da publicação do documento. Qualquer parágrafo inserido após esse estilo deverá ser definido automaticamente como normal.]*
+*[Observação: O template a seguir é adaptado a partir das normas ISO 15504 e ISO 12207, para uso dentro do processo de software da DroidFoundry. Todo texto escrito na seção 1 do documento inclusive o exibido entre colchetes e em itálico foi incluído para orientar o autor e não deve ser usado na estruturação da Issue. Os tópicos existentes na seção 2 deverão ser utilizados da forma que melhor se adeque a solicitação de mudança.]*
 
 Índice Analítico
 ----------------
 
 * 1. [Introdução](#1-introdução)
-    * 1.1 [Finalidade](#11-finalidade)
-    * 1.2 [Escopo](#12-escopo)
-    * 1.3 [Definições, Acrônimos e Abreviações](#13-definições-acrônimos-e-abreviações)
-    * 1.4 [Referências](#14-referências)
-    * 1.5 [Visão Geral](#15-visão-geral)
 * 2. [Análise de viabilidade e riscos](#2-análise-de-viabilidade-e-riscos)
-    * 2.1 [Tipos de classificações](#21-tipos-de-classificações)
-        * 2.1.1 [Quanto a viabilidade](#211-quanto-a-viabilidade)
-        * 2.1.1 [Quanto aos custos](#212-quanto-aos-custos)
-    * 2.2 [Análise de impacto](#22-análise-de-impacto)
+    * 2.1 [Análise para código fonte](#21-análise-para-código-fonte)
+    * 2.2 [Análise para documentação](#22-análise-para-documentação)
+    * 2.3 [Análise para questões de projeto](#23-análise-para-questões-de-projeto)
 
 Documento de Viabilidade e Riscos
 --------------------------------------
@@ -126,14 +120,14 @@ Resultado de viabilidade: *[Resultado final obtido pelo produto das medidas ante
 
 ## 3. Análise de impacto
 
-### Descrição da manutenção: 
+### Descrição da manutenção:
 
 *[Mudanças que deverão ser realizadas para solucionar a mudança solicitada.]*
 
-### Áreas modificadas: 
+### Áreas modificadas:
 
 *[Áreas que serão afetadas diretamente pela mudança.]*
 
-### Outras áreas afetadas: 
+### Outras áreas afetadas:
 
 *[Áreas que fazem referência as áreas modificadas.]*  
