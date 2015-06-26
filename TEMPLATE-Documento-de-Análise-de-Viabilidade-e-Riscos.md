@@ -19,11 +19,11 @@ Documento de Viabilidade e Riscos
 
 ## 1. Introdução
 
-*[Uma análise de viabilidade e riscos oferece uma visão geral de um problema/melhoria reportada por meio de issues do GitHub. Ela inclui a forma utilizada na avaliação bem como as técnicas e etapas utilizadas para a sua correção. A análise de vialibilidade e riscos é elaborada em um comentário na mesma *issue* de solicitação de mudança.]*
+*[Uma análise de viabilidade e riscos oferece uma visão geral de um problema/melhoria reportada por meio de issues do GitHub. Ela inclui a forma utilizada na avaliação bem como as técnicas e etapas utilizadas para a sua correção. A análise de vialibilidade e riscos é elaborada em um comentário na mesma* *issue* *de solicitação de mudança.]*
 
 ## 2. Análise de viabilidade e riscos
 
-*[A classificação de viabilidade verifica a viabilidade de uma mudança com base em atributos previamente estabelecidos, cada atributo possui um critério de avaliação que é utilizado para a adequação, o valor estipulado para a realização da mudança definido no [waffle.io](http://waffle.io/gabrielaimeeg/DroidMetronome) (parâmetro "Size") é obtido com uma métrica aonde no final o ****produto**** entre os atributos será definido como ****viável****, ****parcialmente viável****, ****Dificilmente viável**** e ****inviável****.]*
+*[A classificação de viabilidade verifica a viabilidade de uma mudança com base em atributos previamente estabelecidos, cada atributo possui um critério de avaliação que é utilizado para a adequação, o valor estipulado para a realização da mudança definido no [waffle.io](http://waffle.io/gabrielaimeeg/DroidMetronome) (parâmetro "Size") é obtido com uma métrica aonde no final o ****produto**** entre os atributos será definido como ***viável***, ***parcialmente viável***, ***Dificilmente viável*** e ***inviável***.]*
 
 ### 2.1. Análise para código fonte
 
