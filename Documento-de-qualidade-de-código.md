@@ -10,12 +10,20 @@ Documento de qualidade de código
    - [1.1 Objetivo](#11-objetivo)   
    - [1.2. Referências](#12-referências)   
 - [2. Regras de qualidade](#2-regras-de-qualidade)   
+   - [2.1. Nomes](#21-nomes)   
+   - [2.2. Funções](#22-funções)   
+   - [2.3. Comentários](#23-comentários)   
+   - [2.4. Formatação](#24-formatação)   
+   - [2.5. Objetos e estrutura de dados](#25-objetos-e-estrutura-de-dados)   
+   - [2.6. Classes](#26-classes)   
+   - [2.7. Tratamento de erros e limites](#27-tratamento-de-erros-e-limites)   
+   - [2.8. Concorrência](#28-concorrência)   
 
 <!-- /MDTOC -->
 
 ## 1. Introdução
 
-Este *Documento de qualidade de código* define o conjunto de regras e métricas que deverão ser utilizadas para a construção e manutenção do **DroidMetronome**.
+Este *Documento de qualidade de código* define o conjunto de regras e métricas que deverão ser utilizadas para a construção e manutenção deste software.
 
 ### 1.1 Objetivo
 
@@ -29,42 +37,57 @@ Com o objetivo de garantir a qualidade e padronização do código feito por tod
 <h6 id="cite-ref-2"/>
 ###### 2. GIGA. Java Code Conventions (em português). Disponível em: http://blog.desenvolvedor.org/java-code-conventions. Acesso em: 08 dez. 2016.
 
+<h6 id="cite-ref-3"/>
+###### 3. CamelCase – Wikipédia, a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/CamelCase. Acesso em: 08. dez. 2016.
 
 ## 2. Regras de qualidade
 
-#### Regra 1
-Constantes e “números mágicos” serão definidas no arquivo string.xml.
-##### Métrica de Validação
-O scanner do sonar não deverá identificar números mágicos.
-#### Regra 2
-Todos os métodos serão comentados seguindo o java doc e deverão ser especificados seus parâmetros de entrada e suas saídas.
-##### Métrica de Validação
-O scanner do sonar deverá identificar no mínimo 80% de documentação oficial em todos os arquivos exibidos em Public documented API.
-#### Regra 3
-Todos os métodos, incluindo  setters, deverão possuir validação para as suas entradas de forma a prevenir a propagação de erros.
-##### Métrica de Validação
-Durante a execução dos  casos de testes de unidade deverão ser testados entradas nulas e inválidas.
-#### Regra 4.1
-Classes “Gêmeas” (classes com exatamente a mesma estrutura) deverão ser transformadas em Enums ou deverão herdar de uma superclasse em comum.
-##### Métrica de Validação
-O scanner do sonar deverá identificar no máximo 5% de duplicidade no código.
-#### Regra 4.2
-Classes em comum deverão ser agrupadas por meio de uma interface  garantindo o baixo acoplamento das classes com o resto do código.
-##### Métrica de Validação
-O scanner do sonar deverá identificar no máximo 5% de duplicidade no código.
-#### Regra 5
-Cada classe deverá ser responsável por suas próprias funções (Padrão Strategy) de forma a garantir o baixo acoplamento e a alta coesão.
-#### Regra 6
-Interface gráfica deve utilizar o padrão Google Material Design
-#### Regra 7
-Os casos de testes definidos deverão possuir uma cobertura de no mínimo 90%.
-##### Métrica de Validação
-O scanner do sonar deverá identificar a existência dessa cobertura.
-#### Regra 8
-Bugs e vulnerabilidades de segurança NÃO serão tolerados.
-##### Métrica de Validação
-O scanner do sonar não deverá atribuir nenhum problema encontrado para as abas  Reliability e Security.
-#### Regra 9
-Odores de código só serão considerados se corresponderem a no máximo 0.5% do total de linhas do software.
-##### Métrica de Validação
-O scanner do sonar deverá identificar a existência dessa cobertura.
+### 2.1. Nomes
+
+* **Deve-se seguir apenas uma única língua para nomeação de variáveis e métodos em todo o código-fonte do software.**
+* **Deve-se seguir o padrão CamelCase[⁽³⁾](#cite-ref-3) para nomeação de variáveis e métodos em todo o código-fonte do software.**
+* **Deve-se escrever em UPPERCASE nomes de constantes em todo o código-fonte do software.**
+   * *Métrica de Validação*:
+      * O SonarQube deve identificar esse *code smell*.
+* **Constantes, textos no software e “números mágicos” devem ser definidos no arquivo [`strings.xml`](https://github.com/DroidFoundry/DroidMetronome/blob/master/app/src/main/res/values/strings.xml)**.
+   * *Métrica de Validação*:
+     * O SonarQube não deve identificar números mágicos.
+* **Nomes de classes devem ser substantivos comuns no singular.**
+* **Nomes de classes, variáveis e métodos não devem ter mais de 30 caracteres**.
+
+### 2.2. Funções
+
+* **Métodos não podem ter mais de 50 linhas de código.**
+* **Não deve ter elaboradas classes com trechos de código duplicados ou muito parecidos. Nesses casos, devem ser feitos *enums* (caso forem dados constantes) ou essas classes deverão herdar de uma superclasse em comum ou uma interface.**
+   * *Métrica de Validação*:
+     * O SonarQube deve identificar no máximo 5% de duplicidade no código.
+* **Classes com métodos em comum deverão ser agrupados por meio de uma Interface  garantindo o baixo acoplamento das classes com o resto do código.**
+  * *Métrica de Validação*:
+    * O SonarQube deve identificar no máximo 5% de duplicidade no código.
+
+### 2.3. Comentários
+
+* **Todos os métodos serão comentados seguindo o java doc e deverão ser especificados seus parâmetros de entrada e suas saídas.**
+   * *Métrica de Validação*:
+     * O SonarQube deve identificar no mínimo 80% de documentação oficial em todos os arquivos exibidos em Public documented API.
+
+### 2.4. Formatação
+
+### 2.5. Objetos e estrutura de dados
+
+### 2.6. Classes
+
+ * **Cada classe deve ter apenas métodos e variáveis que façam sentido no contexto daquela classe.**
+ * **Toda variável de classe deve ter o modificador `private`.**
+   * *Métrica de Validação*:
+     * O SonarQube deve identificar a existência de variáveis com modificadores `public`.
+
+### 2.7. Tratamento de erros e limites
+
+* **Todos os métodos, incluindo *setters*, deverão possuir validação para as suas entradas de forma a prevenir a propagação de erros.**
+   * *Métrica de Validação*:
+     * Durante a execução dos  casos de testes de unidade deverão ser testados entradas nulas e inválidas.
+* **Criar uma classe e/ou interface intermediando uma dependência (código de terceiros) e o código do software.**
+* **Bugs e vulnerabilidades de segurança não deverão ser propagados para a branch `master`.**
+
+### 2.8. Concorrência
