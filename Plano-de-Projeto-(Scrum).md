@@ -15,13 +15,14 @@ DroidMetronome
          * 5.2.1 [Metodologia](#521-metodologia)
          * 5.2.2 [Ciclo de Vida](#522-ciclo-de-vida)
     * 5.3. [Tarefas e Produtos de Trabalho](#53-tarefas-e-produtos-de-trabalho)
-    * 5.4. [Cronograma e Marcos](#54-cronograma-e-marcos)	
+    * 5.4. [Cronograma e Marcos](#54-cronograma-e-marcos)
     * 5.5 [Orçamento, Esforço e Custos](#55-orçamento,-esforço-e-custos)
     * 5.6 [Análise e Priorização de Riscos](#56-análise-e-priorização-de-riscos)
     * 5.7 [Necessidades, ambiente de trabalho, formas de coleta e armazenamento dos dados](#5-Necessidades,-ambiente-de-trabalho,-formas-de-coleta-e-armazenamento-dos-dados)
 * 6. [Planejamento da Comunicação](#6-Planejamento-da-Comunicação)
 * 7. [Equipe, Responsabilidades e Partes Interessadas](#7-Equipe,-Responsabilidades-e-Partes-Interessadas)
 * 8. [Aprovação do Plano de Projeto](#8-Aprovação-do-Plano-de-Projeto)
+
 
 1. Justificativas e Identificação do Projeto
 ---------------------------------------------------------
@@ -39,6 +40,7 @@ Um projeto pequeno, porém completo, foi a estratégia utilizada na escolha do s
 - [Relatório de Monitoramento 3(Sprint 2)](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Relat%C3%B3rio%20de%20Monitoramento%203)
 - [Relatório de Monitoramento 4(Sprint 3)](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Relat%C3%B3rio%20de%20Monitoramento%204)
 
+
 3. Escopo do Produto
 ---------------------
 
@@ -50,7 +52,7 @@ Um metrônomo, de forma geral, pode ser utilizado tanto por músicos profissiona
 
 Embora já existam produtos com a mesma proposta no mercado, o DroidMetronome® visa prover qualidade a quem optar por este aplicativo, além de cumprir com o objetivo acadêmico principal.
 
-![Casos de Uso](https://raw.githubusercontent.com/gabrielaimeeg/DroidMetronome/master/Projeto/anexos/DroidMetronome_Diagrama%20de%20caso%20de%20uso.png)
+![Casos de Uso](./Projeto/anexos/DroidMetronome_Diagrama de caso de uso.png)
 
 4. Não-Escopo
 -----------------------------
@@ -63,9 +65,9 @@ Não pertence ao escopo deste produto a criação de plataformas físicas altern
 
 Com o objetivo de acompanhar o andamento do projeto, serão elaborados Relatórios de Monitoramento, contemplando e relatando o andamento do cronograma, riscos, marcos, comunicações, desvios de custo e esforço, andamento das atividades e problemas relatados pelas partes durante o desenvolvimento do projeto.
 
-###5.2 Metodologia e Ciclo de Vida
+### 5.2 Metodologia e Ciclo de Vida
 
-####5.2.1 Metodologia
+#### 5.2.1 Metodologia
 
 A metodologia utilizada para o desenvolvimento será o Scrum. Neste, o projeto será divido em 3 (três) Sprints (uma iteração dentro do qual um conjunto de atividades deve ser executado), já que se trata de uma metodologia iterativa e incremental. As funcionalidades a serem implementadas serão selecionadas e mantidas em uma lista denominada Product Backlog.
 
@@ -73,7 +75,7 @@ Uma reunião de planejamento deve ser feita, na qual o Product Owner prioriza os
 
 Ao final de um Sprint, a equipe apresenta as funcionalidades implementadas em uma Sprint Review Meeting. Finalmente, faz-se uma Sprint Retrospective e a equipe parte para o planejamento do próximo Sprint.
 
-####5.2.2 Ciclo de Vida
+#### 5.2.2 Ciclo de Vida
 
 Para o ciclo de vida foram criadas as seguintes fases:
 
@@ -100,7 +102,7 @@ Já na fase de Encerramento do Projeto temos a Transição, sub-fase em que há 
 
 ### 5.3 Tarefas e Produtos de Trabalho
 
-![EAP](https://github.com/gabrielaimeeg/DroidMetronome/blob/master/Projeto/anexos/DroidMetronome_Estrutura%20anal%C3%ADtica%20do%20projeto%20-%20EAP.png)
+![EAP](./Projeto/anexos/DroidMetronome_Estrutura analítica do projeto - EAP.png)
 
 A estrutura analítica acima visa esclarecer quais serão os entregáveis do projeto. Como mostrado na legenda, os artefatos em branco são elaborados na fase de planejamento e só serão modificados, gerando uma nova versão, caso necessário. Tal necessidade é avaliada no relatório de monitoramento. Os artefatos em amarelo claro serão gerados uma vez para cada uma das sprints, ou seja, mais de uma vez durante o projeto. Os cinzas se referem aos casos de uso implementados na primeira sprint e o segundo aos implementados na segunda sprint. Por último, os artefatos em vermelho serão gerados na 3ª Sprint.
 
@@ -112,14 +114,14 @@ Sprint 1 | CSU1, CSU2, CSU3, CSU4, CS5, EAP1.2, EAP3.2, EAP5.2, EAP6.2, EAP6.3, 
 Sprint 2 | CSU6, CSU8, CSU9, EAP1.2, EAP2.2, EAP3.2, EAP5.2, EAP6.2, EAP6.2, EAP6.3, EAP7.2, EAP7.3, EAP7.4, EAP7.5, EAP7.6, EAP7.7, EAP7.8, EAP7.9, EAP7.10, EAP7.11, EAP7.12, EAP7.13, EAP7.14, EAP7.15, EAP7.16 e EAP8.5
 Sprint 3 | CSU7, CSU10, CSU11, EAP1.2, EAP2.2, EAP3.2, EAP5.2, EAP6.3, EAP6.4, EAP6.5, EAP7.2, EAP7.3, EAP7.4, EAP7.5, EAP7.6, EAP7.7, EAP7.8, EAP7.9, EAP7.10, EAP7.11, EAP7.12, EAP7.13, EAP7.14, EAP7.15, EAP7.16 e EAP8.5
 
-###5.4 Cronograma e Marcos
+### 5.4 Cronograma e Marcos
 
 O tempo determinado para a execução do projeto foi preestabelecido pela Profª Adriana e levando-se em consideração as particularidades do Projeto e da equipe, conforme segue:
 - O primeiro Sprint inicia-se no dia 04/05 e termina no dia 15/05;
 - O segundo Sprint inicia-se no dia 16/05 e termina no dia 01/06;
 - O terceiro Sprint inicia-se no dia 04/06 e termina no dia 15/06;
 
-A estimativa de esforço das etapas de planejamento, elaboração e transição da terceira sprint foi baseada na experiência adquirida pela equipe durante a realização das Sprints 1 e 2. Já o método de estimativa da etapa de construção foi feito através da análise de pontos de função dos casos de uso e está definido na [Ata de Reunião](https://github.com/gabrielaimeeg/DroidMetronome/blob/master/Ger%C3%AAncia/reuni%C3%B5es/DroidMetronome_Reuni%C3%A3o%2012%20(Sprint%20Planning%202%20Sprint%203)%20-%20Ata.md) da Sprint Planning 2. 
+A estimativa de esforço das etapas de planejamento, elaboração e transição da terceira sprint foi baseada na experiência adquirida pela equipe durante a realização das Sprints 1 e 2. Já o método de estimativa da etapa de construção foi feito através da análise de pontos de função dos casos de uso e está definido na [Ata de Reunião](Gerência/reuniões/DroidMetronome_Reunião 06 (Sprint Planning 2) - Ata.md) da Sprint Planning 2.
 As horas totais foram divididas da seguinte forma:
 * 35 horas dedicadas para Planejamento(25% das horas totais);
 * 41 horas dedicadas para Elaboração(28% das horas totais);
@@ -162,11 +164,11 @@ Transição | Baseline da Sprint 3 | 1 | 15/06
 
 Os Marcos do projeto serão feitos no último dia da sprint, em que haverá a reunião de retrospectiva da sprint e a baseline será criada.
 
-###5.5 Orçamento, Esforço e Custos
+### 5.5 Orçamento, Esforço e Custos
 
 Devido ao objetivo estritamente acadêmico do projeto e o uso apenas de ferramentas livres, o orçamento final do projeto será nulo, isto é, não haverá custo financeiro para o desenvolvimento do mesmo. O esforço será determinado atribuindo-se o valor 1 para cada caso de uso e somando os valores daqueles casos de uso necessários para a implementação. O detalhamento do método de levantamento de esforço em horas para cada caso de uso será melhor explicado na ata da reunião da Sprint Planning 2(Planning Poker), quando as histórias de usuário da estiverem sido selecionadas e separadas em atividades.
 
-###5.6 Análise e Priorização de Riscos
+### 5.6 Análise e Priorização de Riscos
 
 Os riscos aqui tratados visam antecipar acontecimentos que podem prejudicar o cumprimento das exigências deste Plano de Projeto, ou seja, riscos específicos de qualidade do produto serão tratados com mais precisão durante a Verificação e Validação do período de desenvolvimento.
 
@@ -226,7 +228,7 @@ Devido à escassa quantidade de tempo para a equipe se reunir, foi decidido que 
 Outra necessidade observada foi de utilizar sistemas operacionais de núcleo Linux para a melhor performance da ferramenta Android SDK. Optou-se pelo uso do LinuxMint, que foi instalado no computador pessoal de todos os integrantes da equipe, juntamente com o Android SDK. Para o armazenamento, coleta  distribuição dos dados foi escolhido o Git como ferramenta de Gerência de Configuração. Mais informações no [Plano de Gerenciamento da Configuração](https://github.com/gabrielaimeeg/DroidMetronome/wiki/Plano%20de%20Ger%C3%AAncia%20de%20Configura%C3%A7%C3%A3o).
 
 6. Planejamento da Comunicação
--------------------------------	
+-------------------------------
 
 Qualquer tipo de comunicação entre os integrantes do projeto deverá ser formalizada no GitHub. Atas e agendas de reuniões deverão seguir formato indicado no Plano de Gerência de Configuração. As reuniões semanais devem ser marcadas pelo Gerente de Projetos, porém, reuniões emergenciais podem ser acionadas por qualquer integrante da equipe com pessoas relevantes para resolver o problema.
 
@@ -262,14 +264,14 @@ Partindo dos fatores apresentados até o momento e com a aprovação dos profess
 -----------------------------
 São responsáveis pela aprovação deste plano, todos os componentes da equipe:
 
-- Gabriela Aimée Guimarães; 
-- Gustavo Moraes dos Santos; 
-- Gleibson Wemerson Silva Borges; 
-- Hiago Augusto koziel Rahmig; 
-- Julianny Alves da Silva; 
+- Gabriela Aimée Guimarães;
+- Gustavo Moraes dos Santos;
+- Gleibson Wemerson Silva Borges;
+- Hiago Augusto koziel Rahmig;
+- Julianny Alves da Silva;
 - Paulo de Oliveira Neto;
 - Pedro Henrique Silva Farias;
-- Renan Ofugi Mikami. 
+- Renan Ofugi Mikami.
 
 De acordo com as informações mensuradas por este plano, destaca-se a viabilidade em produzir o produto pleiteado, considerando os aspectos técnicos, de pessoal, financeiros e cronológicos levantados.
 Ficam acordadas as partes sobre o cumprimento deste plano ao longo de toda sua execução, para efetivação do acordo e entrega do produto final solicitado.
