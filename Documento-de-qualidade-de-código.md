@@ -1,3 +1,25 @@
+<style>
+h1, h2, h3, h4, p, th, td, li, center {font-family: Times}
+th { background-color: #E9E9E9; }
+h1, .markdown-preview[data-use-github-style] h1 {text-align: center; font-size: 16pt;}
+h2, .markdown-preview[data-use-github-style] h2 {font-size: 14pt;}
+h3, .markdown-preview[data-use-github-style] h3 {font-size: 13pt;}
+h4, .markdown-preview[data-use-github-style] h4 {font-size: 12pt;}
+p {text-align: justify; font-size: 12pt;}
+</style>
+
+**<center style="font-size: 12pt;">Universidade Federal de Goiás  
+Instituto de Informática  
+Engenharia de Software  
+Técnicas Avançadas em Construção de Software</center>**
+
+**Nomes:**
+* Gustavo Moraes dos Santos. **Matrícula:** 201300288.
+* Julianny Alves da Silva. **Matrícula:** 201301556.
+* Paulo de Oliveira Neto. **Matrícula:** 201301569.
+* Pedro Henrique Silva Farias. **Matrícula:** 201301570.
+* Renan Ofugi Mikami. **Matrícula:** 201301573.
+
 Documento de qualidade de código
 =================================
 
@@ -103,6 +125,4 @@ Com o objetivo de garantir a qualidade e padronização do código feito por tod
 * **Criar uma classe e/ou interface intermediando uma dependência (código de terceiros) e o código do software.**
 * **Bugs e vulnerabilidades de segurança não deverão ser propagados para a branch `master`.**
 
-### 2.8. Concorrência
-
-* **Serviços que usam devem ser implementados em *threads* separadas**.
+Documento disponível também no link: https://github.com/DroidFoundry/DroidMetronome/wiki/Documento-de-qualidade-de-c%C3%B3digo
